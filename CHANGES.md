@@ -54,4 +54,4 @@ Comparisons: combinatorial VCG vs per-task Vickrey vs brute force (exact), and p
 
 ## Open
 - QoS metrics for the "internet" system are still to be decided.
-- Tasks stay `executing` with the `log` deployer; analysis therefore uses awards (and realised cost from bidder logs), not task completion.
+- Tasks stay `executing` with the `logging` deployer; analysis therefore uses awards (and realised cost from bidder logs), not task completion.

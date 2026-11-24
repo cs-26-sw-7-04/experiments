@@ -60,6 +60,6 @@ Runs every config in `configs/` (truthful-baseline, per-task-vickrey, markup-bid
 Copy a file in `experiments/configs/`, change `name` and the house/bidder settings, and run `make run EXP=...`. Bidder names must be among alice, bob, carol, dave, eli (one per node). Bidder strategy and hardware come from `Bidder-Simulation-Kubernetes_stuff/configs/`.
 
 ## Known limits
-- Tasks stay `executing` (the `log` deployer runs no real Jobs); the runner waits for "nothing pending", and analysis uses awards and bidder logs.
+- Tasks stay `executing` (the `logging` deployer runs no real Jobs); the runner waits for "nothing pending", and analysis uses awards and bidder logs.
 - Bidders replay data in real time, so a run takes real minutes.
 - Nothing in Part B has been run yet; the first smoke test (B3) is the real test of the runner.

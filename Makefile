@@ -25,4 +25,4 @@ scalability:   ## time the clearing of synthetic auctions for each solver (no cl
 	$(HOUSE_RUN) scalability.py
 
 trace:         ## make trace PRESET=light SEED=1 : write a task trace only
-	python3 ../sudoku-solver-alignment/seeded_submitter.py generate --seed $(SEED) --preset $(or $(PRESET),light) --out traces/$(or $(PRESET),light)-seed$(SEED).json
+	python3 ../sudoku-solver/seeded_submitter.py generate --seed $(SEED) --preset $(or $(PRESET),light) --out traces/$(or $(PRESET),light)-seed$(SEED).json

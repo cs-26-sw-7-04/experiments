@@ -3,7 +3,7 @@
     make run EXP=configs/truthful-vs-markup.yaml SEED=1
 
 It configures the house, deploys the bidders listed in the experiment, replays a seeded task trace, waits until every
-task has been through its auctions, and saves everything in results/<name>/seed-<seed>/. The house runs with the `log`
+task has been through its auctions, and saves everything in results/<name>/seed-<seed>/. The house runs with the `logging`
 deployer, so no real Jobs start; see RESULT-REPORT in the bidder's data_simulator.py if you want tasks to complete.
 Every step is a plain kubectl, helm or HTTP call, so any of them can also be done by hand.
 """
@@ -19,8 +19,8 @@ from urllib.request import Request, urlopen
 import yaml
 
 ROOT = Path(__file__).resolve().parent
-BIDDERS = ROOT.parent / "Bidder-Simulation-Kubernetes_stuff"
-SUBMITTER = ROOT.parent / "sudoku-solver-alignment" / "seeded_submitter.py"
+BIDDERS = ROOT.parent / "Bidder-Simulation"
+SUBMITTER = ROOT.parent / "sudoku-solver" / "seeded_submitter.py"
 NS = "auction"
 HOUSE_URL = "http://localhost:7777"
 OPERATOR_KEY = "op-key"
@@ -41,7 +41,9 @@ def operator(path: str, method: str = "GET"):
 def configure_house(house: dict) -> None:
     env = {
         "AH_AUTO_RUN": "true",
-        "AH_DEPLOYER__NAME": "log",
+        "AH_DEPLOYER__NAME": "logging",
+        # Must be overridden, not removed: the ConfigMap (envFrom) sets the kubernetes deployer's options
+        "AH_DEPLOYER__OPTIONS": "{}",
         "AH_ENGINE__NAME": house.get("engine", "vcg"),
         "AH_SOLVER__NAME": house.get("solver", "vcg_combinatorial"),
         # The C library's default algorithm 0 is a brute force that does not return for ~32 tasks and 6 bidders
@@ -52,7 +54,7 @@ def configure_house(house: dict) -> None:
         "AH_MAX_ROUNDS": str(house.get("max_rounds", 3)),
         "AH_TICK": house.get("tick", "PT10S"),
     }
-    sh("kubectl", "-n", NS, "set", "env", "deploy/auction-house", "AH_DEPLOYER__OPTIONS-",
+    sh("kubectl", "-n", NS, "set", "env", "deploy/auction-house",
        *(f"{k}={v}" for k, v in env.items()))
     sh("kubectl", "-n", NS, "rollout", "restart", "deploy/auction-house")  # also empties the in-memory state
     sh("kubectl", "-n", NS, "rollout", "status", "deploy/auction-house", "--timeout=120s")
