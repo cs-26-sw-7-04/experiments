@@ -1,0 +1,16 @@
+# Everything bidders do is truthful; the combinatorial VCG house. The reference for the other experiments.
+name: truthful-baseline
+seed: 1
+trace: {preset: light, tasks: 40}   # presets are in sudoku-solver-alignment/seeded_submitter.py
+house:
+  engine: vcg                        # vcg | pay-as-bid
+  solver: vcg_combinatorial          # vcg_combinatorial | per-task | brute-force
+  grouper_size: 64
+  bidding_window: PT1M
+  max_rounds: 3
+  tick: PT10S
+bidders:                             # name = node label and API key prefix (alice-key); config is inside the bidder image
+  - {name: alice, config: configs/truthful_bidders/truthful_mexico.yaml, args: ["--start-time=2022-09-01T00:00:00Z"]}
+  - {name: bob,   config: configs/truthful_bidders/truthful_mexico.yaml, args: ["--start-time=2023-02-01T12:00:00Z"]}
+  - {name: carol, config: configs/truthful_bidders/truthful_aau.yaml, args: ["--start-time=2026-02-01T00:00:00Z"]}
+  - {name: dave,  config: configs/truthful_bidders/truthful_aau.yaml, args: ["--start-time=2026-06-01T12:00:00Z"]}
