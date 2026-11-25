@@ -25,3 +25,7 @@ strategies:                           # bidder -> profile; `default` covers the 
   markup-10:   {default: hardware_bidders/jetson_0.10_markup}
   underbid-10: {default: hardware_bidders/jetson_0.10_underbid}
   mixed:       {default: hardware_bidders/jetson_truthful, alice: hardware_bidders/jetson_0.10_markup, bob: hardware_bidders/jetson_0.10_markup}
+  truthful-b8:    {default: hardware_bidders/jetson_truthful_b8}   # *-b8: same profiles with max_bundle_size 8
+  markup-10-b8:   {default: hardware_bidders/jetson_0.10_markup_b8}
+  underbid-10-b8: {default: hardware_bidders/jetson_0.10_underbid_b8}
+  mixed-b8:       {default: hardware_bidders/jetson_truthful_b8, alice: hardware_bidders/jetson_0.10_markup_b8, bob: hardware_bidders/jetson_0.10_markup_b8}
