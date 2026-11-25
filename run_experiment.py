@@ -48,7 +48,7 @@ def configure_house(house: dict) -> None:
         "AH_SOLVER__NAME": house.get("solver", "vcg_combinatorial"),
         # The C library's default algorithm 0 is a brute force that does not return for ~32 tasks and 6 bidders
         "AH_SOLVER__OPTIONS": json.dumps(house.get(
-            "solver_options", {"algorithm": 1} if house.get("solver", "vcg_combinatorial") == "vcg_combinatorial" else {})),
+            "solver_options", {"algorithm": 3} if house.get("solver", "vcg_combinatorial") == "vcg_combinatorial" else {})),
         "AH_GROUPER__OPTIONS": json.dumps({"size": house.get("grouper_size", 64)}),
         "AH_BIDDING_WINDOW": house.get("bidding_window", "PT1M"),
         "AH_MAX_ROUNDS": str(house.get("max_rounds", 3)),
