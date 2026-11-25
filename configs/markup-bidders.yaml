@@ -13,5 +13,5 @@ house:
 bidders:                             # name = node label and API key prefix (alice-key); config is inside the bidder image
   - {name: alice, config: configs/hardware_bidders/jetson_0.10_markup_mexico.yaml, args: ["--start-time=2022-09-01T00:00:00Z"]}
   - {name: bob,   config: configs/hardware_bidders/jetson_0.10_markup_mexico.yaml, args: ["--start-time=2023-02-01T12:00:00Z"]}
-  - {name: carol, config: configs/hardware_bidders/jetson_truthful_aau.yaml, args: ["--start-time=2026-02-01T00:00:00Z"]}
-  - {name: dave,  config: configs/hardware_bidders/jetson_truthful_aau.yaml, args: ["--start-time=2026-06-01T12:00:00Z"]}
+  - {name: carol, config: configs/hardware_bidders/jetson_truthful_aau.yaml, args: ["--start-time=2026-07-02T16:00:00Z"]}
+  - {name: dave,  config: configs/hardware_bidders/jetson_truthful_aau.yaml, args: ["--start-time=2026-05-21T16:00:00Z"]}
