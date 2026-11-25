@@ -6,6 +6,18 @@ It configures the house, deploys the bidders listed in the experiment, replays a
 task has been through its auctions, and saves everything in results/<name>/seed-<seed>/. The house runs with the `logging`
 deployer, so no real Jobs start; see RESULT-REPORT in the bidder's data_simulator.py if you want tasks to complete.
 Every step is a plain kubectl, helm or HTTP call, so any of them can also be done by hand.
+
+Optional experiment keys, besides name, trace, house and bidders:
+  warmup_s                    seconds to let the bidders connect before the trace starts (30)
+  timeout_s                   seconds to wait for every task to leave pending/in_auction (trace length + 900)
+  drain_s                     seconds to then wait for the bidders to finish the jobs they won, so the realised
+                              welfare covers every award (600; 0 skips it)
+  start_offset_days_per_seed  shift every bidder's --start-time by seed x this many days, so seeds also vary the
+                              weather and not only the trace (0)
+  price_unit                  currency per auction price unit (1e-9). The house only handles integers, so this sets
+                              their resolution: the trace's budgets are generated in it, and every bidder is given the
+                              matching --price-unit (kWh per unit) and --operational-cost (units per minute)
+  operational_cost_per_min    the bidders' non-electricity cost per minute of runtime, in currency (1e-7)
 """
 import argparse
 import json
@@ -13,7 +25,9 @@ import shutil
 import subprocess
 import sys
 import time
+from datetime import datetime, timedelta
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 import yaml
@@ -25,6 +39,8 @@ NS = "auction"
 HOUSE_URL = "http://localhost:7777"
 OPERATOR_KEY = "op-key"
 OPEN_STATES = {"pending", "in_auction"}
+PRICE_UNIT = 1e-9  # currency per auction unit: fine enough that a job on free surplus still costs tens of units
+OPERATIONAL_COST_PER_MIN = 1e-7  # currency per minute of runtime (0.1 units at the bidders' default unit of 1e-6)
 
 
 def sh(*cmd: str, **kw) -> subprocess.CompletedProcess:
@@ -68,14 +84,36 @@ def configure_house(house: dict) -> None:
     sys.exit("the house did not become healthy")
 
 
-def deploy_bidders(bidders: list[dict], out: Path) -> None:
+def shift_start(args: list[str], days: float) -> list[str]:
+    """Move a `--start-time=...` argument by `days`."""
+    if not days:
+        return args
+    shifted = []
+    for arg in args:
+        if arg.startswith("--start-time="):
+            start = datetime.fromisoformat(arg.split("=", 1)[1].replace("Z", "+00:00")) + timedelta(days=days)
+            arg = "--start-time=" + start.strftime("%Y-%m-%dT%H:%M:%SZ")
+        shifted.append(arg)
+    return shifted
+
+
+def pricing_args(trace: dict, operational_cost_per_min: float) -> list[str]:
+    """The bidder flags that put asks in the same unit as the trace's budgets."""
+    pricing = trace["pricing"]
+    unit = pricing["currency_per_unit"]
+    return [f"--price-unit={unit / pricing['import_price_per_kwh']:.12g}",  # kWh of grid energy per unit
+            f"--operational-cost={operational_cost_per_min / unit:.12g}"]  # units per minute
+
+
+def deploy_bidders(bidders: list[dict], out: Path, offset_days: float = 0, pricing: list[str] = ()) -> None:
     defaults = yaml.safe_load((BIDDERS / "bidders.yaml").read_text())["defaults"]
     values = {"defaults": defaults, "bidders": [{
         "name": b["name"],
         "apiKey": f"{b['name']}-key",
         "nodeSelector": {"auction/bidder": b["name"]},
-        "args": ["run-data", f"--config={b['config']}", f"--tick-seconds={b.get('tick_seconds', 5)}",
-                 *b.get("args", [])],
+        # After --config, so these override the config file; a bidder's own args come last and override everything
+        "args": ["run-data", f"--config={b['config']}", f"--tick-seconds={b.get('tick_seconds', 5)}", *pricing,
+                 *shift_start(b.get("args", []), offset_days)],
     } for b in bidders]}
     (out / "bidders-values.yaml").write_text(yaml.safe_dump(values))
     sh("helm", "upgrade", "--install", "bidders", str(BIDDERS / "chart"), "-n", NS, "-f", str(out / "bidders-values.yaml"))
@@ -84,10 +122,12 @@ def deploy_bidders(bidders: list[dict], out: Path) -> None:
         sh("kubectl", "-n", NS, "rollout", "status", f"deploy/bidder-{b['name']}", "--timeout=180s")
 
 
-def make_trace(trace: dict, seed: int) -> Path:
-    path = ROOT / "traces" / f"{trace['preset']}-{trace.get('tasks', 'default')}-seed{seed}.json"
+def make_trace(trace: dict, seed: int, price_unit: float) -> Path:
+    # The unit is in the name: budgets differ between units, so a trace for another unit must not be reused
+    path = ROOT / "traces" / f"{trace['preset']}-{trace.get('tasks', 'default')}-seed{seed}-unit{price_unit:g}.json"
     if not path.exists():
-        cmd = [sys.executable, str(SUBMITTER), "generate", "--seed", str(seed), "--preset", trace["preset"], "--out", str(path)]
+        cmd = [sys.executable, str(SUBMITTER), "generate", "--seed", str(seed), "--preset", trace["preset"],
+               "--price-unit", repr(price_unit), "--out", str(path)]
         if "tasks" in trace:
             cmd += ["--tasks", str(trace["tasks"])]
         sh(*cmd, cwd=SUBMITTER.parent)
@@ -107,6 +147,49 @@ def wait_until_settled(submitter: subprocess.Popen, timeout_s: float) -> None:
     print("timeout: some tasks never left pending/in_auction; exporting anyway")
 
 
+def bidder_log(name: str) -> list[str]:
+    """The BIDLOG lines of a bidder's log, without the prefix."""
+    logs = subprocess.run(["kubectl", "-n", NS, "logs", f"deploy/bidder-{name}", "--tail=-1"],
+                          capture_output=True, text=True, check=True).stdout
+    return [line.removeprefix("BIDLOG ") for line in logs.splitlines() if line.startswith("BIDLOG ")]
+
+
+def wait_for_jobs(bidders: list[dict], timeout_s: float) -> None:
+    """Wait until every bidder has finished the jobs it won, so the realised cost of every award is logged.
+
+    Bidders run on wall-clock time, so a job won near the end can take its whole (simulated = real) runtime."""
+    deadline = time.monotonic() + timeout_s
+    while True:
+        awarded = finished = 0
+        for b in bidders:
+            for line in bidder_log(b["name"]):
+                event = json.loads(line)
+                if event["event"] == "award":
+                    awarded += 1
+                elif event["event"] == "finish":
+                    finished += 1
+        print(f"  jobs finished: {finished}/{awarded}", flush=True)
+        if finished >= awarded or time.monotonic() >= deadline:
+            if finished < awarded:
+                print("drain timeout: some jobs still running; realised welfare will not cover them")
+            return
+        time.sleep(15)
+
+
+def export_bids(auctions: list[dict]) -> list[dict] | None:
+    """Every sealed bid, from the house. None if the house is too old to have the endpoint."""
+    bids = []
+    for auction in auctions:
+        try:
+            bids += operator(f"/operator/auctions/{auction['auction_id']}/bids")
+        except HTTPError as error:
+            if error.code in (404, 405):
+                print("the house has no bids endpoint; skipping bids.json (rebuild the house image)")
+                return None
+            raise
+    return bids
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("experiment", type=Path)
@@ -120,10 +203,11 @@ def main() -> None:
     (out / "bidders").mkdir(parents=True, exist_ok=True)
     shutil.copy(args.experiment, out / "experiment.yaml")
 
-    trace = make_trace(exp["trace"], seed)
+    trace = make_trace(exp["trace"], seed, exp.get("price_unit", PRICE_UNIT))
     shutil.copy(trace, out / "trace.json")
     configure_house(exp.get("house", {}))
-    deploy_bidders(exp["bidders"], out)
+    pricing = pricing_args(json.loads(trace.read_text()), exp.get("operational_cost_per_min", OPERATIONAL_COST_PER_MIN))
+    deploy_bidders(exp["bidders"], out, seed * exp.get("start_offset_days_per_seed", 0), pricing)
     time.sleep(exp.get("warmup_s", 30))  # let the bidders connect before the first auction opens
 
     cmd = [sys.executable, str(SUBMITTER), "submit", str(trace), "--url", HOUSE_URL, "--ids-out", str(out / "submitted.json")]
@@ -133,14 +217,16 @@ def main() -> None:
     trace_s = json.loads(trace.read_text())["tasks"][-1]["at_s"]
     wait_until_settled(submitter, exp.get("timeout_s", trace_s + 900))
     submitter.wait()
+    if exp.get("drain_s", 600) > 0:
+        wait_for_jobs(exp["bidders"], exp.get("drain_s", 600))
 
-    (out / "auctions.json").write_text(json.dumps(operator("/operator/auctions"), indent=1))
+    auctions = operator("/operator/auctions")
+    (out / "auctions.json").write_text(json.dumps(auctions, indent=1))
     (out / "tasks.json").write_text(json.dumps(operator("/operator/tasks"), indent=1))
+    if (bids := export_bids(auctions)) is not None:
+        (out / "bids.json").write_text(json.dumps(bids, indent=1))
     for b in exp["bidders"]:
-        logs = subprocess.run(["kubectl", "-n", NS, "logs", f"deploy/bidder-{b['name']}", "--tail=-1"],
-                              capture_output=True, text=True, check=True).stdout
-        (out / "bidders" / f"{b['name']}.jsonl").write_text(
-            "".join(line.removeprefix("BIDLOG ") + "\n" for line in logs.splitlines() if line.startswith("BIDLOG ")))
+        (out / "bidders" / f"{b['name']}.jsonl").write_text("".join(line + "\n" for line in bidder_log(b["name"])))
     if not args.keep_bidders:
         sh("helm", "uninstall", "bidders", "-n", NS)
     sh(sys.executable, str(ROOT / "analyze.py"), str(out))

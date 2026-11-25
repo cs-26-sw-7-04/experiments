@@ -1,0 +1,27 @@
+# Factorial design: every mechanism x every bidder strategy, all on the same trace and bidders.
+#   make matrix                     writes configs/generated/<mechanism>--<strategy>.yaml
+#   make all CONFIGS="$(wildcard configs/generated/*.yaml)" SEEDS="1 2 3"
+#   make summary BASELINE=vcg-comb--truthful
+# A bidder's config is <profile>_<dataset>.yaml inside the bidder image (Bidder-Simulation/configs/).
+base:
+  seed: 1
+  trace: {preset: light, tasks: 40}   # presets are in sudoku-solver/seeded_submitter.py
+  house: {grouper_size: 64, bidding_window: PT1M, max_rounds: 3, tick: PT10S}
+  drain_s: 600                        # wait for won jobs to finish, so realised welfare covers every award
+  start_offset_days_per_seed: 0       # e.g. 7: each seed also replays a different week of weather
+  price_unit: 1.0e-9                  # currency per auction unit; budgets and asks are integers in it
+  operational_cost_per_min: 1.0e-7    # bidders' non-electricity cost, currency per minute
+bidders:
+  - {name: alice, dataset: mexico, args: ["--start-time=2022-09-01T00:00:00Z"]}
+  - {name: bob,   dataset: mexico, args: ["--start-time=2023-02-01T12:00:00Z"]}
+  - {name: carol, dataset: aau,    args: ["--start-time=2026-02-01T00:00:00Z"]}
+  - {name: dave,  dataset: aau,    args: ["--start-time=2026-06-01T12:00:00Z"]}
+mechanisms:
+  vcg-comb:     {engine: vcg,        solver: vcg_combinatorial}
+  vcg-per-task: {engine: vcg,        solver: per-task}
+  pab-comb:     {engine: pay-as-bid, solver: vcg_combinatorial}
+strategies:                           # bidder -> profile; `default` covers the bidders not named
+  truthful:    {default: hardware_bidders/jetson_truthful}
+  markup-10:   {default: hardware_bidders/jetson_0.10_markup}
+  underbid-10: {default: hardware_bidders/jetson_0.10_underbid}
+  mixed:       {default: hardware_bidders/jetson_truthful, alice: hardware_bidders/jetson_0.10_markup, bob: hardware_bidders/jetson_0.10_markup}

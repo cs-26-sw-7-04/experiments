@@ -55,3 +55,33 @@ Comparisons: combinatorial VCG vs per-task Vickrey vs brute force (exact), and p
 ## Open
 - QoS metrics for the "internet" system are still to be decided.
 - Tasks stay `executing` with the `logging` deployer; analysis therefore uses awards (and realised cost from bidder logs), not task completion.
+
+# Welfare analysis rework
+
+The two headline numbers, achieved welfare and welfare under truthful bidding, were biased. See `WELFARE_METRICS.md` for the definitions now used.
+
+| Problem | Fix |
+|---|---|
+| An award with no bidder `award` log was counted at cost 0 | True cost taken from the `bid` event of the bundle won; awards with no known cost are left out and counted (`checks.unmatched_awards`) |
+| Per-task awards of tasks never priced together summed single-task costs as if all started at once | The bidder prices the set again back to back (`combine_singles` with the offers and timeline kept in `PlacedBid`) and logs `combined` and `deadline_miss` |
+| The "optimum" always used the combinatorial solver, so truthful bidding and the best allocation were one number | Separate levels: optimum, truthful per solver, achieved, realised, with losses (fragmentation, mechanism, strategic, forecast) that add up |
+| A re-auctioned task's value was counted once per round | Replays remove tasks allocated earlier; the optimum is solved over the whole run |
+| True costs rounded up to whole units (costs are ~3–40 units) | Solvers get thousandths; welfare is summed from unrounded costs |
+| The analysis solver defaulted to brute force | Replays use the house's own solver options; the optimum is an integer program (scipy/HiGHS), since the C library is limited to 64 tasks and slow on chained auctions |
+| Realised welfare only covered jobs finished at export | The runner waits up to `drain_s` for won jobs to finish; `welfare.realised_coverage` |
+| Utilisation divided by the span across all bidders' dates (years) | Per bidder span |
+
+New:
+- `counterfactual.py`: replays and the optimum.
+- `aggregate.py` (`make summary`): mean and 95% CI over seeds, paired differences against a baseline.
+- `configs/matrix.yaml` and `make_configs.py` (`make matrix`, `make matrix-all`): mechanism × strategy.
+- `start_offset_days_per_seed`; `tests/` (`make test`).
+- House: `GET /operator/auctions/{id}/bids`, exported by the runner as `bids.json` and checked against the bidder logs.
+
+**Rebuild both images** (house and bidder) before the next cluster run.
+
+# Jetson bidders and a finer price unit
+
+- `seeded_submitter.py`: tasks are submitted at the trace's times again (the wait was commented out, so every run was a burst into one 40-task auction). `generate --price-unit` sets the budgets' unit and records it in the trace (`pricing`); the tasks for a seed do not change with the unit.
+- All experiment configs and `matrix.yaml` use Jetson Nano bidders (`Bidder-Simulation/configs/hardware_bidders/jetson_*`; new `jetson_0.10_markup_*` and `jetson_0.10_underbid_*`). **Rebuild the bidder image.**
+- `price_unit` (default 1e-9) and `operational_cost_per_min` in the experiment config. The runner passes them to the trace and to every bidder, so budgets and asks share one unit. No change to the house or the VCG library: amounts are int64 throughout. `metrics.json` records `price_unit`.

@@ -13,7 +13,7 @@ Do A first: it is quick and needs nothing but `uv`. Run every command from the p
 
 1. Build the C solver library:
    `make -C auction-house-main/src/vcg`
-2. Run the tests (all should pass, 89 at last count):
+2. Run the tests (all should pass):
    `cd auction-house-main && uv run pytest -q`
    Passing means brute force and C algorithms 0-3 agree on welfare and payments.
 3. Time every solver on synthetic auctions:
@@ -42,14 +42,19 @@ Do **not** run `make up`: the experiment runner deploys the bidders itself, with
 2. `make run EXP=configs/truthful-baseline.yaml SEED=1`
    The runner reconfigures and restarts the house, deploys the bidders, submits the trace, waits until nothing is pending, exports the data, removes the bidders and analyses. Allow a few minutes.
 3. Check `results/truthful-baseline/seed-1/` has `auctions.json`, `tasks.json`, `bidders/*.jsonl` and `metrics.json`.
-   If `bidders/*.jsonl` are empty, the bidder image is old (redo B2). If `awards_without_log` in `metrics.json` is not 0, some awards could not be matched with bidder logs.
+   If `bidders/*.jsonl` are empty, the bidder image is old (redo B2). In `metrics.json`, `checks.replay_mismatches`, `checks.unmatched_awards` and `checks.house_bid_mismatches` must all be 0 (see `WELFARE_METRICS.md`), and `welfare.realised_coverage` should be 1 (the runner waits up to `drain_s` for won jobs to finish).
+   `bids.json` is only written by a house image that has `GET /operator/auctions/{id}/bids` (rebuild with `make deploy-up`).
 
 ### B4. Run everything
 `make all SEEDS="1 2 3"`
 Runs every config in `configs/` (truthful-baseline, per-task-vickrey, markup-bidders) for every seed, then prints the comparison. Time is roughly configs x seeds x the smoke-test time. If short on time, use `SEEDS="1"` or `CONFIGS=configs/truthful-baseline.yaml`.
 
+### B4b. Run the factorial matrix (mechanism x bidder strategy)
+`make matrix-all SEEDS="1 2 3"` writes `configs/generated/` from `configs/matrix.yaml` (3 mechanisms x 4 strategies), runs every config for every seed, then prints the summary against `vcg-comb--truthful`. Set `start_offset_days_per_seed` in the matrix to let seeds also vary the weather.
+
 ### B5. Read the results
-- `make analyze` reprints the welfare and QoS tables for all of `results/`.
+- `make analyze` reprints the welfare, payment and QoS tables for all of `results/`. Metric definitions: `WELFARE_METRICS.md`.
+- `make summary BASELINE=truthful-baseline` writes `results/summary.csv`: mean and 95% CI per experiment over seeds, and the paired per-seed difference against the baseline.
 - Per run: `results/<experiment>/seed-<n>/metrics.json`.
 - Compare configs per seed, then average across seeds. Which metrics to look at first: see the priority list in `QOS_METRICS.md`.
 
@@ -57,9 +62,12 @@ Runs every config in `configs/` (truthful-baseline, per-task-vickrey, markup-bid
 - Bidders are removed after each run. To stop everything: `make -C auction-house-main deploy-down`, `make -C auction-house-main cluster-delete`.
 
 ## Adding an experiment
-Copy a file in `experiments/configs/`, change `name` and the house/bidder settings, and run `make run EXP=...`. Bidder names must be among alice, bob, carol, dave, eli (one per node). Bidder strategy and hardware come from `Bidder-Simulation-Kubernetes_stuff/configs/`.
+Prefer adding a mechanism or strategy to `configs/matrix.yaml` and running `make matrix`. Otherwise copy a file in `experiments/configs/`, change `name` and the house/bidder settings, and run `make run EXP=...`. Bidder names must be among alice, bob, carol, dave, eli (one per node). Bidder strategy and hardware come from `Bidder-Simulation-Kubernetes_stuff/configs/`.
+
+## Price unit
+The house only handles integer prices, so the unit sets their resolution. Set `price_unit` (currency per unit, default 1e-9) in the experiment config, not in the house. The runner generates the trace's budgets in that unit (`traces/<preset>-<n>-seed<s>-unit<u>.json`), and gives every bidder the matching `--price-unit` and `--operational-cost` (from `operational_cost_per_min`, in currency). These override the bidder config files. At 1e-6 a Jetson running on free surplus costs under 1 unit, so every ask rounded up to 1. At 1e-9 it costs about 8-100 units, and budgets are about 7,500-115,000. Everything stays well inside int64.
 
 ## Known limits
 - Tasks stay `executing` (the `logging` deployer runs no real Jobs); the runner waits for "nothing pending", and analysis uses awards and bidder logs.
 - Bidders replay data in real time, so a run takes real minutes.
-- Nothing in Part B has been run yet; the first smoke test (B3) is the real test of the runner.
+- The welfare analysis is tested offline (`make test`); the drain and bids export in the runner have not been run on a cluster yet.

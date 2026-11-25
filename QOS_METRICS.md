@@ -68,9 +68,10 @@ Implemented in `experiments/analyze.py` and written to `metrics.json` under `qos
 | Makespan | `makespan_s` | Bidder's simulated time, promised finish minus start, per award. |
 | Completion rate | `completion_rate` | Tasks with a bidder `finish` event / tasks awarded, at export time. |
 | Expiry / give-up rate | `expiry_rate` | `expired` + `unallocated` tasks / submitted. |
-| Utilisation | `utilisation` (per bidder) | Promised busy time / simulated span of the run. |
+| Utilisation | `utilisation` (per bidder) | Promised busy time / the bidder's own simulated span (bidders replay different dates). |
 | Fairness | `fairness_wins` | Jain's index over tasks won per bidder (bidders with no wins count as 0). |
 | Energy per task | `energy_kwh_per_task`, `grid_kwh_per_task` | From the bidders' `finish` events. |
+| Green share | `green_share` | 1 − grid / total task energy: the share run on the sites' own surplus. |
 | Throughput | `throughput_tasks_per_min` | Awarded tasks / wall time from first submit to last award. |
 
 Not implemented: live clearing latency (the house does not record how long `clear` takes; use `make scalability` for solver time). Deadline compliance is not measured because bidders only bid when the estimated finish is before the deadline. Tested on synthetic result files only, not on a cluster run.
@@ -79,7 +80,7 @@ Not implemented: live clearing latency (the house does not record how long `clea
 
 Compare every configuration on these five, in this order, averaged over seeds:
 
-1. **Efficiency** (`welfare_true / welfare_optimum`): the headline result, since the project is about welfare. It also corrects for how hard each trace was.
+1. **Efficiency** (`welfare.efficiency` = achieved / optimum) and its loss breakdown (`welfare.losses`, see `WELFARE_METRICS.md`): the headline result, since the project is about welfare. It also corrects for how hard each trace was.
 2. **Allocation rate**: tells you quickly if a configuration simply leaves tasks unserved.
 3. **Time-to-award p95**: the main cost of the more complex mechanism, as seen by submitters.
 4. **Bidder utility and submitter surplus**: who gains from each mechanism or strategy (e.g. markup bidders gain, submitters pay more).
