@@ -71,3 +71,10 @@ The house only handles integer prices, so the unit sets their resolution. Set `p
 - Tasks stay `executing` (the `logging` deployer runs no real Jobs); the runner waits for "nothing pending", and analysis uses awards and bidder logs.
 - Bidders replay data in real time, so a run takes real minutes.
 - The welfare analysis is tested offline (`make test`); the drain and bids export in the runner have not been run on a cluster yet.
+
+
+stress test: 
+
+install k6. run the script with k6 run --vus 1 --iterations X tests/stress_test.js
+
+change the X to amount of request sending.
