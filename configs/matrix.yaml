@@ -12,10 +12,10 @@ base:
   price_unit: 1.0e-9                  # currency per auction unit; budgets and asks are integers in it
   operational_cost_per_min: 1.0e-7    # bidders' non-electricity cost, currency per minute
 bidders:
-  - {name: alice, dataset: mexico, args: ["--start-time=2022-09-01T00:00:00Z"]}
-  - {name: bob,   dataset: mexico, args: ["--start-time=2023-02-01T12:00:00Z"]}
-  - {name: carol, dataset: aau,    args: ["--start-time=2026-07-02T16:00:00Z"]}
-  - {name: dave,  dataset: aau,    args: ["--start-time=2026-05-21T16:00:00Z"]}
+  - {name: alice, dataset: mexico, args: ["--start-time=2022-09-01T00:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
+  - {name: bob,   dataset: mexico, args: ["--start-time=2023-02-01T12:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
+  - {name: carol, dataset: aau,    args: ["--start-time=2026-07-02T16:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
+  - {name: dave,  dataset: aau,    args: ["--start-time=2026-05-21T16:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
 mechanisms:
   vcg-comb:     {engine: vcg,        solver: vcg_combinatorial}
   vcg-per-task: {engine: vcg,        solver: per-task}
