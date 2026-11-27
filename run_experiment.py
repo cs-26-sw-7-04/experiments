@@ -11,7 +11,8 @@ Optional experiment keys, besides name, trace, house and bidders:
   warmup_s                    seconds to let the bidders connect before the trace starts (30)
   timeout_s                   seconds to wait for every task to leave pending/in_auction (trace length + 900)
   drain_s                     seconds to then wait for the bidders to finish the jobs they won, so the realised
-                              welfare covers every award (600; 0 skips it)
+                              welfare covers every award (3600; 0 skips it). It returns as soon as every job is done; jobs won together run one
+                              after another, so a bidder that wins many can be busy for a long time
   start_offset_days_per_seed  shift every bidder's --start-time by seed x this many days, so seeds also vary the
                               weather and not only the trace (0)
   price_unit                  currency per auction price unit (1e-9). The house only handles integers, so this sets
@@ -228,8 +229,8 @@ def main() -> None:
     trace_s = json.loads(trace.read_text())["tasks"][-1]["at_s"]
     wait_until_settled(submitter, exp.get("timeout_s", trace_s + 900))
     submitter.wait()
-    if exp.get("drain_s", 600) > 0:
-        wait_for_jobs(exp["bidders"], exp.get("drain_s", 600))
+    if exp.get("drain_s", 3600) > 0:
+        wait_for_jobs(exp["bidders"], exp.get("drain_s", 3600))
 
     auctions = operator("/operator/auctions")
     (out / "auctions.json").write_text(json.dumps(auctions, indent=1))
