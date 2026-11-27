@@ -157,19 +157,30 @@ def bidder_log(name: str) -> list[str]:
 def wait_for_jobs(bidders: list[dict], timeout_s: float) -> None:
     """Wait until every bidder has finished the jobs it won, so the realised cost of every award is logged.
 
-    Bidders run on wall-clock time, so a job won near the end can take its whole (simulated = real) runtime."""
+    Bidders run on wall-clock time, so a job won near the end can take its whole (simulated = real) runtime.
+    They also only poll for their assignments once a tick, so an auction that closed just now may not have reached
+    their log yet: first wait until every bidder has logged an award for each award the house gave it."""
+    expected: dict[str, int] = {}
+    for auction in operator("/operator/auctions"):
+        for award in (auction.get("outcome") or {}).get("awards", []):
+            expected[award["bidder_id"]] = expected.get(award["bidder_id"], 0) + 1
     deadline = time.monotonic() + timeout_s
     while True:
+        seen = {b["name"]: 0 for b in bidders}
         awarded = finished = 0
         for b in bidders:
             for line in bidder_log(b["name"]):
                 event = json.loads(line)
                 if event["event"] == "award":
                     awarded += 1
+                    seen[b["name"]] += 1
                 elif event["event"] == "finish":
                     finished += 1
-        print(f"  jobs finished: {finished}/{awarded}", flush=True)
-        if finished >= awarded or time.monotonic() >= deadline:
+        missing = {name: n - seen.get(name, 0) for name, n in expected.items() if seen.get(name, 0) < n}
+        print(f"  awards logged: {awarded}/{sum(expected.values())}, jobs finished: {finished}/{awarded}", flush=True)
+        if (not missing and finished >= awarded) or time.monotonic() >= deadline:
+            if missing:
+                print(f"drain timeout: awards not yet seen by bidders {missing}; their QoS and realised cost are missing")
             if finished < awarded:
                 print("drain timeout: some jobs still running; realised welfare will not cover them")
             return
