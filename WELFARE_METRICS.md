@@ -29,13 +29,34 @@ The losses add up exactly to `optimum − realised`:
 | Fragmentation | `welfare.losses.fragmentation` = optimum − truthful_comb | Selling tasks in separate auctions and rounds (auctions clear one after another, never jointly). |
 | Mechanism | `welfare.losses.mechanism` = truthful_comb − truthful | The allocation rule. 0 for the combinatorial solver. For per-task it is the cost of ignoring complementarities. It can be **negative**, because auctions clear greedily over time and per-task may award a set no single bundle offered. |
 | Strategic | `welfare.losses.strategic` = truthful − achieved | Bidders not asking their true cost (markup, underbid). About 0 for truthful bidders: asks are rounded up to whole units. |
-| Forecast | `welfare.losses.forecast` | Realised less expected cost, over the jobs that finished. Negative when the bidders' forecasts were pessimistic. |
+| Scheduling | `welfare.losses.scheduling` | Cost as scheduled less cost as bid, over the jobs that finished. A bidder prices every open auction against the same free time, so a job won alongside others is queued behind them (one job at a time per machine) and can run in a dearer hour or miss its deadline (`late`). From the award event's `scheduled_cost`; 0 for older logs. |
+| Forecast | `welfare.losses.forecast` | Realised less scheduled cost, over the jobs that finished. Negative when the bidders' forecasts were pessimistic. |
 
 Ratios:
 - `efficiency` = achieved / optimum
 - `efficiency_truthful` = truthful / optimum
 - `efficiency_realised` = realised / optimum
 - `normalised` = achieved / total submitted value (comparable across presets)
+
+`optimum` is per run, from the bundles that run's bidders offered. In a per-task run they only ever offer single tasks,
+so its optimum is lower and its `efficiency` can be 1 while a combinatorial run on the same trace does better. When
+several runs are analysed together, a comparison table measures each against the best optimum among those on the same
+trace (`trace_id`, a hash of trace.json); this is printed only, not written to metrics.json, as it depends on which runs
+are compared:
+- `gap_vs_best` = best optimum − achieved, `eff_vs_best` = achieved / best optimum
+- `cost_vs_min` = true cost / the lowest true cost among them. Budgets are far above costs, so efficiency stays near
+  1; with the same tasks sold, the whole welfare gap is in cost, and this shows it
+- `welfare.true_cost`: the winners' true cost; `welfare.bundling_gain` = truthful_comb − truthful_per_task, what
+  selling bundles is worth on this run's own bids (0 when nobody offered a bundle)
+
+## Ex-post individual rationality
+
+`market.bidder_ir_violations` counts awards paid below the cost **as bid**; truthful bidders under VCG never have any.
+`market.bidder_ir_violations_ex_post` (table: `IR_x_post`) counts awards paid below what the job **really** cost the
+winner: the realised cost if the job finished, else the cost as scheduled after queueing behind the bidder's other wins
+(`ex_post_basis` says how many of each). A bidder prices every open auction against the same free time, so winning
+several at once can push a job into dearer hours (the exposure problem); forecast error can do the same. The shortfall
+is `bidder_ir_shortfall_ex_post`, and each bidder has its own count under `bidders.<name>.ir_violations_ex_post`.
 
 ## Other data points
 

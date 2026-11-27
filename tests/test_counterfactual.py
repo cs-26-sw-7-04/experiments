@@ -195,3 +195,77 @@ def test_lost_value_tells_capacity_from_misallocation(tmp_path):
         {"alice": [(aid(1), [([t1], 2, 2.0), ([t2], 3, 3.0), ([t3], 12, 12.0)])]})
     lost = analyze.analyze(directory)["welfare"]["lost"]["tasks"]
     assert lost == {"no_offer": 0, "unprofitable": 1, "capacity": 1, "misallocated": 0}
+
+
+def test_comparison_uses_the_best_optimum_on_the_same_trace(tmp_path):
+    t1, t2 = tid(1), tid(2)
+    # alice runs the pair as one job for 6; bob is cheaper per task (4 + 4) but has no synergy
+    bundle = write_run(tmp_path / "comb", {t1: 10, t2: 10}, [{"id": aid(1), "tasks": [t1, t2], "awards": [("alice", [t1, t2], 8)]}],
+                       {"alice": [(aid(1), [([t1], 5, 5.0), ([t2], 5, 5.0), ([t1, t2], 6, 6.0)])],
+                        "bob": [(aid(1), [([t1], 4, 4.0), ([t2], 4, 4.0)])]})
+    singles = write_run(tmp_path / "per", {t1: 10, t2: 10},  # per task: one auction each, so singles only
+                        [{"id": aid(1), "tasks": [t1], "awards": [("bob", [t1], 5)]},
+                         {"id": aid(2), "tasks": [t2], "awards": [("bob", [t2], 5)]}],
+                        {"alice": [(aid(1), [([t1], 5, 5.0)]), (aid(2), [([t2], 5, 5.0)])],
+                         "bob": [(aid(1), [([t1], 4, 4.0)]), (aid(2), [([t2], 4, 4.0)])]})
+    rows = {"comb": analyze.analyze(bundle, False), "per": analyze.analyze(singles, False)}
+    assert rows["per"]["welfare"]["efficiency"] == pytest.approx(1)  # against its own, lower, optimum
+    assert rows["comb"]["welfare"]["bundling_gain"] == pytest.approx(2)
+    analyze.compare(rows)
+    assert rows["per"]["vs_best"]["gap"] == pytest.approx(2) and rows["per"]["vs_best"]["cost_ratio"] == pytest.approx(8 / 6)
+    assert rows["comb"]["vs_best"]["gap"] == pytest.approx(0)
+
+
+def test_flags_parse_both_forms_and_the_last_wins():
+    assert analyze.flags(["run-data", "--config=a.yaml", "--compute-max-power", "12", "--config=b.yaml"]) == \
+        {"config": "b.yaml", "compute_max_power": "12"}
+
+
+def test_turnaround_splits_a_job_by_flops_and_uses_the_house_clock():
+    sub = "2026-01-01T00:00:00+00:00"
+    tasks = [{"task_id": "a", "submitted_at": sub, "status": "executing", "bidder_id": "x", "auction_id": "q", "rounds": 1,
+              "spec": {"resources": {"flops": 1}}},
+             {"task_id": "b", "submitted_at": sub, "status": "executing", "bidder_id": "x", "auction_id": "q", "rounds": 1,
+              "spec": {"resources": {"flops": 3}}}]
+    events = {"x": [{"event": "bid", "auction_id": "q", "sim_time": "2024-01-01 00:00:00+00:00"},
+                    {"event": "finish", "tasks": ["a", "b"], "sim_start": "2024-01-01 00:01:00+00:00",
+                     "sim_finish": "2024-01-01 00:01:40+00:00", "energy_kwh": 0.0, "grid_kwh": 0.0}]}
+    house_bids = [{"auction_id": "q", "bidder_id": "x", "placed_at": "2026-01-01T00:00:05+00:00"}]  # house = sim + 2y + 5s
+    q = analyze.qos(tasks, [{"auction_id": "q", "closes_at": sub}], events, house_bids, {"x": 0.036})
+    # a: 60 s + 10 s (1/4 of 40 s) + 5 s; b: 60 + 40 + 5
+    assert sorted([q["turnaround_s"]["p50"], q["turnaround_s"]["p99"]]) == [75.0, 105.0]
+    assert q["energy_kwh_per_task"] == pytest.approx(0.036 * 40 / 3600 / 2)
+
+
+def test_queueing_is_scheduling_loss_not_forecast(tmp_path):
+    t1 = tid(1)
+    done = {"event": "finish", "tasks": [t1], "sim_start": "2024-01-01 00:01:00+00:00",
+            "sim_finish": "2024-01-01 00:02:00+00:00", "realised_cost": 7.5, "energy_kwh": 0.0, "grid_kwh": 0.0}
+    queued = {"event": "award", "auction_id": aid(1), "tasks": [t1], "true_cost": 4.0, "scheduled_cost": 7.0,
+              "delay_s": 60.0, "deadline_miss": False, "sim_start": "2024-01-01 00:01:00+00:00",
+              "sim_finish": "2024-01-01 00:02:00+00:00"}
+    directory = write_run(tmp_path, {t1: 10}, [{"id": aid(1), "tasks": [t1], "awards": [("alice", [t1], 4)]}],
+                          {"alice": [(aid(1), [([t1], 4, 4.0)])]}, {"alice": [queued, done]})
+    m = analyze.analyze(directory, False)
+    w = m["welfare"]
+    assert w["losses"]["scheduling"] == pytest.approx(3) and w["losses"]["forecast"] == pytest.approx(0.5)
+    assert w["realised"] == pytest.approx(10 - 7.5)
+    assert m["qos"]["queueing"]["awards"] == 1 and m["qos"]["queueing"]["delay_s"]["p50"] == 60
+
+
+def test_ex_post_ir_catches_a_queued_job_paid_below_its_cost(tmp_path):
+    t1, t2 = tid(1), tid(2)
+    when = {"sim_start": "2024-01-01 00:01:00+00:00", "sim_finish": "2024-01-01 00:02:00+00:00"}
+    # alice is paid her ask on both; t2 was queued behind t1 and now costs 7 against a payment of 5
+    events = {"alice": [
+        {"event": "award", "auction_id": aid(1), "tasks": [t1], "true_cost": 4.0, "scheduled_cost": 4.0, "delay_s": 0, **when},
+        {"event": "award", "auction_id": aid(2), "tasks": [t2], "true_cost": 4.5, "scheduled_cost": 7.0, "delay_s": 60, **when},
+        {"event": "finish", "tasks": [t1], "realised_cost": 4.0, "energy_kwh": 0.0, "grid_kwh": 0.0, **when}]}
+    directory = write_run(tmp_path, {t1: 10, t2: 10},
+                          [{"id": aid(1), "tasks": [t1], "awards": [("alice", [t1], 5)]},
+                           {"id": aid(2), "tasks": [t2], "awards": [("alice", [t2], 5)]}],
+                          {"alice": [(aid(1), [([t1], 5, 4.0)]), (aid(2), [([t2], 5, 4.5)])]}, events)
+    market = analyze.analyze(directory, False)["market"]
+    assert market["bidder_ir_violations"] == 0  # as bid, VCG's guarantee holds
+    assert market["bidder_ir_violations_ex_post"] == 1 and market["bidder_ir_shortfall_ex_post"] == pytest.approx(2)
+    assert market["ex_post_basis"] == {"realised": 1, "scheduled": 1, "bid": 0}

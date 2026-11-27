@@ -65,13 +65,15 @@ Implemented in `experiments/analyze.py` and written to `metrics.json` under `qos
 | Metric | Key | Notes |
 |---|---|---|
 | Time-to-award | `time_to_award_s` (n, mean, p50, p95, p99) | House clock: closing time of the winning auction minus task submit time. An upper bound within one tick of the real award. |
-| Makespan | `makespan_s` | Bidder's simulated time, promised finish minus start, per award. |
+| Turnaround | `turnaround_s` | Per task: submit time to the task's own result, on the house's clock (the bidder's simulated time is shifted by the median gap between its bid times and the house's `placed_at`, so it is accurate to about one bidder tick). Within a job, tasks run back to back in the logged order for a time in proportion to their FLOPs. Counts queueing, and is comparable between bundled and per-task runs. Needs `bids.json`. |
+| Job runtime | `makespan_s` (table: `job_p95_s`) | Bidder's simulated time, promised finish minus start, per award (job). A bundle is one job, so this is longer for bundled runs by construction; compare `turnaround_s` instead. |
+| Queued jobs | `queueing` (awards, of, delay_s) | Won jobs that had to wait for the bidder's other work (they were priced against the same free time), and the wait in simulated seconds. Table: `queued`, the share of awards. |
 | Completion rate | `completion_rate` | Tasks with a bidder `finish` event / tasks awarded, at export time. |
 | Expiry / give-up rate | `expiry_rate` | `expired` + `unallocated` tasks / submitted. |
 | Utilisation | `utilisation` (per bidder) | Promised busy time / the bidder's own simulated span (bidders replay different dates). |
 | Fairness | `fairness_wins` | Jain's index over tasks won per bidder (bidders with no wins count as 0). |
-| Energy per task | `energy_kwh_per_task`, `grid_kwh_per_task` | From the bidders' `finish` events. |
-| Green share | `green_share` | 1 − grid / total task energy: the share run on the sites' own surplus. |
+| Energy per task | `energy_kwh_per_task`, `grid_kwh_per_task` | Job runtime × the bidder's marginal power (max − idle, from its config and flags in `bidders-values.yaml`). The bidders' own measurement, `energy_kwh_per_task_logged`, misses the start of a job whose award they noticed a tick late, so it is lower, and more so with many small jobs. |
+| Green share | `green_share` | 1 − grid / energy as the bidders logged them: the share run on the sites' own surplus. `grid_kwh_per_task` applies it to the runtime-based energy. |
 | Throughput | `throughput_tasks_per_min` | Awarded tasks / wall time from first submit to last award. |
 
 Not implemented: live clearing latency (the house does not record how long `clear` takes; use `make scalability` for solver time). Deadline compliance is not measured because bidders only bid when the estimated finish is before the deadline. Tested on synthetic result files only, not on a cluster run.

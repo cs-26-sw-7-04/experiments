@@ -1,0 +1,19 @@
+# Like truthful-baseline, but bundles have a random true-cost synergy (Bidder-Simulation --bundle-synergy): half the
+# combinations a bidder can run as one job cost up to 30% less than their tasks apart, drawn per bidder. Bids stay
+# truthful. Compare synergy-comb with synergy-per-task: per-task auctions cannot sell the synergy.
+name: synergy-comb
+seed: 1
+trace: {preset: light, tasks: 30}   # presets are in sudoku-solver-alignment/seeded_submitter.py
+price_unit: 1.0e-9                   # currency per auction unit (see run_experiment.py)
+house:
+  engine: vcg                        # vcg | pay-as-bid
+  solver: vcg_combinatorial          # vcg_combinatorial | per-task | brute-force
+  grouper_size: 5                    # <= bidders x max_bundle_size, and C(8,1..3)=92 bundles fit the 128 cap
+  bidding_window: PT1M
+  max_rounds: 50
+  tick: PT10S
+bidders:                             # name = node label and API key prefix (alice-key); config is inside the bidder image
+  - {name: alice, config: configs/hardware_bidders/jetson_truthful_mexico.yaml, args: ["--start-time=2022-09-01T00:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
+  - {name: bob,   config: configs/hardware_bidders/jetson_truthful_mexico.yaml, args: ["--start-time=2023-02-01T12:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
+  - {name: carol, config: configs/hardware_bidders/jetson_truthful_aau.yaml, args: ["--start-time=2026-07-02T16:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
+  - {name: dave,  config: configs/hardware_bidders/jetson_truthful_aau.yaml, args: ["--start-time=2026-05-21T16:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
