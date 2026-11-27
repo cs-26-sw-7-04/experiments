@@ -5,8 +5,8 @@
 # A bidder's config is <profile>_<dataset>.yaml inside the bidder image (Bidder-Simulation/configs/).
 base:
   seed: 1
-  trace: {preset: light, tasks: 40}   # presets are in sudoku-solver/seeded_submitter.py
-  house: {grouper_size: 8, bidding_window: PT1M, max_rounds: 3, tick: PT10S}   # grouper_size <= bidders x max_bundle_size, so one bundle each can clear an auction
+  trace: {preset: light, tasks: 30}   # presets are in sudoku-solver/seeded_submitter.py
+  house: {grouper_size: 5, bidding_window: PT1M, max_rounds: 3, tick: PT10S}   # grouper_size <= bidders x max_bundle_size, so one bundle each can clear an auction
   drain_s: 600000000                        # wait for won jobs to finish, so realised welfare covers every award
   start_offset_days_per_seed: 0       # e.g. 7: each seed also replays a different week of weather
   price_unit: 1.0e-9                  # currency per auction unit; budgets and asks are integers in it
@@ -25,7 +25,3 @@ strategies:                           # bidder -> profile; `default` covers the 
   markup-10:   {default: hardware_bidders/jetson_0.10_markup}
   underbid-10: {default: hardware_bidders/jetson_0.10_underbid}
   mixed:       {default: hardware_bidders/jetson_truthful, alice: hardware_bidders/jetson_0.10_markup, bob: hardware_bidders/jetson_0.10_markup}
-  truthful-b8:    {default: hardware_bidders/jetson_truthful_b8}   # *-b8: same profiles with max_bundle_size 8
-  markup-10-b8:   {default: hardware_bidders/jetson_0.10_markup_b8}
-  underbid-10-b8: {default: hardware_bidders/jetson_0.10_underbid_b8}
-  mixed-b8:       {default: hardware_bidders/jetson_truthful_b8, alice: hardware_bidders/jetson_0.10_markup_b8, bob: hardware_bidders/jetson_0.10_markup_b8}
