@@ -3,6 +3,7 @@ name: truthful-baseline
 seed: 1
 trace: {preset: light, tasks: 30}   # presets are in sudoku-solver-alignment/seeded_submitter.py
 price_unit: 1.0e-9                   # currency per auction unit (see run_experiment.py)
+operational_cost_per_min: 9.5e-5      # hardware depreciation: 150 / (3 years x 525 960 min) at full use. See OPERATIONAL_COST.md
 house:
   engine: vcg                        # vcg | pay-as-bid
   solver: vcg_combinatorial          # vcg_combinatorial | per-task | brute-force

@@ -10,7 +10,7 @@ base:
   drain_s: 600000000                        # wait for won jobs to finish, so realised welfare covers every award
   start_offset_days_per_seed: 0       # e.g. 7: each seed also replays a different week of weather
   price_unit: 1.0e-9                  # currency per auction unit; budgets and asks are integers in it
-  operational_cost_per_min: 1.0e-7    # bidders' non-electricity cost, currency per minute
+  operational_cost_per_min: 9.5e-5    # hardware depreciation: 150 / (3 years x 525 960 min) at full use. See OPERATIONAL_COST.md
 bidders:
   - {name: alice, dataset: mexico, args: ["--start-time=2022-09-01T00:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
   - {name: bob,   dataset: mexico, args: ["--start-time=2023-02-01T12:00:00Z", "--bundle-synergy=0.3", "--synergy-share=0.5"]}
