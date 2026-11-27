@@ -6,7 +6,7 @@ price_unit: 1.0e-9                   # currency per auction unit (see run_experi
 house:
   engine: vcg                        # vcg | pay-as-bid
   solver: vcg_combinatorial          # vcg_combinatorial | per-task | brute-force
-  grouper_size: 64
+  grouper_size: 8
   bidding_window: PT1M
   max_rounds: 3
   tick: PT1S
