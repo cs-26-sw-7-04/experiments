@@ -6,7 +6,7 @@
 base:
   seed: 1
   trace: {preset: light, tasks: 30}   # presets are in sudoku-solver/seeded_submitter.py
-  house: {grouper_size: 5, bidding_window: PT1M, max_rounds: 3, tick: PT10S}   # grouper_size <= bidders x max_bundle_size, so one bundle each can clear an auction
+  house: {grouper_size: 5, bidding_window: PT1M, max_rounds: 50, tick: PT10S}   # grouper_size <= bidders x max_bundle_size, so one bundle each can clear an auction
   drain_s: 600000000                        # wait for won jobs to finish, so realised welfare covers every award
   start_offset_days_per_seed: 0       # e.g. 7: each seed also replays a different week of weather
   price_unit: 1.0e-9                  # currency per auction unit; budgets and asks are integers in it
