@@ -20,6 +20,7 @@ mechanisms:
   vcg-comb:     {engine: vcg,        solver: vcg_combinatorial}
   vcg-per-task: {engine: vcg,        solver: per-task}
   pab-comb:     {engine: pay-as-bid, solver: vcg_combinatorial}
+  pab-random:   {engine: pay-as-bid, solver: random, solver_options: {seed: 1}}
 strategies:                           # bidder -> profile; `default` covers the bidders not named
   truthful:    {default: hardware_bidders/jetson_truthful}
   markup-10:   {default: hardware_bidders/jetson_0.10_markup}
