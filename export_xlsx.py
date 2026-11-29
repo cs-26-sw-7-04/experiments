@@ -6,13 +6,17 @@
 Sheets:
   Runs       one row per results/<config>/seed-<n>/metrics.json, every numeric metric flattened to a dotted
              column name (as aggregate.py does). Pure data, rewritten on every export.
+  Summary    one row per config (mechanism x strategy), one column per measure: the average over every seed in
+             Runs of (run / reference config's run on the same seed - 1). More seeds just enlarge the sample.
+  Paired     the per-run changes Summary averages; rebuilt on every export.
   Settings   the baseline config, the reference strategy and mechanism, and the seeds to compare (inputs).
   <compare>  one sheet per metric: per config, the mean and the average over seeds of (run / reference run on
              the same seed - 1), against three references; then mechanism x strategy matrices of the same numbers.
              The metric cell at the top can be changed to any column name in Runs.
 
-Refreshing an existing workbook rewrites Runs only and adds configs, mechanisms and strategies it has not seen to
-the first free slots of each comparison sheet, so the formulas, settings and anything else edited by hand stay.
+Refreshing an existing workbook rewrites Runs and Paired only, creates Summary if it is missing, and adds configs,
+mechanisms and strategies it has not seen to the first free slots of Summary and each comparison sheet, so the
+formulas, settings and anything else edited by hand stay.
 """
 import argparse
 import json
@@ -146,7 +150,13 @@ def build_readme(ws):
         ("What it holds", BOLD),
         ("Runs: one row per results/<config>/seed-<n>/metrics.json; nested metrics flattened to dotted names "
          "(welfare.realised, market.payments, bidders.alice.utility, ...).", PLAIN),
-        ("Settings: baseline config, reference strategy, reference mechanism and the seeds to compare.", PLAIN),
+        ("Summary: one row per config (mechanism--strategy), one column per measure; each cell is the average over "
+         "all seeds of the paired % change against the reference config (the Settings baseline by default). "
+         "It reads every seed in Runs, so more seeds give a larger sample; n seeds = how many were paired. "
+         "Measure names in its row 8 can be changed to any column of Runs.", PLAIN),
+        ("Paired: the per-run changes behind Summary, one row per Runs row. Rebuilt by every export.", PLAIN),
+        ("Settings: baseline config, reference strategy, reference mechanism and the seeds to compare "
+         "(the seed list applies to the comparison sheets, not Summary).", PLAIN),
         ("Comparison sheets (Realised welfare, Achieved welfare, Custom metric): per config, the mean of the metric "
          "and the paired change against three references.", PLAIN),
         ("", PLAIN),
@@ -175,7 +185,7 @@ def build_readme(ws):
     ]
     for r, (text, font) in enumerate(lines, 1):
         ws.cell(r, 1, text).font = font
-    ws["A20"].fill = INPUT
+    ws.cell(next(r for r, (t, _) in enumerate(lines, 1) if t.startswith("Yellow fill")), 1).fill = INPUT
     ws.column_dimensions["A"].width = 150
 
 
@@ -348,6 +358,120 @@ def update_labels(ws, runs: list[dict]):
     return added
 
 
+# --- Summary and Paired ---------------------------------------------------------------------------------------
+
+SUMMARY = "Summary"
+PAIRED = "Paired"
+SUMMARY_MEASURES = [
+    "welfare.realised", "welfare.achieved", "welfare.efficiency_realised", "allocation_rate",
+    "market.payments", "market.submitter_surplus", "market.bidder_utility", "market.overpayment_ratio",
+    "qos.time_to_award_s.mean", "qos.turnaround_s.mean", "qos.completion_rate",
+    "qos.throughput_tasks_per_min", "qos.energy_kwh_per_task",
+]
+MEASURE_SLOTS = 25           # measure columns in Summary (defaults first, the rest free)
+PAIRED_SLACK = 200           # Paired rows beyond the exported runs, for rows pasted into Runs by hand
+S_HEAD, S_IDX, S_FIRST = 8, 9, 10   # Summary: measure names, their Runs column, first config row
+S_LAST = S_FIRST + CONFIG_SLOTS - 1
+S_MEASURE0 = 5               # column E: first measure
+P_MEASURE0 = 4               # column D of Paired: first measure
+
+
+def build_summary(ws):
+    ws["A1"], ws["A1"].font = "Summary: average % change against the reference config, over all seeds", TITLE
+    ws["A2"] = ("Each cell: for every seed where both this config and the reference config have a run, "
+                "change = run / reference run on that seed - 1; the cell is the plain average of those changes.")
+    ws["A3"] = ("Every seed in Runs is used (not only those in Settings), so more seeds simply give a larger sample. "
+                "Per-run changes are on the Paired sheet. Measure names in row 8 can be any column name of Runs.")
+    ws["A2"].font = ws["A3"].font = NOTE
+    ws["A5"], ws["A5"].font = "Reference config", BOLD
+    ws["B5"] = "=Settings!$B$4"
+    ws["B5"].font, ws["B5"].fill = GREEN, INPUT
+    ws["C5"], ws["C5"].font = "Linked to the baseline in Settings; type a config name here to override.", NOTE
+
+    for letter, text in {"A": "config", "B": "mechanism", "C": "strategy", "D": "n seeds"}.items():
+        cell = ws[f"{letter}{S_HEAD}"]
+        cell.value, cell.font, cell.fill, cell.border = text, BOLD, HEAD, THIN
+        cell.alignment = Alignment(wrap_text=True, vertical="bottom")
+    ws.cell(S_IDX, 1, "its column in Runs").font = NOTE
+    for j in range(MEASURE_SLOTS):
+        c = S_MEASURE0 + j
+        head = ws.cell(S_HEAD, c, SUMMARY_MEASURES[j] if j < len(SUMMARY_MEASURES) else None)
+        head.font, head.fill, head.border = Font(name=FONT, bold=True, color="0000FF"), INPUT, THIN
+        head.alignment = Alignment(wrap_text=True, vertical="bottom")
+        h = f"{col(c)}${S_HEAD}"
+        idx = ws.cell(S_IDX, c, f'=IF({h}="","",IFERROR(MATCH({h},Runs!$1:$1,0),"not found"))')
+        idx.font, idx.alignment = NOTE, Alignment(horizontal="center")
+        ws.column_dimensions[col(c)].width = 15
+
+    pa, pc = f"{PAIRED}!$A$2:$A${MAX_RUN_ROW}", f"{PAIRED}!$C$2:$C${MAX_RUN_ROW}"
+    for r in range(S_FIRST, S_LAST + 1):
+        a = f"$A{r}"
+        ws[f"A{r}"].fill, ws[f"A{r}"].font = INPUT, BLUE
+        ws[f"B{r}"] = f'=IF({a}="","",IFERROR(LEFT({a},FIND("--",{a})-1),""))'
+        ws[f"C{r}"] = f'=IF({a}="","",IFERROR(MID({a},FIND("--",{a})+2,200),""))'
+        ws[f"D{r}"] = f'=IF({a}="","",SUMIFS({pc},{pa},{a}))'
+        for j in range(MEASURE_SLOTS):
+            p = col(P_MEASURE0 + j)
+            cell = ws.cell(r, S_MEASURE0 + j, (
+                f'=IF(OR({a}="",{col(S_MEASURE0 + j)}${S_HEAD}=""),"",'
+                f'IFERROR(AVERAGEIFS({PAIRED}!${p}$2:${p}${MAX_RUN_ROW},{pa},{a}),""))'))
+            cell.number_format, cell.font = PCT, PLAIN
+    ws.conditional_formatting.add(
+        f"{col(S_MEASURE0)}{S_FIRST}:{col(S_MEASURE0 + MEASURE_SLOTS - 1)}{S_LAST}",
+        ColorScaleRule(start_type="num", start_value=-0.5, start_color="F8696B", mid_type="num", mid_value=0,
+                       mid_color="FFFFFF", end_type="num", end_value=0.5, end_color="63BE7B"))
+    for letter, w in {"A": 30, "B": 14, "C": 13, "D": 8}.items():
+        ws.column_dimensions[letter].width = w
+    ws.row_dimensions[S_HEAD].height = 45
+    ws.freeze_panes = f"{col(S_MEASURE0)}{S_FIRST}"
+
+
+def write_paired(ws, n_runs: int):
+    """One row per Runs row: the run's change against the reference run on the same seed, per Summary measure."""
+    ws.delete_rows(1, ws.max_row)
+    heads = ["config", "seed", "reference run on seed"]
+    for c, text in enumerate(heads, 1):
+        cell = ws.cell(1, c, text)
+        cell.font, cell.fill, cell.border = BOLD, HEAD, THIN
+    for j in range(MEASURE_SLOTS):
+        cell = ws.cell(1, P_MEASURE0 + j, f'=IF({SUMMARY}!{col(S_MEASURE0 + j)}${S_HEAD}="","",'
+                                          f'{SUMMARY}!{col(S_MEASURE0 + j)}${S_HEAD})')
+        cell.font, cell.fill, cell.border = Font(name=FONT, bold=True, color="008000"), HEAD, THIN
+        ws.column_dimensions[col(P_MEASURE0 + j)].width = 15
+    ref = f"{SUMMARY}!$B$5"
+    last = min(n_runs + 1 + PAIRED_SLACK, MAX_RUN_ROW)
+    for i in range(2, last + 1):
+        ws[f"A{i}"] = f'=IF(Runs!$A{i}="","",Runs!$A{i})'
+        ws[f"B{i}"] = f'=IF($A{i}="","",Runs!$B{i})'
+        ws[f"C{i}"] = f'=IF($A{i}="","",IF(COUNTIFS({CFG},{ref},{SEED},$B{i})>0,1,0))'
+        for j in range(MEASURE_SLOTS):
+            k = f"{SUMMARY}!{col(S_MEASURE0 + j)}${S_IDX}"
+            own = f"INDEX(Runs!$A{i}:${MAX_RUN_COL}{i},1,{k})"
+            base = (f"AVERAGEIFS(INDEX(Runs!$A$2:${MAX_RUN_COL}${MAX_RUN_ROW},0,{k}),"
+                    f"{CFG},{ref},{SEED},$B{i})")
+            ws.cell(i, P_MEASURE0 + j, (
+                f'=IF(OR($A{i}="",$C{i}<>1,NOT(ISNUMBER({k}))),"",'
+                f'IF(NOT(ISNUMBER({own})),"",IFERROR({own}/{base}-1,"")))')).number_format = PCT
+    ws.freeze_panes = f"{col(P_MEASURE0)}2"
+    ws.column_dimensions["A"].width = 30
+    ws.column_dimensions["C"].width = 12
+    ws.row_dimensions[1].height = 45
+    for c in range(1, P_MEASURE0 + MEASURE_SLOTS):
+        ws.cell(1, c).alignment = Alignment(wrap_text=True, vertical="bottom")
+
+
+def ensure_summary(wb, runs: list[dict]):
+    """Create Summary if missing, add new configs to its free rows, and rebuild Paired for the current runs."""
+    if SUMMARY not in wb.sheetnames:
+        build_summary(wb.create_sheet(SUMMARY, wb.sheetnames.index("Runs") + 1))
+    configs = ordered(sorted(r["config"] for r in runs))
+    ws = wb[SUMMARY]
+    added = fill_slots(ws, [ws.cell(r, 1) for r in range(S_FIRST, S_LAST + 1)], configs)
+    paired = wb[PAIRED] if PAIRED in wb.sheetnames else wb.create_sheet(PAIRED)
+    write_paired(paired, len(runs))
+    return added
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--results", type=Path, default=ROOT / "results")
@@ -367,6 +491,9 @@ def main():
                 added = update_labels(wb[name], runs)
                 if added:
                     print(f"  {name}: added {', '.join(added)}")
+        added = ensure_summary(wb, runs)
+        if added:
+            print(f"  {SUMMARY}: added {', '.join(added)}")
         print(f"refreshed {args.out}: {len(runs)} runs, {len(header)} columns")
     else:
         wb = Workbook()
@@ -378,6 +505,7 @@ def main():
             ws = wb.create_sheet(name)
             build_compare(ws, metric, len(header))
             update_labels(ws, runs)
+        ensure_summary(wb, runs)
         wb.active = wb.sheetnames.index(COMPARE_SHEETS[0][0])
         print(f"wrote {args.out}: {len(runs)} runs, {len(header)} columns")
     wb.save(args.out)
