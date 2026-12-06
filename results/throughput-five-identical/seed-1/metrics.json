@@ -1,0 +1,44 @@
+{
+ "run": {
+  "seed": 1,
+  "settled": false,
+  "stopped_early": true,
+  "tasks_submitted": 269,
+  "submission_rate_at_stop_tasks_per_second": 0.575,
+  "load_pattern": "linear-ramp",
+  "start_tasks_per_second": 0.5,
+  "end_tasks_per_second": 2.0,
+  "planned_submission_duration_s": 8000.0,
+  "actual_submission_duration_s": 491.905
+ },
+ "allocation_slo": {
+  "cohort_size": 100,
+  "window_s": 300,
+  "required_on_time": 95,
+  "submitted_tasks": 269,
+  "evaluated_tasks": 200,
+  "allocated_tasks": 93,
+  "on_time_tasks": 93,
+  "fraction_within_window": 0.465,
+  "unevaluated_tasks": 69,
+  "cohorts_passed": 0,
+  "cohort_count": 2,
+  "cohorts": [
+   {
+    "cohort": 1,
+    "submitted_tasks": 100,
+    "on_time_tasks": 63,
+    "submission_rate_tasks_per_second": 0.517,
+    "passed": false
+   },
+   {
+    "cohort": 2,
+    "submitted_tasks": 100,
+    "on_time_tasks": 30,
+    "submission_rate_tasks_per_second": 0.553,
+    "passed": false
+   }
+  ],
+  "passed": false
+ }
+}

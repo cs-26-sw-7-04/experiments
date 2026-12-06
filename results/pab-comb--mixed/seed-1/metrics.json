@@ -1,0 +1,173 @@
+{
+ "mechanism": "pay-as-bid/vcg_combinatorial",
+ "price_unit": 1e-09,
+ "tasks": 30,
+ "task_status": {
+  "executing": 29,
+  "unallocated": 1
+ },
+ "allocated": 29,
+ "allocation_rate": 0.9666666666666667,
+ "auctions": 16,
+ "avg_rounds": 1.3333333333333333,
+ "welfare": {
+  "total_value": 1518778,
+  "value_allocated": 1510023,
+  "declared": 443513,
+  "optimum": 470563.63660118036,
+  "truthful_comb": 470563.63660118036,
+  "truthful_per_task": 191546.37248912372,
+  "truthful": 470563.63660118036,
+  "achieved": 455690.8995795019,
+  "realised": 455690.8995795019,
+  "efficiency": 0.9683937817016582,
+  "efficiency_truthful": 1.0,
+  "efficiency_realised": 0.9683937817016582,
+  "normalised": 0.30003785910745473,
+  "losses": {
+   "fragmentation": 0.0,
+   "mechanism": 0.0,
+   "strategic": 14872.737021678477,
+   "scheduling": 0.0,
+   "forecast": 0.0
+  },
+  "lost": {
+   "value": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 8755
+   },
+   "tasks": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 1
+   }
+  },
+  "late": {
+   "awards": 0,
+   "tasks": 0,
+   "value": 0
+  },
+  "true_cost": 1054332.100420498,
+  "bundling_gain": 279017.26411205664,
+  "realised_coverage": 1.0
+ },
+ "market": {
+  "payments": 1066510.0,
+  "submitter_surplus": 443513.0,
+  "bidder_utility": 12177.899579501944,
+  "overpayment_ratio": 1.011550345071202,
+  "submitter_share": 0.9732759649342585,
+  "bidder_ir_violations": 0,
+  "bidder_ir_shortfall": 0,
+  "bidder_ir_violations_ex_post": 0,
+  "bidder_ir_shortfall_ex_post": 0,
+  "ex_post_basis": {
+   "realised": 13,
+   "scheduled": 0,
+   "bid": 0
+  },
+  "submitter_ir_violations": 0
+ },
+ "bidders": {
+  "alice": {
+   "awards": 0,
+   "tasks": 0,
+   "payment": 0,
+   "true_cost": 0,
+   "utility": 0,
+   "utility_realised": 0.0,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 0
+  },
+  "bob": {
+   "awards": 2,
+   "tasks": 5,
+   "payment": 133876.0,
+   "true_cost": 121704.18053127147,
+   "utility": 12171.819468728521,
+   "utility_realised": 12171.819468728521,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 12171.81995762037
+  },
+  "carol": {
+   "awards": 5,
+   "tasks": 11,
+   "payment": 442732.0,
+   "true_cost": 442728.7634421459,
+   "utility": 3.2365578541212017,
+   "utility_realised": 3.2365578541212017,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 3.2370000000082655
+  },
+  "dave": {
+   "awards": 6,
+   "tasks": 13,
+   "payment": 489902.0,
+   "true_cost": 489899.1564470807,
+   "utility": 2.8435529192647664,
+   "utility_realised": 2.8435529192647664,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 2.8439999999973224
+  }
+ },
+ "checks": {
+  "replay_mismatches": 0,
+  "house_bid_mismatches": 0,
+  "unmatched_awards": 0,
+  "unmatched_value": 0,
+  "costs_from_award_event": 0,
+  "costs_summed_from_singles": 0
+ },
+ "qos": {
+  "time_to_award_s": {
+   "n": 29,
+   "mean": 68.78000210344828,
+   "p50": 68.781706,
+   "p95": 68.836365,
+   "p99": 68.846659
+  },
+  "turnaround_s": {
+   "n": 29,
+   "mean": 255.21233972515267,
+   "p50": 234.17713200114667,
+   "p95": 455.54186400026083,
+   "p99": 502.1180770006031
+  },
+  "makespan_s": {
+   "n": 13,
+   "mean": 68.46021846153846,
+   "p50": 59.532269,
+   "p95": 129.860182,
+   "p99": 129.860182
+  },
+  "completion_rate": 1.0,
+  "expiry_rate": 0.03333333333333333,
+  "utilisation": {
+   "alice": 0.0,
+   "bob": 0.17248220952380952,
+   "carol": 0.5537073555555556,
+   "dave": 0.6864816095238095
+  },
+  "fairness_wins": 0.6674603174603174,
+  "energy_kwh_per_task": 6.819791877394637e-05,
+  "energy_kwh_per_task_logged": 6.704849348659002e-05,
+  "grid_kwh_per_task": 0.0,
+  "green_share": 1.0,
+  "throughput_tasks_per_min": 25.27338063319144,
+  "queueing": {
+   "awards": 13,
+   "of": 13,
+   "delay_s": {
+    "n": 13,
+    "mean": 148.18043584615387,
+    "p50": 144.767933,
+    "p95": 344.462526,
+    "p99": 344.462526
+   }
+  }
+ },
+ "trace_id": "e01cbb43ac38"
+}

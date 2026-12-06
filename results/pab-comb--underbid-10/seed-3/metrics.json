@@ -1,0 +1,172 @@
+{
+ "mechanism": "pay-as-bid/vcg_combinatorial",
+ "price_unit": 1e-09,
+ "tasks": 30,
+ "task_status": {
+  "executing": 30
+ },
+ "allocated": 30,
+ "allocation_rate": 1.0,
+ "auctions": 6,
+ "avg_rounds": 1.0,
+ "welfare": {
+  "total_value": 1720398,
+  "value_allocated": 1720398,
+  "declared": 616233,
+  "optimum": 493748.26030063455,
+  "truthful_comb": 493748.26030063455,
+  "truthful_per_task": 215313.90171385725,
+  "truthful": 493748.26030063455,
+  "achieved": 493556.1774673012,
+  "realised": 493556.1774673012,
+  "efficiency": 0.999610970106069,
+  "efficiency_truthful": 1.0,
+  "efficiency_realised": 0.999610970106069,
+  "normalised": 0.2868848821419818,
+  "losses": {
+   "fragmentation": 0.0,
+   "mechanism": 0.0,
+   "strategic": 192.0828333333484,
+   "scheduling": 0.0,
+   "forecast": 0.0
+  },
+  "lost": {
+   "value": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 0
+   },
+   "tasks": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 0
+   }
+  },
+  "late": {
+   "awards": 0,
+   "tasks": 0,
+   "value": 0
+  },
+  "true_cost": 1226841.8225326987,
+  "bundling_gain": 278434.3585867773,
+  "realised_coverage": 1.0
+ },
+ "market": {
+  "payments": 1104165.0,
+  "submitter_surplus": 616233.0,
+  "bidder_utility": -122676.82253269874,
+  "overpayment_ratio": 0.9000059989156189,
+  "submitter_share": 1.2485569589306302,
+  "bidder_ir_violations": 13,
+  "bidder_ir_shortfall": 122676.8225326988,
+  "bidder_ir_violations_ex_post": 13,
+  "bidder_ir_shortfall_ex_post": 122676.8225326988,
+  "ex_post_basis": {
+   "realised": 13,
+   "scheduled": 0,
+   "bid": 0
+  },
+  "submitter_ir_violations": 0
+ },
+ "bidders": {
+  "alice": {
+   "awards": 0,
+   "tasks": 0,
+   "payment": 0,
+   "true_cost": 0,
+   "utility": 0,
+   "utility_realised": 0.0,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 0
+  },
+  "bob": {
+   "awards": 2,
+   "tasks": 4,
+   "payment": 196345.0,
+   "true_cost": 218159.41833487962,
+   "utility": -21814.418334879636,
+   "utility_realised": -21814.418334879636,
+   "ir_violations_ex_post": 2,
+   "misreport_gain": -21814.418521750325
+  },
+  "carol": {
+   "awards": 6,
+   "tasks": 15,
+   "payment": 487277.0,
+   "true_cost": 541414.5420766197,
+   "utility": -54137.542076619684,
+   "utility_realised": -54137.542076619684,
+   "ir_violations_ex_post": 6,
+   "misreport_gain": -54137.54195079767
+  },
+  "dave": {
+   "awards": 5,
+   "tasks": 11,
+   "payment": 420543.0,
+   "true_cost": 467267.8621211995,
+   "utility": -46724.862121199476,
+   "utility_realised": -46724.862121199476,
+   "ir_violations_ex_post": 5,
+   "misreport_gain": -46724.86176957961
+  }
+ },
+ "checks": {
+  "replay_mismatches": 0,
+  "house_bid_mismatches": 0,
+  "unmatched_awards": 0,
+  "unmatched_value": 0,
+  "costs_from_award_event": 0,
+  "costs_summed_from_singles": 0
+ },
+ "qos": {
+  "time_to_award_s": {
+   "n": 30,
+   "mean": 60.56448356666667,
+   "p50": 60.553312,
+   "p95": 60.705866,
+   "p99": 60.715448
+  },
+  "turnaround_s": {
+   "n": 30,
+   "mean": 272.1261433998123,
+   "p50": 246.45041801035404,
+   "p95": 471.9767090007663,
+   "p99": 509.4646439999342
+  },
+  "makespan_s": {
+   "n": 13,
+   "mean": 78.4450943076923,
+   "p50": 78.793632,
+   "p95": 127.426176,
+   "p99": 127.426176
+  },
+  "completion_rate": 1.0,
+  "expiry_rate": 0.0,
+  "utilisation": {
+   "alice": 0.0,
+   "bob": 0.7525394443464593,
+   "carol": 0.8811699154547714,
+   "dave": 0.8673742111036776
+  },
+  "fairness_wins": 0.6215469613259669,
+  "energy_kwh_per_task": 7.553972044444444e-05,
+  "energy_kwh_per_task_logged": 7.44286093333333e-05,
+  "grid_kwh_per_task": 0.0,
+  "green_share": 1.0,
+  "throughput_tasks_per_min": 29.646143629636658,
+  "queueing": {
+   "awards": 13,
+   "of": 13,
+   "delay_s": {
+    "n": 13,
+    "mean": 154.72421684615387,
+    "p50": 157.370354,
+    "p95": 367.113826,
+    "p99": 367.113826
+   }
+  }
+ },
+ "trace_id": "ab2b2b8f069c"
+}

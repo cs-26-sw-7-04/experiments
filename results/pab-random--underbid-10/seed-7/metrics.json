@@ -1,0 +1,173 @@
+{
+ "mechanism": "pay-as-bid/random",
+ "price_unit": 1e-09,
+ "tasks": 30,
+ "task_status": {
+  "executing": 29,
+  "expired": 1
+ },
+ "allocated": 29,
+ "allocation_rate": 0.9666666666666667,
+ "auctions": 14,
+ "avg_rounds": 1.4,
+ "welfare": {
+  "total_value": 1519393,
+  "value_allocated": 1481332,
+  "declared": 295882,
+  "optimum": 393067.9152882187,
+  "truthful_comb": 386064.91839066136,
+  "truthful_per_task": 93747.536,
+  "truthful": 141668.82206330725,
+  "achieved": 164175.21438163286,
+  "realised": 164175.21438163286,
+  "efficiency": 0.41767645741640014,
+  "efficiency_truthful": 0.3604181785212054,
+  "efficiency_realised": 0.41767645741640014,
+  "normalised": 0.10805315963785068,
+  "losses": {
+   "fragmentation": 7002.996897557343,
+   "mechanism": 244396.0963273541,
+   "strategic": -22506.392318325612,
+   "scheduling": 0.0,
+   "forecast": 0.0
+  },
+  "lost": {
+   "value": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 38061
+   },
+   "tasks": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 1
+   }
+  },
+  "late": {
+   "awards": 0,
+   "tasks": 0,
+   "value": 0
+  },
+  "true_cost": 1317156.7856183671,
+  "bundling_gain": 292317.3823906614,
+  "realised_coverage": 1.0
+ },
+ "market": {
+  "payments": 1185450.0,
+  "submitter_surplus": 295882.0,
+  "bidder_utility": -131706.78561836714,
+  "overpayment_ratio": 0.9000067516210422,
+  "submitter_share": 1.8022330661448607,
+  "bidder_ir_violations": 16,
+  "bidder_ir_shortfall": 131706.78561836714,
+  "bidder_ir_violations_ex_post": 16,
+  "bidder_ir_shortfall_ex_post": 131706.78561836714,
+  "ex_post_basis": {
+   "realised": 16,
+   "scheduled": 0,
+   "bid": 0
+  },
+  "submitter_ir_violations": 0
+ },
+ "bidders": {
+  "alice": {
+   "awards": 0,
+   "tasks": 0,
+   "payment": 0,
+   "true_cost": 0,
+   "utility": 0,
+   "utility_realised": 0.0,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 0
+  },
+  "bob": {
+   "awards": 7,
+   "tasks": 12,
+   "payment": 559087.0,
+   "true_cost": 621204.4050848169,
+   "utility": -62117.405084816884,
+   "utility_realised": -62117.405084816884,
+   "ir_violations_ex_post": 7,
+   "misreport_gain": -62117.4046609627
+  },
+  "carol": {
+   "awards": 5,
+   "tasks": 11,
+   "payment": 359651.0,
+   "true_cost": 399608.5865471759,
+   "utility": -39957.58654717589,
+   "utility_realised": -39957.58654717589,
+   "ir_violations_ex_post": 5,
+   "misreport_gain": -39957.58703062756
+  },
+  "dave": {
+   "awards": 4,
+   "tasks": 6,
+   "payment": 266712.0,
+   "true_cost": 296343.7939863744,
+   "utility": -29631.793986374367,
+   "utility_realised": -29631.793986374367,
+   "ir_violations_ex_post": 4,
+   "misreport_gain": -29631.793653041037
+  }
+ },
+ "checks": {
+  "replay_mismatches": 0,
+  "house_bid_mismatches": 0,
+  "unmatched_awards": 0,
+  "unmatched_value": 0,
+  "costs_from_award_event": 0,
+  "costs_summed_from_singles": 0
+ },
+ "qos": {
+  "time_to_award_s": {
+   "n": 29,
+   "mean": 70.20872055172414,
+   "p50": 60.561005,
+   "p95": 130.562588,
+   "p99": 130.614534
+  },
+  "turnaround_s": {
+   "n": 29,
+   "mean": 230.56490582998455,
+   "p50": 227.37787000834942,
+   "p95": 427.25416199862957,
+   "p99": 485.65229900181293
+  },
+  "makespan_s": {
+   "n": 16,
+   "mean": 57.3181775,
+   "p50": 57.192182,
+   "p95": 117.597869,
+   "p99": 117.597869
+  },
+  "completion_rate": 1.0,
+  "expiry_rate": 0.03333333333333333,
+  "utilisation": {
+   "alice": 0.0,
+   "bob": 0.8595622244897959,
+   "carol": 0.593268669387755,
+   "dave": 0.4187830653061224
+  },
+  "fairness_wins": 0.6985049833887044,
+  "energy_kwh_per_task": 7.02751601532567e-05,
+  "energy_kwh_per_task_logged": 6.912573486590038e-05,
+  "grid_kwh_per_task": 0.0,
+  "green_share": 1.0,
+  "throughput_tasks_per_min": 13.320256312046508,
+  "queueing": {
+   "awards": 14,
+   "of": 16,
+   "delay_s": {
+    "n": 14,
+    "mean": 119.1110452857143,
+    "p50": 128.133034,
+    "p95": 276.453726,
+    "p99": 276.453726
+   }
+  }
+ },
+ "trace_id": "f01915f0079a"
+}

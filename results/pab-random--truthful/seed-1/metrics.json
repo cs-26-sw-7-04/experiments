@@ -1,0 +1,173 @@
+{
+ "mechanism": "pay-as-bid/random",
+ "price_unit": 1e-09,
+ "tasks": 30,
+ "task_status": {
+  "executing": 29,
+  "unallocated": 1
+ },
+ "allocated": 29,
+ "allocation_rate": 0.9666666666666667,
+ "auctions": 10,
+ "avg_rounds": 1.2333333333333334,
+ "welfare": {
+  "total_value": 1518778,
+  "value_allocated": 1495037,
+  "declared": 201102,
+  "optimum": 464347.97661937575,
+  "truthful_comb": 464347.97661937575,
+  "truthful_per_task": 224990.45085019822,
+  "truthful": 201108.23891594567,
+  "achieved": 201108.23891594567,
+  "realised": 201108.23891594567,
+  "efficiency": 0.43309812692646515,
+  "efficiency_truthful": 0.43309812692646515,
+  "efficiency_realised": 0.43309812692646515,
+  "normalised": 0.1324145062121954,
+  "losses": {
+   "fragmentation": 0.0,
+   "mechanism": 263239.7377034301,
+   "strategic": 0.0,
+   "scheduling": 0.0,
+   "forecast": 0.0
+  },
+  "lost": {
+   "value": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 23741
+   },
+   "tasks": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 1
+   }
+  },
+  "late": {
+   "awards": 0,
+   "tasks": 0,
+   "value": 0
+  },
+  "true_cost": 1293928.7610840544,
+  "bundling_gain": 239357.52576917753,
+  "realised_coverage": 1.0
+ },
+ "market": {
+  "payments": 1293935.0,
+  "submitter_surplus": 201102.0,
+  "bidder_utility": 6.2389159456361085,
+  "overpayment_ratio": 1.0000048216842636,
+  "submitter_share": 0.9999689773229615,
+  "bidder_ir_violations": 0,
+  "bidder_ir_shortfall": 0,
+  "bidder_ir_violations_ex_post": 0,
+  "bidder_ir_shortfall_ex_post": 0,
+  "ex_post_basis": {
+   "realised": 14,
+   "scheduled": 0,
+   "bid": 0
+  },
+  "submitter_ir_violations": 0
+ },
+ "bidders": {
+  "alice": {
+   "awards": 0,
+   "tasks": 0,
+   "payment": 0,
+   "true_cost": 0,
+   "utility": 0,
+   "utility_realised": 0.0,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 0
+  },
+  "bob": {
+   "awards": 4,
+   "tasks": 9,
+   "payment": 531823.0,
+   "true_cost": 531821.2814378964,
+   "utility": 1.7185621036333032,
+   "utility_realised": 1.7185621036333032,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 1.7189999999973224
+  },
+  "carol": {
+   "awards": 6,
+   "tasks": 13,
+   "payment": 494737.0,
+   "true_cost": 494733.91830665444,
+   "utility": 3.0816933455935214,
+   "utility_realised": 3.0816933455935214,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 3.080999999998312
+  },
+  "dave": {
+   "awards": 4,
+   "tasks": 7,
+   "payment": 267375.0,
+   "true_cost": 267373.56133950356,
+   "utility": 1.4386604964383878,
+   "utility_realised": 1.4386604964383878,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 1.4390000000021246
+  }
+ },
+ "checks": {
+  "replay_mismatches": 0,
+  "house_bid_mismatches": 0,
+  "unmatched_awards": 0,
+  "unmatched_value": 0,
+  "costs_from_award_event": 0,
+  "costs_summed_from_singles": 0
+ },
+ "qos": {
+  "time_to_award_s": {
+   "n": 29,
+   "mean": 69.71397013793104,
+   "p50": 62.478077,
+   "p95": 132.451527,
+   "p99": 132.546321
+  },
+  "turnaround_s": {
+   "n": 29,
+   "mean": 235.0958910679509,
+   "p50": 216.50321399979293,
+   "p95": 407.05346000008285,
+   "p99": 425.474839001894
+  },
+  "makespan_s": {
+   "n": 14,
+   "mean": 62.782859214285715,
+   "p50": 54.430757,
+   "p95": 129.860182,
+   "p99": 129.860182
+  },
+  "completion_rate": 1.0,
+  "expiry_rate": 0.03333333333333333,
+  "utilisation": {
+   "alice": 0.0,
+   "bob": 0.8575194661001729,
+   "carol": 0.8509737809057311,
+   "dave": 0.7449371675030142
+  },
+  "fairness_wins": 0.7031772575250836,
+  "energy_kwh_per_task": 6.735325892720307e-05,
+  "energy_kwh_per_task_logged": 6.620383363984673e-05,
+  "grid_kwh_per_task": 0.0,
+  "green_share": 1.0,
+  "throughput_tasks_per_min": 13.12694734303117,
+  "queueing": {
+   "awards": 13,
+   "of": 14,
+   "delay_s": {
+    "n": 13,
+    "mean": 122.1892993846154,
+    "p50": 128.678972,
+    "p95": 320.680087,
+    "p99": 320.680087
+   }
+  }
+ },
+ "trace_id": "e01cbb43ac38"
+}

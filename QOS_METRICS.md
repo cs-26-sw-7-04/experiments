@@ -75,6 +75,13 @@ Implemented in `experiments/analyze.py` and written to `metrics.json` under `qos
 | Energy per task | `energy_kwh_per_task`, `grid_kwh_per_task` | Job runtime × the bidder's marginal power (max − idle, from its config and flags in `bidders-values.yaml`). The bidders' own measurement, `energy_kwh_per_task_logged`, misses the start of a job whose award they noticed a tick late, so it is lower, and more so with many small jobs. |
 | Green share | `green_share` | 1 − grid / energy as the bidders logged them: the share run on the sites' own surplus. `grid_kwh_per_task` applies it to the runtime-based energy. |
 | Throughput | `throughput_tasks_per_min` | Awarded tasks / wall time from first submit to last award. |
+| Allocation SLO | `allocation_slo` | The standalone throughput test passes only when exactly 100 tasks are submitted and at least 95 have an actual house allocation timestamp within 300 seconds of submission. |
+
+Run the one-shot test with `make throughput`. It writes `allocation_slo.csv`
+with each task's submission time, allocation time, latency, and five-minute
+result. The timestamp is recorded when the clearing engine selects winners,
+before infrastructure dispatch, so this measures allocation rather than job
+execution.
 
 Not implemented: live clearing latency (the house does not record how long `clear` takes; use `make scalability` for solver time). Deadline compliance is not measured because bidders only bid when the estimated finish is before the deadline. Tested on synthetic result files only, not on a cluster run.
 

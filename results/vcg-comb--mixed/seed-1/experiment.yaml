@@ -1,0 +1,42 @@
+# Generated from matrix.yaml by make_configs.py; edit the matrix, not this file.
+name: vcg-comb--mixed
+seed: 1
+trace:
+  preset: light
+  tasks: 30
+house:
+  grouper_size: 5
+  bidding_window: PT1M
+  max_rounds: 50
+  tick: PT10S
+  engine: vcg
+  solver: vcg_combinatorial
+drain_s: 600000000
+start_offset_days_per_seed: 0
+price_unit: 1.0e-09
+operational_cost_per_min: 9.5e-05
+bidders:
+- name: alice
+  config: configs/hardware_bidders/jetson_0.10_markup_mexico.yaml
+  args:
+  - --start-time=2022-09-01T00:00:00Z
+  - --bundle-synergy=0.3
+  - --synergy-share=0.5
+- name: bob
+  config: configs/hardware_bidders/jetson_0.10_markup_mexico.yaml
+  args:
+  - --start-time=2023-02-01T12:00:00Z
+  - --bundle-synergy=0.3
+  - --synergy-share=0.5
+- name: carol
+  config: configs/hardware_bidders/jetson_truthful_aau.yaml
+  args:
+  - --start-time=2026-07-02T16:00:00Z
+  - --bundle-synergy=0.3
+  - --synergy-share=0.5
+- name: dave
+  config: configs/hardware_bidders/jetson_truthful_aau.yaml
+  args:
+  - --start-time=2026-05-21T16:00:00Z
+  - --bundle-synergy=0.3
+  - --synergy-share=0.5

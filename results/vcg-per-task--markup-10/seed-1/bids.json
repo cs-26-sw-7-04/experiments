@@ -1,0 +1,8231 @@
+[
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 30666
+   }
+  ],
+  "auction_id": "f1fe8fd3-964e-45f7-86eb-0143893dc724",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.169695Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "f1fe8fd3-964e-45f7-86eb-0143893dc724",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.233938Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "f1fe8fd3-964e-45f7-86eb-0143893dc724",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.241270Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "f1fe8fd3-964e-45f7-86eb-0143893dc724",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.581209Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "ae604201-6766-4782-bb5f-71d3759c52e8",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.174306Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "ae604201-6766-4782-bb5f-71d3759c52e8",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.242603Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "ae604201-6766-4782-bb5f-71d3759c52e8",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.249307Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "ae604201-6766-4782-bb5f-71d3759c52e8",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.585371Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 43516
+   }
+  ],
+  "auction_id": "f6dc4a02-47c0-4ada-a96d-eee6be5471ed",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.178630Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 30622
+   }
+  ],
+  "auction_id": "f6dc4a02-47c0-4ada-a96d-eee6be5471ed",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.248874Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 30622
+   }
+  ],
+  "auction_id": "f6dc4a02-47c0-4ada-a96d-eee6be5471ed",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.256728Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 30622
+   }
+  ],
+  "auction_id": "f6dc4a02-47c0-4ada-a96d-eee6be5471ed",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.589517Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "a60dfb01-a1d0-48d8-adc2-6356281e7305"
+    ],
+    "price": 144286
+   }
+  ],
+  "auction_id": "0b4ce574-98f5-4321-b367-ef5555eba20a",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.182716Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "a60dfb01-a1d0-48d8-adc2-6356281e7305"
+    ],
+    "price": 101535
+   }
+  ],
+  "auction_id": "0b4ce574-98f5-4321-b367-ef5555eba20a",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.255296Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "a60dfb01-a1d0-48d8-adc2-6356281e7305"
+    ],
+    "price": 101535
+   }
+  ],
+  "auction_id": "0b4ce574-98f5-4321-b367-ef5555eba20a",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.263464Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "a60dfb01-a1d0-48d8-adc2-6356281e7305"
+    ],
+    "price": 101535
+   }
+  ],
+  "auction_id": "0b4ce574-98f5-4321-b367-ef5555eba20a",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.593719Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "242ed27a-1ed0-4ee0-97fc-dbab3eae11f3",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.186884Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "242ed27a-1ed0-4ee0-97fc-dbab3eae11f3",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.261171Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "242ed27a-1ed0-4ee0-97fc-dbab3eae11f3",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.270078Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "242ed27a-1ed0-4ee0-97fc-dbab3eae11f3",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.597946Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "b3e3a65c-8815-4dc7-abf5-7d2dc770eccb"
+    ],
+    "price": 110881
+   }
+  ],
+  "auction_id": "6b301996-c2ed-48d8-bf01-55e60843607e",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.191043Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "b3e3a65c-8815-4dc7-abf5-7d2dc770eccb"
+    ],
+    "price": 78027
+   }
+  ],
+  "auction_id": "6b301996-c2ed-48d8-bf01-55e60843607e",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.267574Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "b3e3a65c-8815-4dc7-abf5-7d2dc770eccb"
+    ],
+    "price": 78027
+   }
+  ],
+  "auction_id": "6b301996-c2ed-48d8-bf01-55e60843607e",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.277625Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "b3e3a65c-8815-4dc7-abf5-7d2dc770eccb"
+    ],
+    "price": 78027
+   }
+  ],
+  "auction_id": "6b301996-c2ed-48d8-bf01-55e60843607e",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.602004Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 92360
+   }
+  ],
+  "auction_id": "97059e48-babd-45b1-8212-8f223e560a3e",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.195234Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "97059e48-babd-45b1-8212-8f223e560a3e",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.273593Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "97059e48-babd-45b1-8212-8f223e560a3e",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.284984Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "97059e48-babd-45b1-8212-8f223e560a3e",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.606129Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "b540ab26-24a2-4ee3-8f75-48676d1c17c6"
+    ],
+    "price": 120922
+   }
+  ],
+  "auction_id": "9f89cb17-bdb7-4357-b4ad-0bcf755ac1f2",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.199477Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "b540ab26-24a2-4ee3-8f75-48676d1c17c6"
+    ],
+    "price": 85094
+   }
+  ],
+  "auction_id": "9f89cb17-bdb7-4357-b4ad-0bcf755ac1f2",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.279951Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "b540ab26-24a2-4ee3-8f75-48676d1c17c6"
+    ],
+    "price": 85094
+   }
+  ],
+  "auction_id": "9f89cb17-bdb7-4357-b4ad-0bcf755ac1f2",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.292207Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "b540ab26-24a2-4ee3-8f75-48676d1c17c6"
+    ],
+    "price": 85094
+   }
+  ],
+  "auction_id": "9f89cb17-bdb7-4357-b4ad-0bcf755ac1f2",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.610196Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 81585
+   }
+  ],
+  "auction_id": "643716eb-f866-4f64-a748-61c4f02c57f1",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.203646Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "643716eb-f866-4f64-a748-61c4f02c57f1",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.287221Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "643716eb-f866-4f64-a748-61c4f02c57f1",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.300001Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "643716eb-f866-4f64-a748-61c4f02c57f1",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.614231Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 108123
+   }
+  ],
+  "auction_id": "dfb02407-4532-497d-84df-08f96d52cfe5",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.208093Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "dfb02407-4532-497d-84df-08f96d52cfe5",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.294403Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "dfb02407-4532-497d-84df-08f96d52cfe5",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.307003Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "dfb02407-4532-497d-84df-08f96d52cfe5",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.618189Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "1e500c03-5730-4336-a7c4-fc0a4ecf16d6"
+    ],
+    "price": 129482
+   }
+  ],
+  "auction_id": "d6218bfe-52bd-46e8-b8ed-b2ba80e1ee8e",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.212122Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "1e500c03-5730-4336-a7c4-fc0a4ecf16d6"
+    ],
+    "price": 91117
+   }
+  ],
+  "auction_id": "d6218bfe-52bd-46e8-b8ed-b2ba80e1ee8e",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.300865Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "1e500c03-5730-4336-a7c4-fc0a4ecf16d6"
+    ],
+    "price": 91117
+   }
+  ],
+  "auction_id": "d6218bfe-52bd-46e8-b8ed-b2ba80e1ee8e",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.314505Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "1e500c03-5730-4336-a7c4-fc0a4ecf16d6"
+    ],
+    "price": 91117
+   }
+  ],
+  "auction_id": "d6218bfe-52bd-46e8-b8ed-b2ba80e1ee8e",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.622200Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2ae14485-e784-4a8a-8af0-88b1321c5ab9"
+    ],
+    "price": 102111
+   }
+  ],
+  "auction_id": "96a8f670-7c30-4908-bfed-4cb41a017165",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.217706Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2ae14485-e784-4a8a-8af0-88b1321c5ab9"
+    ],
+    "price": 71856
+   }
+  ],
+  "auction_id": "96a8f670-7c30-4908-bfed-4cb41a017165",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.307916Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2ae14485-e784-4a8a-8af0-88b1321c5ab9"
+    ],
+    "price": 71856
+   }
+  ],
+  "auction_id": "96a8f670-7c30-4908-bfed-4cb41a017165",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.322233Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2ae14485-e784-4a8a-8af0-88b1321c5ab9"
+    ],
+    "price": 71856
+   }
+  ],
+  "auction_id": "96a8f670-7c30-4908-bfed-4cb41a017165",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.626238Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 20015
+   }
+  ],
+  "auction_id": "47bb1764-0571-4cb3-a43f-53104ac71d87",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.227150Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "47bb1764-0571-4cb3-a43f-53104ac71d87",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.314378Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "47bb1764-0571-4cb3-a43f-53104ac71d87",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.329839Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "47bb1764-0571-4cb3-a43f-53104ac71d87",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.630259Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 12591
+   }
+  ],
+  "auction_id": "3c2370fc-d459-4fb9-b4f8-3bfd7318f41a",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.235618Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 8861
+   }
+  ],
+  "auction_id": "3c2370fc-d459-4fb9-b4f8-3bfd7318f41a",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.323121Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 8861
+   }
+  ],
+  "auction_id": "3c2370fc-d459-4fb9-b4f8-3bfd7318f41a",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.337505Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 8861
+   }
+  ],
+  "auction_id": "3c2370fc-d459-4fb9-b4f8-3bfd7318f41a",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.634401Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "0699ca88-6287-4387-b49b-931ee8b4beb4",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.243472Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "0699ca88-6287-4387-b49b-931ee8b4beb4",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.329704Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "0699ca88-6287-4387-b49b-931ee8b4beb4",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.345254Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "0699ca88-6287-4387-b49b-931ee8b4beb4",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.638896Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "4c19e2c6-c956-4ff0-acf8-5bbf157f0c9b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.250642Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "4c19e2c6-c956-4ff0-acf8-5bbf157f0c9b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.336473Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "4c19e2c6-c956-4ff0-acf8-5bbf157f0c9b",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.352321Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "4c19e2c6-c956-4ff0-acf8-5bbf157f0c9b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.643203Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 47117
+   }
+  ],
+  "auction_id": "160145b8-9c55-4643-9508-5171ac328c28",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.257638Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "160145b8-9c55-4643-9508-5171ac328c28",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.343219Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "160145b8-9c55-4643-9508-5171ac328c28",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.358271Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "160145b8-9c55-4643-9508-5171ac328c28",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.647819Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "df7ed57f-6053-453c-8789-8cad3e750564",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.264463Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "df7ed57f-6053-453c-8789-8cad3e750564",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.350173Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "df7ed57f-6053-453c-8789-8cad3e750564",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.363942Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "df7ed57f-6053-453c-8789-8cad3e750564",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.651675Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 71135
+   }
+  ],
+  "auction_id": "7f1d2f21-354b-4255-b112-3a73689413d7",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.272208Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "7f1d2f21-354b-4255-b112-3a73689413d7",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.354997Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "7f1d2f21-354b-4255-b112-3a73689413d7",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.369760Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "7f1d2f21-354b-4255-b112-3a73689413d7",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.655562Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "954e6d9b-db24-46ff-bd4f-7f3a8776d616"
+    ],
+    "price": 104692
+   }
+  ],
+  "auction_id": "920ccdb5-60db-459c-abb2-4ef7c86050e2",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.279041Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "954e6d9b-db24-46ff-bd4f-7f3a8776d616"
+    ],
+    "price": 73672
+   }
+  ],
+  "auction_id": "920ccdb5-60db-459c-abb2-4ef7c86050e2",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.359836Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "954e6d9b-db24-46ff-bd4f-7f3a8776d616"
+    ],
+    "price": 73672
+   }
+  ],
+  "auction_id": "920ccdb5-60db-459c-abb2-4ef7c86050e2",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.375465Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "954e6d9b-db24-46ff-bd4f-7f3a8776d616"
+    ],
+    "price": 73672
+   }
+  ],
+  "auction_id": "920ccdb5-60db-459c-abb2-4ef7c86050e2",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.659531Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "f2da84f5-0294-4283-af4e-0f5f7494550a"
+    ],
+    "price": 16555
+   }
+  ],
+  "auction_id": "bf26caaa-f59b-4a5b-afcf-63b96d9b81f4",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.286125Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "f2da84f5-0294-4283-af4e-0f5f7494550a"
+    ],
+    "price": 11650
+   }
+  ],
+  "auction_id": "bf26caaa-f59b-4a5b-afcf-63b96d9b81f4",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.364759Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "f2da84f5-0294-4283-af4e-0f5f7494550a"
+    ],
+    "price": 11650
+   }
+  ],
+  "auction_id": "bf26caaa-f59b-4a5b-afcf-63b96d9b81f4",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.382247Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "f2da84f5-0294-4283-af4e-0f5f7494550a"
+    ],
+    "price": 11650
+   }
+  ],
+  "auction_id": "bf26caaa-f59b-4a5b-afcf-63b96d9b81f4",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.663415Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "d8987a92-d089-4aa4-89cf-2c68ce232853"
+    ],
+    "price": 54082
+   }
+  ],
+  "auction_id": "28e9fdae-ba1e-4cf3-9a55-54bef4fe930d",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.292091Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "d8987a92-d089-4aa4-89cf-2c68ce232853"
+    ],
+    "price": 38058
+   }
+  ],
+  "auction_id": "28e9fdae-ba1e-4cf3-9a55-54bef4fe930d",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.370550Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "d8987a92-d089-4aa4-89cf-2c68ce232853"
+    ],
+    "price": 38058
+   }
+  ],
+  "auction_id": "28e9fdae-ba1e-4cf3-9a55-54bef4fe930d",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.388310Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "d8987a92-d089-4aa4-89cf-2c68ce232853"
+    ],
+    "price": 38058
+   }
+  ],
+  "auction_id": "28e9fdae-ba1e-4cf3-9a55-54bef4fe930d",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.667445Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "021edf73-b3ad-420a-ac52-3f183c1fd110"
+    ],
+    "price": 88703
+   }
+  ],
+  "auction_id": "167e692a-88f0-41c3-8089-bbb40a03c1b5",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.298936Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "021edf73-b3ad-420a-ac52-3f183c1fd110"
+    ],
+    "price": 62421
+   }
+  ],
+  "auction_id": "167e692a-88f0-41c3-8089-bbb40a03c1b5",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.376318Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "021edf73-b3ad-420a-ac52-3f183c1fd110"
+    ],
+    "price": 62421
+   }
+  ],
+  "auction_id": "167e692a-88f0-41c3-8089-bbb40a03c1b5",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.393998Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "021edf73-b3ad-420a-ac52-3f183c1fd110"
+    ],
+    "price": 62421
+   }
+  ],
+  "auction_id": "167e692a-88f0-41c3-8089-bbb40a03c1b5",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.671557Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 130789
+   }
+  ],
+  "auction_id": "3197903f-e151-4451-9e4f-f8540fd0d63d",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.305930Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "3197903f-e151-4451-9e4f-f8540fd0d63d",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.381873Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "3197903f-e151-4451-9e4f-f8540fd0d63d",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.399609Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "3197903f-e151-4451-9e4f-f8540fd0d63d",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.675939Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 140054
+   }
+  ],
+  "auction_id": "0118dea0-25c1-45c6-a76a-47f548641de2",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.313189Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "0118dea0-25c1-45c6-a76a-47f548641de2",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.386990Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "0118dea0-25c1-45c6-a76a-47f548641de2",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.406744Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "0118dea0-25c1-45c6-a76a-47f548641de2",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.679908Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 39717
+   }
+  ],
+  "auction_id": "39ddb642-0879-4889-a759-f7b27cfe2bc0",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.320933Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "39ddb642-0879-4889-a759-f7b27cfe2bc0",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.390740Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "39ddb642-0879-4889-a759-f7b27cfe2bc0",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.413079Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "39ddb642-0879-4889-a759-f7b27cfe2bc0",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.683869Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "81e1c261-f862-4c1f-b03b-656e89b1c84d"
+    ],
+    "price": 25499
+   }
+  ],
+  "auction_id": "7d4367e4-69c9-4dd3-af92-77af6642cf1e",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.328081Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "81e1c261-f862-4c1f-b03b-656e89b1c84d"
+    ],
+    "price": 17944
+   }
+  ],
+  "auction_id": "7d4367e4-69c9-4dd3-af92-77af6642cf1e",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.395355Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "81e1c261-f862-4c1f-b03b-656e89b1c84d"
+    ],
+    "price": 17944
+   }
+  ],
+  "auction_id": "7d4367e4-69c9-4dd3-af92-77af6642cf1e",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.417621Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "81e1c261-f862-4c1f-b03b-656e89b1c84d"
+    ],
+    "price": 17944
+   }
+  ],
+  "auction_id": "7d4367e4-69c9-4dd3-af92-77af6642cf1e",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.687786Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "55544a24-d5e7-4deb-963c-476a7551a4b3",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.335410Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "55544a24-d5e7-4deb-963c-476a7551a4b3",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.400568Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "55544a24-d5e7-4deb-963c-476a7551a4b3",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.421713Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "55544a24-d5e7-4deb-963c-476a7551a4b3",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.691599Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c869e216-5c04-427f-9b6b-ebb6de112476"
+    ],
+    "price": 58697
+   }
+  ],
+  "auction_id": "95012a40-70c2-49bd-964d-0d84320ff6a0",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.343319Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c869e216-5c04-427f-9b6b-ebb6de112476"
+    ],
+    "price": 41305
+   }
+  ],
+  "auction_id": "95012a40-70c2-49bd-964d-0d84320ff6a0",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.406826Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c869e216-5c04-427f-9b6b-ebb6de112476"
+    ],
+    "price": 41305
+   }
+  ],
+  "auction_id": "95012a40-70c2-49bd-964d-0d84320ff6a0",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.425943Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c869e216-5c04-427f-9b6b-ebb6de112476"
+    ],
+    "price": 41305
+   }
+  ],
+  "auction_id": "95012a40-70c2-49bd-964d-0d84320ff6a0",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.695445Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "00aa9fac-56ae-4640-9165-9e187622af85"
+    ],
+    "price": 117226
+   }
+  ],
+  "auction_id": "b8c80589-0bff-4750-874a-7406e29df29b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:22:32.350282Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "00aa9fac-56ae-4640-9165-9e187622af85"
+    ],
+    "price": 82493
+   }
+  ],
+  "auction_id": "b8c80589-0bff-4750-874a-7406e29df29b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:22:32.412987Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "00aa9fac-56ae-4640-9165-9e187622af85"
+    ],
+    "price": 82493
+   }
+  ],
+  "auction_id": "b8c80589-0bff-4750-874a-7406e29df29b",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:22:32.430266Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "00aa9fac-56ae-4640-9165-9e187622af85"
+    ],
+    "price": 82493
+   }
+  ],
+  "auction_id": "b8c80589-0bff-4750-874a-7406e29df29b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:22:32.699532Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 30666
+   }
+  ],
+  "auction_id": "22c9b4a5-cd5f-49e5-adc9-53debde55fba",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.168773Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "22c9b4a5-cd5f-49e5-adc9-53debde55fba",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.234921Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "22c9b4a5-cd5f-49e5-adc9-53debde55fba",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.239540Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "22c9b4a5-cd5f-49e5-adc9-53debde55fba",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.582472Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "8d13191a-2b04-40a8-bb5d-21264f97c2e7",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.172938Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "8d13191a-2b04-40a8-bb5d-21264f97c2e7",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.241209Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "8d13191a-2b04-40a8-bb5d-21264f97c2e7",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.247262Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "8d13191a-2b04-40a8-bb5d-21264f97c2e7",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.586551Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 43516
+   }
+  ],
+  "auction_id": "682cde4f-0906-444e-ac88-4b5e3c8d8262",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.176982Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 30622
+   }
+  ],
+  "auction_id": "682cde4f-0906-444e-ac88-4b5e3c8d8262",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.247443Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 30622
+   }
+  ],
+  "auction_id": "682cde4f-0906-444e-ac88-4b5e3c8d8262",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.590400Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "9b2641c9-ac3e-42cb-8228-613fa96b8037",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.180964Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "9b2641c9-ac3e-42cb-8228-613fa96b8037",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.254335Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "9b2641c9-ac3e-42cb-8228-613fa96b8037",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.256109Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "9b2641c9-ac3e-42cb-8228-613fa96b8037",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.594182Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 92360
+   }
+  ],
+  "auction_id": "a0438348-2b37-4b6f-a1ec-a5726406ec73",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.184867Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "a0438348-2b37-4b6f-a1ec-a5726406ec73",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.260305Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "a0438348-2b37-4b6f-a1ec-a5726406ec73",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.261466Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "a0438348-2b37-4b6f-a1ec-a5726406ec73",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.597934Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 81585
+   }
+  ],
+  "auction_id": "920d975c-03e4-4c46-82b1-c2b047884bcc",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.188796Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "920d975c-03e4-4c46-82b1-c2b047884bcc",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.266204Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "920d975c-03e4-4c46-82b1-c2b047884bcc",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.267293Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "920d975c-03e4-4c46-82b1-c2b047884bcc",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.601707Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 108123
+   }
+  ],
+  "auction_id": "c08b7d16-7459-4c52-83a9-04acd92c2038",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.192679Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "c08b7d16-7459-4c52-83a9-04acd92c2038",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.272769Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "c08b7d16-7459-4c52-83a9-04acd92c2038",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.605522Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 20015
+   }
+  ],
+  "auction_id": "347a483c-676b-4815-9023-5db60ae5684b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.196591Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "347a483c-676b-4815-9023-5db60ae5684b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.278494Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "347a483c-676b-4815-9023-5db60ae5684b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.609269Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 12591
+   }
+  ],
+  "auction_id": "090d8b94-fe31-4104-8551-8541d70020c9",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.201332Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 8861
+   }
+  ],
+  "auction_id": "090d8b94-fe31-4104-8551-8541d70020c9",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.284099Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 8861
+   }
+  ],
+  "auction_id": "090d8b94-fe31-4104-8551-8541d70020c9",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.613522Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "0b21ba88-88ac-4acd-9df1-665969b86bcc",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.205443Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "0b21ba88-88ac-4acd-9df1-665969b86bcc",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.272411Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "0b21ba88-88ac-4acd-9df1-665969b86bcc",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.289746Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "0b21ba88-88ac-4acd-9df1-665969b86bcc",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.617718Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "8a5ff023-2fe5-4296-9975-bffb44727335",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.209428Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "8a5ff023-2fe5-4296-9975-bffb44727335",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.278375Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "8a5ff023-2fe5-4296-9975-bffb44727335",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.295427Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "8a5ff023-2fe5-4296-9975-bffb44727335",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.621985Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 47117
+   }
+  ],
+  "auction_id": "09a01455-fc76-4cda-8841-2603388fac87",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.213334Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "09a01455-fc76-4cda-8841-2603388fac87",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.284028Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "09a01455-fc76-4cda-8841-2603388fac87",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.301045Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "09a01455-fc76-4cda-8841-2603388fac87",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.625978Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "1c463d68-0730-45f0-856e-8e0551131e2f",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.218633Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "1c463d68-0730-45f0-856e-8e0551131e2f",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.289670Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "1c463d68-0730-45f0-856e-8e0551131e2f",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.307481Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "1c463d68-0730-45f0-856e-8e0551131e2f",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.629916Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 71135
+   }
+  ],
+  "auction_id": "10d298a8-08d4-431d-815b-d89b03a85405",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.226376Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "10d298a8-08d4-431d-815b-d89b03a85405",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.295355Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "10d298a8-08d4-431d-815b-d89b03a85405",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.313169Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "10d298a8-08d4-431d-815b-d89b03a85405",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.633859Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 130789
+   }
+  ],
+  "auction_id": "b8eac93d-a144-4ff1-82fe-1dee361334f9",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.234825Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "b8eac93d-a144-4ff1-82fe-1dee361334f9",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.300962Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "b8eac93d-a144-4ff1-82fe-1dee361334f9",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.318417Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "b8eac93d-a144-4ff1-82fe-1dee361334f9",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.637733Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 140054
+   }
+  ],
+  "auction_id": "e9ab9f22-f6fd-42fd-b905-f56448518e54",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.242270Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "e9ab9f22-f6fd-42fd-b905-f56448518e54",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.306720Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "e9ab9f22-f6fd-42fd-b905-f56448518e54",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.322589Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "e9ab9f22-f6fd-42fd-b905-f56448518e54",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.641504Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 39717
+   }
+  ],
+  "auction_id": "0b98b3d8-036b-48e7-80bd-073bb6f836a7",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.249277Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "0b98b3d8-036b-48e7-80bd-073bb6f836a7",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.312374Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "0b98b3d8-036b-48e7-80bd-073bb6f836a7",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.326457Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "0b98b3d8-036b-48e7-80bd-073bb6f836a7",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.645260Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "c7178e1c-680b-4fff-ba56-74a28a5074eb",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:23:42.255345Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "c7178e1c-680b-4fff-ba56-74a28a5074eb",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:23:42.318326Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "c7178e1c-680b-4fff-ba56-74a28a5074eb",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:23:42.329979Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "c7178e1c-680b-4fff-ba56-74a28a5074eb",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:23:42.649174Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 30666
+   }
+  ],
+  "auction_id": "e2a88aea-b991-4005-be27-44fd12a7c51c",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.171530Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "e2a88aea-b991-4005-be27-44fd12a7c51c",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.234968Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "e2a88aea-b991-4005-be27-44fd12a7c51c",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.241084Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "e2a88aea-b991-4005-be27-44fd12a7c51c",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.582427Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "80aafb39-a32a-4220-bfd3-6565b48e3e8a",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.176380Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "80aafb39-a32a-4220-bfd3-6565b48e3e8a",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.242152Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "80aafb39-a32a-4220-bfd3-6565b48e3e8a",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.248447Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "80aafb39-a32a-4220-bfd3-6565b48e3e8a",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.587208Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 43516
+   }
+  ],
+  "auction_id": "63615320-96a4-4b7f-bcb4-caf4cc5eb6db",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.180870Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 30622
+   }
+  ],
+  "auction_id": "63615320-96a4-4b7f-bcb4-caf4cc5eb6db",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.248277Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 30622
+   }
+  ],
+  "auction_id": "63615320-96a4-4b7f-bcb4-caf4cc5eb6db",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.591932Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "42469a3a-1b72-49ad-aa13-6b46ab1d7014",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.185109Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "42469a3a-1b72-49ad-aa13-6b46ab1d7014",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.255707Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "42469a3a-1b72-49ad-aa13-6b46ab1d7014",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.255785Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "42469a3a-1b72-49ad-aa13-6b46ab1d7014",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.596461Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 92360
+   }
+  ],
+  "auction_id": "faf62105-61a9-470a-b4d7-e4d5d32f8428",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.189197Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "faf62105-61a9-470a-b4d7-e4d5d32f8428",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.263107Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "faf62105-61a9-470a-b4d7-e4d5d32f8428",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.263476Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "faf62105-61a9-470a-b4d7-e4d5d32f8428",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.601085Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 81585
+   }
+  ],
+  "auction_id": "a3db2fbc-dd8c-4a74-a78b-97329238acf4",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.193213Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "a3db2fbc-dd8c-4a74-a78b-97329238acf4",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.268742Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "a3db2fbc-dd8c-4a74-a78b-97329238acf4",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.269960Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "a3db2fbc-dd8c-4a74-a78b-97329238acf4",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.605479Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 108123
+   }
+  ],
+  "auction_id": "c9af67ad-0f50-4350-94fe-2fcfe5f3f9e5",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.197230Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "c9af67ad-0f50-4350-94fe-2fcfe5f3f9e5",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.275086Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "c9af67ad-0f50-4350-94fe-2fcfe5f3f9e5",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.610161Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 20015
+   }
+  ],
+  "auction_id": "2dc5ca3d-9244-44b4-ab7b-f55239c26cd3",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.201412Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "2dc5ca3d-9244-44b4-ab7b-f55239c26cd3",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.280939Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "2dc5ca3d-9244-44b4-ab7b-f55239c26cd3",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.614504Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 12591
+   }
+  ],
+  "auction_id": "2dd22e08-5646-425c-a9d6-56538d59e57c",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.205517Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 8861
+   }
+  ],
+  "auction_id": "2dd22e08-5646-425c-a9d6-56538d59e57c",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.285646Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 8861
+   }
+  ],
+  "auction_id": "2dd22e08-5646-425c-a9d6-56538d59e57c",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.618689Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "30b9814c-bd7f-4c01-8486-49e7be743c9a",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.209458Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "30b9814c-bd7f-4c01-8486-49e7be743c9a",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.274977Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "30b9814c-bd7f-4c01-8486-49e7be743c9a",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.289478Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "30b9814c-bd7f-4c01-8486-49e7be743c9a",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.622745Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "97fcf37f-e05d-43e3-9da3-1fe8dd389646",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.213282Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "97fcf37f-e05d-43e3-9da3-1fe8dd389646",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.281273Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "97fcf37f-e05d-43e3-9da3-1fe8dd389646",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.293775Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "97fcf37f-e05d-43e3-9da3-1fe8dd389646",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.626819Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 47117
+   }
+  ],
+  "auction_id": "7cd9f8ef-7f03-42f7-855f-daf31b1ffeda",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.218461Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "7cd9f8ef-7f03-42f7-855f-daf31b1ffeda",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.286808Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "7cd9f8ef-7f03-42f7-855f-daf31b1ffeda",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.298548Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "7cd9f8ef-7f03-42f7-855f-daf31b1ffeda",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.630896Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "d2445b37-d218-4484-b231-21486cccb5c9",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.228134Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "d2445b37-d218-4484-b231-21486cccb5c9",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.291635Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "d2445b37-d218-4484-b231-21486cccb5c9",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.303153Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "d2445b37-d218-4484-b231-21486cccb5c9",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.635038Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 71135
+   }
+  ],
+  "auction_id": "259ef998-6f88-4a00-9f05-69afe4ce2397",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.235078Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "259ef998-6f88-4a00-9f05-69afe4ce2397",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.296288Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "259ef998-6f88-4a00-9f05-69afe4ce2397",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.308046Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "259ef998-6f88-4a00-9f05-69afe4ce2397",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.639177Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 130789
+   }
+  ],
+  "auction_id": "df5169ac-079a-465f-98cc-e6149d2d8d88",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.241309Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "df5169ac-079a-465f-98cc-e6149d2d8d88",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.301689Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "df5169ac-079a-465f-98cc-e6149d2d8d88",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.313810Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "df5169ac-079a-465f-98cc-e6149d2d8d88",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.643726Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 140054
+   }
+  ],
+  "auction_id": "74732f1d-75c8-4474-ad37-e7ed7a603e16",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.250504Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "74732f1d-75c8-4474-ad37-e7ed7a603e16",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.306786Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "74732f1d-75c8-4474-ad37-e7ed7a603e16",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.319664Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "74732f1d-75c8-4474-ad37-e7ed7a603e16",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.647776Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 39717
+   }
+  ],
+  "auction_id": "1445200f-dd2a-4fbb-8728-27d3b6d47ef8",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.257600Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "1445200f-dd2a-4fbb-8728-27d3b6d47ef8",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.312505Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "1445200f-dd2a-4fbb-8728-27d3b6d47ef8",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.323298Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "1445200f-dd2a-4fbb-8728-27d3b6d47ef8",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.651918Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "e49dc862-1e8d-4496-817f-5f9ae9c7ab8c",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:24:52.263201Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "e49dc862-1e8d-4496-817f-5f9ae9c7ab8c",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:24:52.318881Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "e49dc862-1e8d-4496-817f-5f9ae9c7ab8c",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:24:52.326922Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "e49dc862-1e8d-4496-817f-5f9ae9c7ab8c",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:24:52.656052Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 30666
+   }
+  ],
+  "auction_id": "1dbf4eac-b7f8-412a-a4b3-fd5721a3f77a",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.171723Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "1dbf4eac-b7f8-412a-a4b3-fd5721a3f77a",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.237587Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "1dbf4eac-b7f8-412a-a4b3-fd5721a3f77a",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.248636Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "1dbf4eac-b7f8-412a-a4b3-fd5721a3f77a",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.582291Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "33ea5498-68ee-408f-a50a-c6c2bdd7a3a1",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.176169Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "33ea5498-68ee-408f-a50a-c6c2bdd7a3a1",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.242910Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "33ea5498-68ee-408f-a50a-c6c2bdd7a3a1",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.255292Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "33ea5498-68ee-408f-a50a-c6c2bdd7a3a1",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.586440Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 43516
+   }
+  ],
+  "auction_id": "3b638fc3-cecb-4db5-ad30-edad8bf443fc",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.180255Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 30622
+   }
+  ],
+  "auction_id": "3b638fc3-cecb-4db5-ad30-edad8bf443fc",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.250847Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "ca6ac8c4-b10b-4af6-9ecc-ec4ad3db12bc"
+    ],
+    "price": 30622
+   }
+  ],
+  "auction_id": "3b638fc3-cecb-4db5-ad30-edad8bf443fc",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.590512Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "758221af-5664-43f5-84d5-7308efd1116e",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.184496Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "758221af-5664-43f5-84d5-7308efd1116e",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.257480Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "758221af-5664-43f5-84d5-7308efd1116e",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.263339Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "758221af-5664-43f5-84d5-7308efd1116e",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.594448Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 92360
+   }
+  ],
+  "auction_id": "9033a8b5-d503-47d0-bfe9-77f5902510a7",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.188944Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "9033a8b5-d503-47d0-bfe9-77f5902510a7",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.265947Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "9033a8b5-d503-47d0-bfe9-77f5902510a7",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.268426Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "9033a8b5-d503-47d0-bfe9-77f5902510a7",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.598343Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 81585
+   }
+  ],
+  "auction_id": "c2261dfb-ab62-481a-9e92-c138c13568ad",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.193130Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "c2261dfb-ab62-481a-9e92-c138c13568ad",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.270593Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "c2261dfb-ab62-481a-9e92-c138c13568ad",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.274214Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "c2261dfb-ab62-481a-9e92-c138c13568ad",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.602374Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 108123
+   }
+  ],
+  "auction_id": "48b49d0c-4323-4340-9fd5-1febe7045bc5",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.197405Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "48b49d0c-4323-4340-9fd5-1febe7045bc5",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.275751Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "48b49d0c-4323-4340-9fd5-1febe7045bc5",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.606391Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 20015
+   }
+  ],
+  "auction_id": "ea808df4-64ff-4403-b448-8720d97cbd8b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.201501Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "ea808df4-64ff-4403-b448-8720d97cbd8b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.281181Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "ea808df4-64ff-4403-b448-8720d97cbd8b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.610316Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 12591
+   }
+  ],
+  "auction_id": "52535c72-0e27-4a93-8c46-75ccca1dfa8c",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.205446Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 8861
+   }
+  ],
+  "auction_id": "52535c72-0e27-4a93-8c46-75ccca1dfa8c",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.286720Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "8ee7e9b4-4710-4af0-816a-70206a9dca82"
+    ],
+    "price": 8861
+   }
+  ],
+  "auction_id": "52535c72-0e27-4a93-8c46-75ccca1dfa8c",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.614357Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "cd6132f6-08b0-431e-ac54-bc0e24559a41",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.209430Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "cd6132f6-08b0-431e-ac54-bc0e24559a41",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.280377Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "cd6132f6-08b0-431e-ac54-bc0e24559a41",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.291547Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "cd6132f6-08b0-431e-ac54-bc0e24559a41",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.618289Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "aac5955c-c74d-49d5-a7b7-a555104c5b97",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.213422Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "aac5955c-c74d-49d5-a7b7-a555104c5b97",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.286362Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "aac5955c-c74d-49d5-a7b7-a555104c5b97",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.295312Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "aac5955c-c74d-49d5-a7b7-a555104c5b97",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.622208Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 47117
+   }
+  ],
+  "auction_id": "fa09b2ef-0d44-4b1e-b251-7816db98837b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.219183Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "fa09b2ef-0d44-4b1e-b251-7816db98837b",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.292924Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "fa09b2ef-0d44-4b1e-b251-7816db98837b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.300045Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "fa09b2ef-0d44-4b1e-b251-7816db98837b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.626189Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "f5acc3d7-1244-42d8-bb55-ebd4ebd0b84b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.224602Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "f5acc3d7-1244-42d8-bb55-ebd4ebd0b84b",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.298559Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "f5acc3d7-1244-42d8-bb55-ebd4ebd0b84b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.305627Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "f5acc3d7-1244-42d8-bb55-ebd4ebd0b84b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.630142Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 71135
+   }
+  ],
+  "auction_id": "a1b19c64-7f4e-45f9-b4e2-2f576d605d36",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.232164Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "a1b19c64-7f4e-45f9-b4e2-2f576d605d36",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.304139Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "a1b19c64-7f4e-45f9-b4e2-2f576d605d36",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.310255Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "a1b19c64-7f4e-45f9-b4e2-2f576d605d36",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.634243Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 130789
+   }
+  ],
+  "auction_id": "6388c5f3-cb67-4767-ae1e-b84f25eafa1f",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.241274Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "6388c5f3-cb67-4767-ae1e-b84f25eafa1f",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.310175Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "6388c5f3-cb67-4767-ae1e-b84f25eafa1f",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.315734Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "6388c5f3-cb67-4767-ae1e-b84f25eafa1f",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.638169Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 140054
+   }
+  ],
+  "auction_id": "76c7e939-f71d-41a4-aa85-80f58627eeb6",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.249833Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "76c7e939-f71d-41a4-aa85-80f58627eeb6",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.315850Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "76c7e939-f71d-41a4-aa85-80f58627eeb6",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.321404Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "76c7e939-f71d-41a4-aa85-80f58627eeb6",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.642069Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 39717
+   }
+  ],
+  "auction_id": "9c7000b3-4946-42a1-8c56-34f4a1cce733",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.257392Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "9c7000b3-4946-42a1-8c56-34f4a1cce733",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.322395Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "9c7000b3-4946-42a1-8c56-34f4a1cce733",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.325933Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "9c7000b3-4946-42a1-8c56-34f4a1cce733",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.646010Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "356be08a-0897-452f-af79-dd25558f4ad1",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:26:02.264422Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "356be08a-0897-452f-af79-dd25558f4ad1",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:26:02.328097Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "356be08a-0897-452f-af79-dd25558f4ad1",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:26:02.330294Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "356be08a-0897-452f-af79-dd25558f4ad1",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:26:02.650004Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 30666
+   }
+  ],
+  "auction_id": "ac0d20ae-e281-4c90-8abd-5c309868c7c8",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.172367Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "ac0d20ae-e281-4c90-8abd-5c309868c7c8",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.242244Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "ac0d20ae-e281-4c90-8abd-5c309868c7c8",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.248110Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "ac0d20ae-e281-4c90-8abd-5c309868c7c8",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.580771Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "45b40062-3813-4998-98d8-2e56b82ffed0",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.176617Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "45b40062-3813-4998-98d8-2e56b82ffed0",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.249692Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "45b40062-3813-4998-98d8-2e56b82ffed0",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.255409Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "45b40062-3813-4998-98d8-2e56b82ffed0",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.585087Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "180a1d31-ea7e-4ab6-ac35-888d50f1232e",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.181242Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "180a1d31-ea7e-4ab6-ac35-888d50f1232e",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.257249Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "180a1d31-ea7e-4ab6-ac35-888d50f1232e",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.261439Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "180a1d31-ea7e-4ab6-ac35-888d50f1232e",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.589469Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 92360
+   }
+  ],
+  "auction_id": "1849d431-097e-4288-b49f-84f231082849",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.185415Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "1849d431-097e-4288-b49f-84f231082849",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.262264Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "1849d431-097e-4288-b49f-84f231082849",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.266999Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "1849d431-097e-4288-b49f-84f231082849",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.593787Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 81585
+   }
+  ],
+  "auction_id": "068aad8f-80e2-4f41-9e99-e8457a5c86b6",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.189510Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "068aad8f-80e2-4f41-9e99-e8457a5c86b6",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.267804Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "068aad8f-80e2-4f41-9e99-e8457a5c86b6",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.272525Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "068aad8f-80e2-4f41-9e99-e8457a5c86b6",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.598418Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 108123
+   }
+  ],
+  "auction_id": "d02bd1ab-90bb-4bc3-ab95-638cdb653ee1",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.193572Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "d02bd1ab-90bb-4bc3-ab95-638cdb653ee1",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.273313Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "4c72a313-e0db-46ff-aac2-38eb0a8a27cc"
+    ],
+    "price": 76087
+   }
+  ],
+  "auction_id": "d02bd1ab-90bb-4bc3-ab95-638cdb653ee1",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.603449Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 20015
+   }
+  ],
+  "auction_id": "54b4cd87-0022-4e1a-ace6-254b578f1329",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.197682Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "54b4cd87-0022-4e1a-ace6-254b578f1329",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.278478Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "54b4cd87-0022-4e1a-ace6-254b578f1329",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.608033Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "30546044-cf78-4578-830b-c6c982683255",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.201947Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "30546044-cf78-4578-830b-c6c982683255",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.278387Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "30546044-cf78-4578-830b-c6c982683255",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.284699Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "30546044-cf78-4578-830b-c6c982683255",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.612668Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "f55cf1c8-616b-4fc0-8f99-d11a34ea4d40",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.205991Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "f55cf1c8-616b-4fc0-8f99-d11a34ea4d40",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.283950Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "f55cf1c8-616b-4fc0-8f99-d11a34ea4d40",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.289771Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "f55cf1c8-616b-4fc0-8f99-d11a34ea4d40",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.617012Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 47117
+   }
+  ],
+  "auction_id": "0be7c29d-e1f8-41e6-92a7-bce33ca85249",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.210107Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "0be7c29d-e1f8-41e6-92a7-bce33ca85249",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.289684Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "0be7c29d-e1f8-41e6-92a7-bce33ca85249",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.295248Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "0be7c29d-e1f8-41e6-92a7-bce33ca85249",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.621451Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "7ff3a30e-6b85-4de6-baa9-9bdb47ad1e78",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.214126Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "7ff3a30e-6b85-4de6-baa9-9bdb47ad1e78",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.295159Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "7ff3a30e-6b85-4de6-baa9-9bdb47ad1e78",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.300779Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "7ff3a30e-6b85-4de6-baa9-9bdb47ad1e78",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.625844Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 71135
+   }
+  ],
+  "auction_id": "88db0845-f8bf-4fa9-aaa2-ee85c2f206ce",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.218955Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "88db0845-f8bf-4fa9-aaa2-ee85c2f206ce",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.300668Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "88db0845-f8bf-4fa9-aaa2-ee85c2f206ce",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.305861Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "88db0845-f8bf-4fa9-aaa2-ee85c2f206ce",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.630135Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 130789
+   }
+  ],
+  "auction_id": "dc03a838-cdfd-497c-b840-e7c23ac1cf61",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.231864Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "dc03a838-cdfd-497c-b840-e7c23ac1cf61",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.307040Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "dc03a838-cdfd-497c-b840-e7c23ac1cf61",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.309752Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "dc03a838-cdfd-497c-b840-e7c23ac1cf61",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.634841Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 140054
+   }
+  ],
+  "auction_id": "4932ae57-8526-479a-8a90-6cd3938b0927",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.240888Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "4932ae57-8526-479a-8a90-6cd3938b0927",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.312176Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "4932ae57-8526-479a-8a90-6cd3938b0927",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.314599Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "4932ae57-8526-479a-8a90-6cd3938b0927",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.638978Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 39717
+   }
+  ],
+  "auction_id": "42241d53-fead-461c-8bd2-9e7e95417785",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.250721Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "42241d53-fead-461c-8bd2-9e7e95417785",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.316793Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "42241d53-fead-461c-8bd2-9e7e95417785",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.319173Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "42241d53-fead-461c-8bd2-9e7e95417785",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.642889Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "ae0e05cf-b9b8-4d4d-b67e-323bcbc2d588",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:27:12.257343Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "ae0e05cf-b9b8-4d4d-b67e-323bcbc2d588",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:27:12.323080Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "ae0e05cf-b9b8-4d4d-b67e-323bcbc2d588",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:27:12.323186Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "ae0e05cf-b9b8-4d4d-b67e-323bcbc2d588",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:27:12.646940Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 30666
+   }
+  ],
+  "auction_id": "20096169-1e5a-44dd-9a4b-cf8c1b7dc0a7",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.173253Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "20096169-1e5a-44dd-9a4b-cf8c1b7dc0a7",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.236990Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "20096169-1e5a-44dd-9a4b-cf8c1b7dc0a7",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.246414Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "20096169-1e5a-44dd-9a4b-cf8c1b7dc0a7",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.584124Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "b452f79d-fe2c-4aba-a627-8fa48da4e9f4",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.177867Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "b452f79d-fe2c-4aba-a627-8fa48da4e9f4",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.243466Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "b452f79d-fe2c-4aba-a627-8fa48da4e9f4",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.253855Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "b452f79d-fe2c-4aba-a627-8fa48da4e9f4",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.588505Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "3cb437e1-9d38-4df4-81fd-a1bbe7a66ef7",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.182272Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "3cb437e1-9d38-4df4-81fd-a1bbe7a66ef7",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.251024Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "3cb437e1-9d38-4df4-81fd-a1bbe7a66ef7",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.258379Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "3cb437e1-9d38-4df4-81fd-a1bbe7a66ef7",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.592752Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 92360
+   }
+  ],
+  "auction_id": "bfe23f72-bf6f-4c74-9bfb-ea03d5401438",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.186588Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "bfe23f72-bf6f-4c74-9bfb-ea03d5401438",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.256165Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "bfe23f72-bf6f-4c74-9bfb-ea03d5401438",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.262826Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "bfe23f72-bf6f-4c74-9bfb-ea03d5401438",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.596867Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 81585
+   }
+  ],
+  "auction_id": "4894c15f-aac3-496e-888a-441bbe1604d7",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.191111Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "4894c15f-aac3-496e-888a-441bbe1604d7",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.260602Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "4894c15f-aac3-496e-888a-441bbe1604d7",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.267449Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "4894c15f-aac3-496e-888a-441bbe1604d7",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.600961Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 20015
+   }
+  ],
+  "auction_id": "9d16db5b-9de4-4aeb-820d-fd6496bfe3f8",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.195270Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "9d16db5b-9de4-4aeb-820d-fd6496bfe3f8",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.265101Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "03700a2f-04ce-42b6-a66f-4a8c48eaa75b"
+    ],
+    "price": 14085
+   }
+  ],
+  "auction_id": "9d16db5b-9de4-4aeb-820d-fd6496bfe3f8",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.605310Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "65fc05bd-5719-4c3d-8e7c-af95169e8d1b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.199457Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "65fc05bd-5719-4c3d-8e7c-af95169e8d1b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.269643Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "65fc05bd-5719-4c3d-8e7c-af95169e8d1b",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.272357Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "65fc05bd-5719-4c3d-8e7c-af95169e8d1b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.609808Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "a621d77c-fa41-49ef-9eee-813b77374bf0",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.203442Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "a621d77c-fa41-49ef-9eee-813b77374bf0",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.274481Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "a621d77c-fa41-49ef-9eee-813b77374bf0",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.276955Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "a621d77c-fa41-49ef-9eee-813b77374bf0",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.614208Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 47117
+   }
+  ],
+  "auction_id": "fdfde79f-9915-4229-bd07-9d850d0a8cf4",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.207704Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "fdfde79f-9915-4229-bd07-9d850d0a8cf4",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.279249Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "fdfde79f-9915-4229-bd07-9d850d0a8cf4",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.283368Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "fdfde79f-9915-4229-bd07-9d850d0a8cf4",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.619025Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "5deb7b2f-805a-4cdc-93d2-f77cd7f47fad",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.211909Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "5deb7b2f-805a-4cdc-93d2-f77cd7f47fad",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.284827Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "5deb7b2f-805a-4cdc-93d2-f77cd7f47fad",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.289454Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "5deb7b2f-805a-4cdc-93d2-f77cd7f47fad",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.623301Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 71135
+   }
+  ],
+  "auction_id": "31c12a82-a49d-4bef-8997-f4a62dc4469b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.217074Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "31c12a82-a49d-4bef-8997-f4a62dc4469b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.290217Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "31c12a82-a49d-4bef-8997-f4a62dc4469b",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.295240Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "31c12a82-a49d-4bef-8997-f4a62dc4469b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.627307Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 130789
+   }
+  ],
+  "auction_id": "51e4a745-f451-4a94-8f99-e22ed3131d2c",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.227375Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "51e4a745-f451-4a94-8f99-e22ed3131d2c",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.296125Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "51e4a745-f451-4a94-8f99-e22ed3131d2c",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.300751Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "51e4a745-f451-4a94-8f99-e22ed3131d2c",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.631330Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 140054
+   }
+  ],
+  "auction_id": "a0e6ed2a-ec50-43a8-ba6e-225683c3b385",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.237114Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "a0e6ed2a-ec50-43a8-ba6e-225683c3b385",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.302010Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "a0e6ed2a-ec50-43a8-ba6e-225683c3b385",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.306596Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "a0e6ed2a-ec50-43a8-ba6e-225683c3b385",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.635259Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 39717
+   }
+  ],
+  "auction_id": "e44d92d3-50cd-4752-8ab4-e84c1a0913c9",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.244789Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "e44d92d3-50cd-4752-8ab4-e84c1a0913c9",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.307471Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "e44d92d3-50cd-4752-8ab4-e84c1a0913c9",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.313060Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "e44d92d3-50cd-4752-8ab4-e84c1a0913c9",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.639168Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "6d13d1d2-ffa0-43d1-bd0c-31481e9f91ac",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:28:22.252192Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "6d13d1d2-ffa0-43d1-bd0c-31481e9f91ac",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:28:22.312696Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "6d13d1d2-ffa0-43d1-bd0c-31481e9f91ac",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:28:22.317452Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "6d13d1d2-ffa0-43d1-bd0c-31481e9f91ac",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:28:22.643065Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 30666
+   }
+  ],
+  "auction_id": "b7b6dcd6-4d92-49b0-a4d5-4990ea98860f",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.172432Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "b7b6dcd6-4d92-49b0-a4d5-4990ea98860f",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.239858Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "b7b6dcd6-4d92-49b0-a4d5-4990ea98860f",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.246540Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "b7b6dcd6-4d92-49b0-a4d5-4990ea98860f",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.584539Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "6f22cdcd-cb27-42e5-91a9-68768b065066",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.176988Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "6f22cdcd-cb27-42e5-91a9-68768b065066",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.243737Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "6f22cdcd-cb27-42e5-91a9-68768b065066",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.251971Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "6f22cdcd-cb27-42e5-91a9-68768b065066",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.589103Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "a10fc18a-5424-4438-a0f8-be916da49888",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.181170Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "a10fc18a-5424-4438-a0f8-be916da49888",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.249227Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "a10fc18a-5424-4438-a0f8-be916da49888",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.257874Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "a10fc18a-5424-4438-a0f8-be916da49888",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.593028Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 92360
+   }
+  ],
+  "auction_id": "79f2852d-860b-457c-a507-9ba817eda700",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.185264Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "79f2852d-860b-457c-a507-9ba817eda700",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.254162Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "79f2852d-860b-457c-a507-9ba817eda700",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.263574Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "79f2852d-860b-457c-a507-9ba817eda700",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.597061Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 81585
+   }
+  ],
+  "auction_id": "91bfb05b-48a8-44b5-a909-5a426bad4d74",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.189301Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "91bfb05b-48a8-44b5-a909-5a426bad4d74",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.259216Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "91bfb05b-48a8-44b5-a909-5a426bad4d74",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.269084Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7d2ee163-1000-4f08-8084-fbf696b290cb"
+    ],
+    "price": 57412
+   }
+  ],
+  "auction_id": "91bfb05b-48a8-44b5-a909-5a426bad4d74",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.601016Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "c4141496-6004-40b3-991b-ae5b9e4aba85",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.193781Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "c4141496-6004-40b3-991b-ae5b9e4aba85",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.264829Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "c4141496-6004-40b3-991b-ae5b9e4aba85",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.275208Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "c4141496-6004-40b3-991b-ae5b9e4aba85",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.605204Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "d1d33f7d-c6d7-47d3-a41d-1743878f8a13",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.197823Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "d1d33f7d-c6d7-47d3-a41d-1743878f8a13",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.269922Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "d1d33f7d-c6d7-47d3-a41d-1743878f8a13",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.281245Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "d1d33f7d-c6d7-47d3-a41d-1743878f8a13",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.609215Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 47117
+   }
+  ],
+  "auction_id": "7ae36e32-a6ef-48e4-8e02-a5fb091a0e5e",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.201873Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "7ae36e32-a6ef-48e4-8e02-a5fb091a0e5e",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.275136Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "7ae36e32-a6ef-48e4-8e02-a5fb091a0e5e",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.286927Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "7ae36e32-a6ef-48e4-8e02-a5fb091a0e5e",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.613276Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "a4561740-4e02-4910-bfa8-83cf9c541818",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.205893Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "a4561740-4e02-4910-bfa8-83cf9c541818",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.280049Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "a4561740-4e02-4910-bfa8-83cf9c541818",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.292523Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "a4561740-4e02-4910-bfa8-83cf9c541818",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.617159Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 71135
+   }
+  ],
+  "auction_id": "29f62f8e-fdbb-47cc-806a-01bcde4819fe",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.210047Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "29f62f8e-fdbb-47cc-806a-01bcde4819fe",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.283871Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "29f62f8e-fdbb-47cc-806a-01bcde4819fe",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.297988Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "85bae5ef-1ded-42b2-8d75-dd701ca4e95e"
+    ],
+    "price": 50058
+   }
+  ],
+  "auction_id": "29f62f8e-fdbb-47cc-806a-01bcde4819fe",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.621088Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 130789
+   }
+  ],
+  "auction_id": "de652fc7-9496-48e5-91e0-d161e0c74e00",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.214131Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "de652fc7-9496-48e5-91e0-d161e0c74e00",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.288431Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "de652fc7-9496-48e5-91e0-d161e0c74e00",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.303563Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "576e9bc2-acc2-41d0-824f-272068b6089b"
+    ],
+    "price": 92037
+   }
+  ],
+  "auction_id": "de652fc7-9496-48e5-91e0-d161e0c74e00",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.625096Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 140054
+   }
+  ],
+  "auction_id": "74bc8ddf-06ac-4ccb-996f-2c17f7d632d6",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.219875Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "74bc8ddf-06ac-4ccb-996f-2c17f7d632d6",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.293553Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "74bc8ddf-06ac-4ccb-996f-2c17f7d632d6",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.308126Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "74bc8ddf-06ac-4ccb-996f-2c17f7d632d6",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.629020Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 39717
+   }
+  ],
+  "auction_id": "f50ecac7-c5bf-4d6c-baf5-d259cbdfec9c",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.228236Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "f50ecac7-c5bf-4d6c-baf5-d259cbdfec9c",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.298796Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "f50ecac7-c5bf-4d6c-baf5-d259cbdfec9c",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.312246Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "f50ecac7-c5bf-4d6c-baf5-d259cbdfec9c",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.632890Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "f967faec-88af-4f0a-9049-b9be384c018d",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:29:32.234202Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "f967faec-88af-4f0a-9049-b9be384c018d",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:29:32.304374Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "f967faec-88af-4f0a-9049-b9be384c018d",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:29:32.316411Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "f967faec-88af-4f0a-9049-b9be384c018d",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:29:32.636709Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 30666
+   }
+  ],
+  "auction_id": "36d30325-69a2-4da9-9e67-b96675f16ce9",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.173337Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "36d30325-69a2-4da9-9e67-b96675f16ce9",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.234062Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "36d30325-69a2-4da9-9e67-b96675f16ce9",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.241133Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c5302baa-35fc-4795-ac4f-a64ae7fa661d"
+    ],
+    "price": 21580
+   }
+  ],
+  "auction_id": "36d30325-69a2-4da9-9e67-b96675f16ce9",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.584597Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "39aba221-332b-46e0-be6d-8dc440f3e39d",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.177445Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "39aba221-332b-46e0-be6d-8dc440f3e39d",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.237795Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "39aba221-332b-46e0-be6d-8dc440f3e39d",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.246529Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "39aba221-332b-46e0-be6d-8dc440f3e39d",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.588880Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "0e2c32d2-fe03-4222-9032-9daf9b3076fe",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.181502Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "0e2c32d2-fe03-4222-9032-9daf9b3076fe",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.242694Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "0e2c32d2-fe03-4222-9032-9daf9b3076fe",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.253098Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "0e2c32d2-fe03-4222-9032-9daf9b3076fe",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.592874Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 92360
+   }
+  ],
+  "auction_id": "10e45e93-2dd1-48ef-8689-2f2aa2b4511a",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.185451Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "10e45e93-2dd1-48ef-8689-2f2aa2b4511a",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.247339Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "10e45e93-2dd1-48ef-8689-2f2aa2b4511a",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.258707Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "92910f90-091d-4069-8efd-4c70456698c2"
+    ],
+    "price": 64994
+   }
+  ],
+  "auction_id": "10e45e93-2dd1-48ef-8689-2f2aa2b4511a",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.596805Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "f5a89f5f-6d52-4017-a4e3-487612a63397",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.189567Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "f5a89f5f-6d52-4017-a4e3-487612a63397",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.252316Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "f5a89f5f-6d52-4017-a4e3-487612a63397",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.264412Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "f5a89f5f-6d52-4017-a4e3-487612a63397",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.600887Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "5df91e58-c443-4207-9ad9-53b31466639b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.193440Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "5df91e58-c443-4207-9ad9-53b31466639b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.257203Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "5df91e58-c443-4207-9ad9-53b31466639b",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.269458Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "5df91e58-c443-4207-9ad9-53b31466639b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.604754Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 47117
+   }
+  ],
+  "auction_id": "c8505072-a83b-4d46-846a-0ecb54b3342a",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.197588Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "c8505072-a83b-4d46-846a-0ecb54b3342a",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.261280Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "c8505072-a83b-4d46-846a-0ecb54b3342a",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.274729Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "c8505072-a83b-4d46-846a-0ecb54b3342a",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.608627Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "7d4f1cbb-eb32-4312-8397-cec13757f983",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.201614Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "7d4f1cbb-eb32-4312-8397-cec13757f983",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.265846Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "7d4f1cbb-eb32-4312-8397-cec13757f983",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.280255Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "7d4f1cbb-eb32-4312-8397-cec13757f983",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.612837Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 140054
+   }
+  ],
+  "auction_id": "b4d0d5d7-edcc-46af-a27b-3583e74c4e97",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.205848Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "b4d0d5d7-edcc-46af-a27b-3583e74c4e97",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.270841Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "b4d0d5d7-edcc-46af-a27b-3583e74c4e97",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.284774Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "7c0d9ed4-ed21-4701-b65a-230d2a080f45"
+    ],
+    "price": 98557
+   }
+  ],
+  "auction_id": "b4d0d5d7-edcc-46af-a27b-3583e74c4e97",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.617156Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 39717
+   }
+  ],
+  "auction_id": "ab396ae0-0e81-4364-8c98-ca1dc8245658",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.209889Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "ab396ae0-0e81-4364-8c98-ca1dc8245658",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.275504Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "ab396ae0-0e81-4364-8c98-ca1dc8245658",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.288716Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "ab396ae0-0e81-4364-8c98-ca1dc8245658",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.621126Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "917c830e-5b0d-452a-80ef-846fb2872454",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:30:42.213960Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "917c830e-5b0d-452a-80ef-846fb2872454",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:30:42.280346Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "917c830e-5b0d-452a-80ef-846fb2872454",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:30:42.292587Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "917c830e-5b0d-452a-80ef-846fb2872454",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:30:42.625028Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "d78352ab-9c91-4b8f-b25a-1bd20791ee18",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:31:52.175653Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "d78352ab-9c91-4b8f-b25a-1bd20791ee18",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:31:52.235722Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "d78352ab-9c91-4b8f-b25a-1bd20791ee18",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:31:52.244738Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "d78352ab-9c91-4b8f-b25a-1bd20791ee18",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:31:52.586523Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "745b8ba6-0f1b-45a3-b0cd-0542ffef0531",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:31:52.180031Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "745b8ba6-0f1b-45a3-b0cd-0542ffef0531",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:31:52.239543Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "745b8ba6-0f1b-45a3-b0cd-0542ffef0531",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:31:52.250959Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "745b8ba6-0f1b-45a3-b0cd-0542ffef0531",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:31:52.590676Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "a79c54a7-9b0a-4252-86a5-96a5d74aa30a",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:31:52.184218Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "a79c54a7-9b0a-4252-86a5-96a5d74aa30a",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:31:52.244813Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "a79c54a7-9b0a-4252-86a5-96a5d74aa30a",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:31:52.257223Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "a79c54a7-9b0a-4252-86a5-96a5d74aa30a",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:31:52.594823Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "96bc7bbf-94bc-4a4d-b0bb-b14b42784f6b",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:31:52.188382Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "96bc7bbf-94bc-4a4d-b0bb-b14b42784f6b",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:31:52.250094Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "96bc7bbf-94bc-4a4d-b0bb-b14b42784f6b",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:31:52.263020Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "96bc7bbf-94bc-4a4d-b0bb-b14b42784f6b",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:31:52.598739Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 47117
+   }
+  ],
+  "auction_id": "76923829-0bd4-491e-b3f8-20848448ebcf",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:31:52.192270Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "76923829-0bd4-491e-b3f8-20848448ebcf",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:31:52.254765Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "76923829-0bd4-491e-b3f8-20848448ebcf",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:31:52.269180Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "5d4fbb78-b073-4a08-a88d-dcb23dda51f7"
+    ],
+    "price": 33156
+   }
+  ],
+  "auction_id": "76923829-0bd4-491e-b3f8-20848448ebcf",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:31:52.602619Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "4d41de37-2251-4eb2-9791-086186dc5b01",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:31:52.196240Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "4d41de37-2251-4eb2-9791-086186dc5b01",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:31:52.260025Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "4d41de37-2251-4eb2-9791-086186dc5b01",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:31:52.273275Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "4d41de37-2251-4eb2-9791-086186dc5b01",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:31:52.606472Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 39717
+   }
+  ],
+  "auction_id": "6f592f1d-73fd-4d29-bf83-d97768cd5800",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:31:52.200541Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "6f592f1d-73fd-4d29-bf83-d97768cd5800",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:31:52.265324Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "6f592f1d-73fd-4d29-bf83-d97768cd5800",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:31:52.277513Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cc8dc39d-0584-48de-988a-903d7ca3cb31"
+    ],
+    "price": 27949
+   }
+  ],
+  "auction_id": "6f592f1d-73fd-4d29-bf83-d97768cd5800",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:31:52.610867Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "101eb6a7-573a-43fe-9b6e-4aac2659b3ac",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:31:52.204451Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "101eb6a7-573a-43fe-9b6e-4aac2659b3ac",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:31:52.270541Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "101eb6a7-573a-43fe-9b6e-4aac2659b3ac",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:31:52.281619Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "101eb6a7-573a-43fe-9b6e-4aac2659b3ac",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:31:52.614786Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 16234
+   }
+  ],
+  "auction_id": "446b8e92-b48b-4c64-98b5-86ea08b0a0f3",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:33:02.174359Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "446b8e92-b48b-4c64-98b5-86ea08b0a0f3",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:33:02.235998Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "446b8e92-b48b-4c64-98b5-86ea08b0a0f3",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:33:02.244595Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "c1ef1ff3-4991-4096-bbe1-b6e04ed5593a"
+    ],
+    "price": 11424
+   }
+  ],
+  "auction_id": "446b8e92-b48b-4c64-98b5-86ea08b0a0f3",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:33:02.587524Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "c8a5b3af-f094-4c6d-a6f9-66175e478bf4",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:33:02.178383Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "c8a5b3af-f094-4c6d-a6f9-66175e478bf4",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:33:02.239580Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "c8a5b3af-f094-4c6d-a6f9-66175e478bf4",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:33:02.249777Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "c8a5b3af-f094-4c6d-a6f9-66175e478bf4",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:33:02.592316Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "d29e9028-39af-4c1d-a5de-87c7d18a7431",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:33:02.182457Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "d29e9028-39af-4c1d-a5de-87c7d18a7431",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:33:02.244521Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "d29e9028-39af-4c1d-a5de-87c7d18a7431",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:33:02.256368Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "d29e9028-39af-4c1d-a5de-87c7d18a7431",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:33:02.596478Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "af095d15-0382-4cba-8c47-f8703169c41e",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:33:02.186280Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "af095d15-0382-4cba-8c47-f8703169c41e",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:33:02.249697Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "af095d15-0382-4cba-8c47-f8703169c41e",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:33:02.261722Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "af095d15-0382-4cba-8c47-f8703169c41e",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:33:02.600546Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "b7da2f82-bcb9-4fe6-8264-bfcebbbbf12c",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:33:02.190215Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "b7da2f82-bcb9-4fe6-8264-bfcebbbbf12c",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:33:02.255149Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "b7da2f82-bcb9-4fe6-8264-bfcebbbbf12c",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:33:02.265824Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "b7da2f82-bcb9-4fe6-8264-bfcebbbbf12c",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:33:02.604740Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "3febe486-d51f-4ae0-8dd4-391b969a58e4",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:33:02.194352Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "3febe486-d51f-4ae0-8dd4-391b969a58e4",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:33:02.260516Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "3febe486-d51f-4ae0-8dd4-391b969a58e4",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:33:02.269952Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "3febe486-d51f-4ae0-8dd4-391b969a58e4",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:33:02.608943Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "036d0ee0-1871-45b1-9444-992a1accf247",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:34:12.175844Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "036d0ee0-1871-45b1-9444-992a1accf247",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:34:12.236718Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "036d0ee0-1871-45b1-9444-992a1accf247",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:34:12.246119Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "036d0ee0-1871-45b1-9444-992a1accf247",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:34:12.587203Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "49b18c6b-8258-45cc-aba9-267266232cc0",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:34:12.179939Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "49b18c6b-8258-45cc-aba9-267266232cc0",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:34:12.240839Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "49b18c6b-8258-45cc-aba9-267266232cc0",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:34:12.252097Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "49b18c6b-8258-45cc-aba9-267266232cc0",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:34:12.591331Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 115230
+   }
+  ],
+  "auction_id": "39377511-18b3-4665-b947-104e5f492916",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:34:12.183940Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "39377511-18b3-4665-b947-104e5f492916",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:34:12.246215Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "39377511-18b3-4665-b947-104e5f492916",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:34:12.257692Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "493843d6-c693-4f32-8521-5bc0fef795b4"
+    ],
+    "price": 81088
+   }
+  ],
+  "auction_id": "39377511-18b3-4665-b947-104e5f492916",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:34:12.595555Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 15593
+   }
+  ],
+  "auction_id": "6008c427-fbc4-4a65-af89-c069489c0aca",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:34:12.188069Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "6008c427-fbc4-4a65-af89-c069489c0aca",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:34:12.252932Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "6008c427-fbc4-4a65-af89-c069489c0aca",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:34:12.261920Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "2255ec19-3709-46eb-b121-289ad1f02da5"
+    ],
+    "price": 10973
+   }
+  ],
+  "auction_id": "6008c427-fbc4-4a65-af89-c069489c0aca",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:34:12.599858Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "8ca9fb80-3e34-4694-a686-e0cf14562804",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:34:12.191948Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "8ca9fb80-3e34-4694-a686-e0cf14562804",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:34:12.258551Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "8ca9fb80-3e34-4694-a686-e0cf14562804",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:34:12.266016Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "8ca9fb80-3e34-4694-a686-e0cf14562804",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:34:12.604015Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 42157
+   }
+  ],
+  "auction_id": "de98745e-3d3a-441a-b92b-bf1582c22af6",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:35:22.173632Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "de98745e-3d3a-441a-b92b-bf1582c22af6",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:35:22.238400Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "de98745e-3d3a-441a-b92b-bf1582c22af6",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:35:22.244637Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "236375f3-e0b0-4cd0-a542-84e4e971f404"
+    ],
+    "price": 29666
+   }
+  ],
+  "auction_id": "de98745e-3d3a-441a-b92b-bf1582c22af6",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:35:22.586514Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 121063
+   }
+  ],
+  "auction_id": "6773341a-ac32-40df-beb6-e20d72919fed",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:35:22.178110Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "6773341a-ac32-40df-beb6-e20d72919fed",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:35:22.242147Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "6773341a-ac32-40df-beb6-e20d72919fed",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:35:22.248790Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "35659011-d151-4115-8eab-4b52fdbc5ad8"
+    ],
+    "price": 85193
+   }
+  ],
+  "auction_id": "6773341a-ac32-40df-beb6-e20d72919fed",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:35:22.590789Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 17875
+   }
+  ],
+  "auction_id": "2861aeda-fa47-4515-b3ad-72726a35ca70",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T17:35:22.182789Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "2861aeda-fa47-4515-b3ad-72726a35ca70",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T17:35:22.246580Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "2861aeda-fa47-4515-b3ad-72726a35ca70",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T17:35:22.253365Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "23a91cf7-aea1-46f8-8ec5-1f7281798ad3"
+    ],
+    "price": 12579
+   }
+  ],
+  "auction_id": "2861aeda-fa47-4515-b3ad-72726a35ca70",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T17:35:22.595008Z"
+ }
+]
