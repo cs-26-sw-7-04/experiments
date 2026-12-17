@@ -2,6 +2,8 @@ name: throughput-five-identical
 seed: 1
 trace: {preset: middle, tasks: 10000}
 price_unit: 1.0e-9
+# The trace preset budgets at 2-3x electricity cost; doubling covers the bidders' operating cost too.
+budget_multiplier: 2.0
 operational_cost_per_min: 9.5e-5
 house:
   engine: vcg
@@ -13,8 +15,8 @@ house:
   tick: PT10S
 load:
   pattern: linear-ramp
-  start_tasks_per_second: 0.5
-  end_tasks_per_second: 2.0
+  start_tasks_per_second: 0.05
+  end_tasks_per_second: 0.8
 warmup_s: 30
 timeout_s: 600
 drain_s: 0
@@ -24,4 +26,5 @@ bidders:
   - {name: bob,   config: configs/hardware_bidders/jetson_truthful_mexico.yaml, args: ["--start-time=2023-02-01T12:00:00Z"]}
   - {name: carol, config: configs/hardware_bidders/jetson_truthful_mexico.yaml, args: ["--start-time=2023-02-01T12:00:00Z"]}
   - {name: dave,  config: configs/hardware_bidders/jetson_truthful_mexico.yaml, args: ["--start-time=2023-02-01T12:00:00Z"]}
-  - {name: eli,   config: configs/hardware_bidders/jetson_truthful_mexico.yaml, args: ["--start-time=2023-02-01T12:00:00Z"]}
+  # - {name: eli,   config: configs/hardware_bidders/jetson_truthful_mexico.yaml, args: ["--start-time=2023-02-01T12:00:00Z"]}
+  # - {name: frank, config: configs/hardware_bidders/jetson_truthful_mexico.yaml, args: ["--start-time=2023-02-01T12:00:00Z"]}

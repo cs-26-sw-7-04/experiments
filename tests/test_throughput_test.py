@@ -9,6 +9,7 @@ from throughput_test import (
     observed_submission_rate,
     ramp_offsets,
     ready_cohort_count,
+    scale_trace_budgets,
     write_results,
 )
 
@@ -35,6 +36,21 @@ def test_ramp_offsets_cover_the_requested_tasks_and_accelerate():
     assert offsets == sorted(offsets)
     assert offsets[49] > 40
     assert offsets[49] - offsets[48] > offsets[98] - offsets[97]
+
+
+def test_budget_multiplier_raises_budgets_without_mutating_the_source_trace():
+    trace = {"tasks": [{"spec": {"max_budget": 10}}, {"spec": {"max_budget": 11}}]}
+
+    scaled = scale_trace_budgets(trace, 1.5)
+
+    assert [item["spec"]["max_budget"] for item in scaled["tasks"]] == [15, 17]
+    assert [item["spec"]["max_budget"] for item in trace["tasks"]] == [10, 11]
+
+
+@pytest.mark.parametrize("multiplier", [0.99, float("inf"), float("nan"), True])
+def test_budget_multiplier_must_be_finite_and_at_least_one(multiplier):
+    with pytest.raises(ValueError, match="budget_multiplier"):
+        scale_trace_budgets({"tasks": []}, multiplier)
 
 
 def test_slo_passes_at_95_and_fails_at_94():

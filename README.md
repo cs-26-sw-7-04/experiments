@@ -21,6 +21,10 @@ submission times. It keeps submitting while a cohort's 300-second window is
 being observed, then stops on the first confirmed failure. The results report
 the failing cohort's submission rate, the recent rate when it stopped, and the
 highest passing cohort rate.
+The throughput config doubles each trace task's budget: the trace preset bases
+budgets on electricity cost, while bidder asks also include operating costs.
+This removes an avoidable budget cap without hiding failures caused by bidder
+capacity or task deadlines; it does not guarantee every task is allocatable.
 The test measures allocation, not task execution, and exits nonzero if any
 cohort fails.
 

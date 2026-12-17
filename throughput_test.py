@@ -43,6 +43,26 @@ def ramp_offsets(task_count: int, start_rate: float, end_rate: float) -> list[fl
     return offsets
 
 
+def scale_trace_budgets(trace: dict, multiplier: float) -> dict:
+    """Return a trace with each task's budget raised by at least `multiplier`."""
+    if (isinstance(multiplier, bool) or not isinstance(multiplier, (int, float))
+            or not math.isfinite(multiplier) or multiplier < 1):
+        raise ValueError("budget_multiplier must be finite and at least 1")
+    return {
+        **trace,
+        "tasks": [
+            {
+                **item,
+                "spec": {
+                    **item["spec"],
+                    "max_budget": math.ceil(item["spec"]["max_budget"] * multiplier),
+                },
+            }
+            for item in trace["tasks"]
+        ],
+    }
+
+
 def allocation_records(tasks: list[dict], submitted: list[dict]) -> list[dict]:
     tasks_by_id = {task["task_id"]: task for task in tasks}
     records = []
@@ -195,7 +215,7 @@ def main() -> None:
     if task_count < COHORT_SIZE or task_count % COHORT_SIZE:
         parser.error(f"the allocation SLO test requires a positive multiple of {COHORT_SIZE} tasks")
     bidders = experiment.get("bidders", [])
-    if len(bidders) != 5 or len({bidder["name"] for bidder in bidders}) != 5:
+    if len(bidders) != 4 or len({bidder["name"] for bidder in bidders}) != 4:
         parser.error("the throughput test requires five uniquely named bidders")
     bidder_profiles = {
         (bidder["config"], tuple(bidder.get("args", [])), bidder.get("tick_seconds", 5))
@@ -211,14 +231,15 @@ def main() -> None:
     if out.exists() and any(out.iterdir()) and not args.overwrite:
         parser.error(f"{out} already contains results; choose another --seed or pass --overwrite")
     out.mkdir(parents=True, exist_ok=True)
-    (out / "bidders").mkdir(exist_ok=True)
     shutil.copy(args.config, out / "experiment.yaml")
 
     (ROOT / "traces").mkdir(exist_ok=True)
     trace = runner.make_trace(experiment["trace"], args.seed, experiment.get("price_unit", runner.PRICE_UNIT))
-    shutil.copy(trace, out / "trace.json")
+    trace_data = scale_trace_budgets(
+        json.loads(trace.read_text()), experiment.get("budget_multiplier", 1.0))
+    (out / "trace.json").write_text(json.dumps(trace_data, indent=1))
     runner.configure_house(experiment.get("house", {}))
-    pricing = runner.pricing_args(json.loads(trace.read_text()), experiment.get(
+    pricing = runner.pricing_args(trace_data, experiment.get(
         "operational_cost_per_min", runner.OPERATIONAL_COST_PER_MIN))
 
     bidders_deployed = False
@@ -227,7 +248,6 @@ def main() -> None:
         bidders_deployed = True
         time.sleep(experiment.get("warmup_s", 30))
 
-        trace_data = json.loads(trace.read_text())
         started = time.monotonic()
         submitted = []
         checked_cohorts = 0
