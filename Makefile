@@ -1,5 +1,6 @@
 # Run from this directory. Needs the k3d cluster and the house to be up for `run` (see ../auction-house/Makefile).
 HOUSE_RUN = uv run --quiet --project ../auction-house --with pyyaml --with scipy python
+THROUGHPUT_RUN = uv run --quiet --project ../auction-house --with pyyaml python
 EXP     ?= configs/truthful-baseline.yaml
 SEED    ?= 1
 RESULTS ?= $(wildcard results/*/seed-*)
@@ -7,7 +8,7 @@ RESULTS ?= $(wildcard results/*/seed-*)
 SEEDS   ?= 1 2 3
 CONFIGS ?= $(wildcard configs/*.yaml)
 
-.PHONY: all run analyze summary xlsx matrix matrix-all test scalability trace
+.PHONY: all run throughput analyze summary xlsx matrix matrix-all test scalability trace
 
 all:           ## make all SEEDS="1 2 3" : every config in configs/ for every seed, then one comparison table
 	@for exp in $(CONFIGS); do for seed in $(SEEDS); do \
@@ -17,6 +18,9 @@ all:           ## make all SEEDS="1 2 3" : every config in configs/ for every se
 
 run:           ## make run EXP=configs/x.yaml SEED=1 : configure, run and analyse one experiment
 	$(HOUSE_RUN) run_experiment.py $(EXP) --seed $(SEED)
+
+throughput:    ## run one standalone 100-task, five-bidder allocation SLO test
+	$(THROUGHPUT_RUN) throughput_test.py --seed $(SEED) $(THROUGHPUT_ARGS)
 
 analyze:       ## make analyze RESULTS="results/a/seed-1 results/b/seed-1" : metrics and a comparison table
 	$(HOUSE_RUN) analyze.py $(RESULTS)

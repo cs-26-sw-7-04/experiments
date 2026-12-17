@@ -1,0 +1,54 @@
+bidders:
+- apiKey: alice-key
+  args:
+  - run-data
+  - --config=configs/hardware_bidders/jetson_truthful_mexico.yaml
+  - --tick-seconds=5
+  - --price-unit=3.33333333333e-09
+  - --operational-cost=95000
+  - --start-time=2023-02-01T12:00:00Z
+  name: alice
+  nodeSelector:
+    auction/bidder: alice
+- apiKey: bob-key
+  args:
+  - run-data
+  - --config=configs/hardware_bidders/jetson_truthful_mexico.yaml
+  - --tick-seconds=5
+  - --price-unit=3.33333333333e-09
+  - --operational-cost=95000
+  - --start-time=2023-02-01T12:00:00Z
+  name: bob
+  nodeSelector:
+    auction/bidder: bob
+- apiKey: carol-key
+  args:
+  - run-data
+  - --config=configs/hardware_bidders/jetson_truthful_mexico.yaml
+  - --tick-seconds=5
+  - --price-unit=3.33333333333e-09
+  - --operational-cost=95000
+  - --start-time=2023-02-01T12:00:00Z
+  name: carol
+  nodeSelector:
+    auction/bidder: carol
+- apiKey: dave-key
+  args:
+  - run-data
+  - --config=configs/hardware_bidders/jetson_truthful_mexico.yaml
+  - --tick-seconds=5
+  - --price-unit=3.33333333333e-09
+  - --operational-cost=95000
+  - --start-time=2023-02-01T12:00:00Z
+  name: dave
+  nodeSelector:
+    auction/bidder: dave
+defaults:
+  houseUrl: http://auction-house.auction.svc.cluster.local:7777
+  image: bidder:dev
+  resources:
+    limits:
+      memory: 512Mi
+    requests:
+      cpu: 20m
+      memory: 64Mi

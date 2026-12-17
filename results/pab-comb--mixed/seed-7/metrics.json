@@ -1,0 +1,173 @@
+{
+ "mechanism": "pay-as-bid/vcg_combinatorial",
+ "price_unit": 1e-09,
+ "tasks": 30,
+ "task_status": {
+  "executing": 28,
+  "unallocated": 2
+ },
+ "allocated": 28,
+ "allocation_rate": 0.9333333333333333,
+ "auctions": 14,
+ "avg_rounds": 1.5,
+ "welfare": {
+  "total_value": 1519393,
+  "value_allocated": 1462894,
+  "declared": 383469,
+  "optimum": 400994.24725488096,
+  "truthful_comb": 396648.56581431674,
+  "truthful_per_task": 120597.98847001992,
+  "truthful": 396648.56581431674,
+  "achieved": 388396.0396550568,
+  "realised": 388396.0396550568,
+  "efficiency": 0.9685825727274924,
+  "efficiency_truthful": 0.9891627337042519,
+  "efficiency_realised": 0.9685825727274924,
+  "normalised": 0.2556257924414926,
+  "losses": {
+   "fragmentation": 4345.681440564222,
+   "mechanism": 0.0,
+   "strategic": 8252.526159259956,
+   "scheduling": 0.0,
+   "forecast": 0.0
+  },
+  "lost": {
+   "value": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 56499
+   },
+   "tasks": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 2
+   }
+  },
+  "late": {
+   "awards": 0,
+   "tasks": 0,
+   "value": 0
+  },
+  "true_cost": 1074497.9603449432,
+  "bundling_gain": 276050.57734429685,
+  "realised_coverage": 1.0
+ },
+ "market": {
+  "payments": 1079425.0,
+  "submitter_surplus": 383469.0,
+  "bidder_utility": 4927.039655056782,
+  "overpayment_ratio": 1.004585434162644,
+  "submitter_share": 0.9873143926507784,
+  "bidder_ir_violations": 0,
+  "bidder_ir_shortfall": 0,
+  "bidder_ir_violations_ex_post": 0,
+  "bidder_ir_shortfall_ex_post": 0,
+  "ex_post_basis": {
+   "realised": 12,
+   "scheduled": 0,
+   "bid": 0
+  },
+  "submitter_ir_violations": 0
+ },
+ "bidders": {
+  "alice": {
+   "awards": 0,
+   "tasks": 0,
+   "payment": 0,
+   "true_cost": 0,
+   "utility": 0,
+   "utility_realised": 0.0,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 0
+  },
+  "bob": {
+   "awards": 1,
+   "tasks": 2,
+   "payment": 54111.0,
+   "true_cost": 49191.129622650944,
+   "utility": 4919.870377349056,
+   "utility_realised": 4919.870377349056,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 4919.8707368044015
+  },
+  "carol": {
+   "awards": 6,
+   "tasks": 13,
+   "payment": 624117.0,
+   "true_cost": 624112.8446370865,
+   "utility": 4.155362913523277,
+   "utility_realised": 4.155362913523277,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 4.155999999995402
+  },
+  "dave": {
+   "awards": 5,
+   "tasks": 13,
+   "payment": 401197.0,
+   "true_cost": 401193.9860852058,
+   "utility": 3.0139147941736155,
+   "utility_realised": 3.0139147941736155,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 3.0139999999737483
+  }
+ },
+ "checks": {
+  "replay_mismatches": 0,
+  "house_bid_mismatches": 0,
+  "unmatched_awards": 0,
+  "unmatched_value": 0,
+  "costs_from_award_event": 0,
+  "costs_summed_from_singles": 0
+ },
+ "qos": {
+  "time_to_award_s": {
+   "n": 28,
+   "mean": 62.14553553571428,
+   "p50": 62.130549,
+   "p95": 62.274747,
+   "p99": 62.284054
+  },
+  "turnaround_s": {
+   "n": 28,
+   "mean": 274.2501339642331,
+   "p50": 263.4174319989979,
+   "p95": 543.1063629984856,
+   "p99": 577.3599729984999
+  },
+  "makespan_s": {
+   "n": 12,
+   "mean": 75.33988649999999,
+   "p50": 66.789091,
+   "p95": 138.952283,
+   "p99": 138.952283
+  },
+  "completion_rate": 1.0,
+  "expiry_rate": 0.06666666666666667,
+  "utilisation": {
+   "alice": 0.0,
+   "bob": 0.08962709387755102,
+   "carol": 0.8952458242672232,
+   "dave": 0.7089629224489796
+  },
+  "fairness_wins": 0.5730994152046783,
+  "energy_kwh_per_task": 7.175227285714286e-05,
+  "energy_kwh_per_task_logged": 7.056179666666665e-05,
+  "grid_kwh_per_task": 0.0,
+  "green_share": 1.0,
+  "throughput_tasks_per_min": 26.97269631017368,
+  "queueing": {
+   "awards": 12,
+   "of": 12,
+   "delay_s": {
+    "n": 12,
+    "mean": 163.88198383333335,
+    "p50": 127.280265,
+    "p95": 462.419175,
+    "p99": 462.419175
+   }
+  }
+ },
+ "trace_id": "f01915f0079a"
+}

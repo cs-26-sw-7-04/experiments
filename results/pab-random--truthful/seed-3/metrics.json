@@ -1,0 +1,173 @@
+{
+ "mechanism": "pay-as-bid/random",
+ "price_unit": 1e-09,
+ "tasks": 30,
+ "task_status": {
+  "executing": 28,
+  "unallocated": 2
+ },
+ "allocated": 28,
+ "allocation_rate": 0.9333333333333333,
+ "auctions": 15,
+ "avg_rounds": 1.5666666666666667,
+ "welfare": {
+  "total_value": 1720398,
+  "value_allocated": 1615739,
+  "declared": 238700,
+  "optimum": 508170.2996198387,
+  "truthful_comb": 503311.0639743697,
+  "truthful_per_task": 247923.78100961412,
+  "truthful": 238708.9846095969,
+  "achieved": 238708.9846095969,
+  "realised": 238708.9846095969,
+  "efficiency": 0.4697421017878744,
+  "efficiency_truthful": 0.4697421017878744,
+  "efficiency_realised": 0.4697421017878744,
+  "normalised": 0.13875218676701373,
+  "losses": {
+   "fragmentation": 4859.235645468987,
+   "mechanism": 264602.0793647728,
+   "strategic": 0.0,
+   "scheduling": 0.0,
+   "forecast": 0.0
+  },
+  "lost": {
+   "value": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 104659
+   },
+   "tasks": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 2
+   }
+  },
+  "late": {
+   "awards": 0,
+   "tasks": 0,
+   "value": 0
+  },
+  "true_cost": 1377030.015390403,
+  "bundling_gain": 255387.2829647556,
+  "realised_coverage": 1.0
+ },
+ "market": {
+  "payments": 1377039.0,
+  "submitter_surplus": 238700.0,
+  "bidder_utility": 8.984609596896917,
+  "overpayment_ratio": 1.0000065246287273,
+  "submitter_share": 0.9999623616613694,
+  "bidder_ir_violations": 0,
+  "bidder_ir_shortfall": 0,
+  "bidder_ir_violations_ex_post": 0,
+  "bidder_ir_shortfall_ex_post": 0,
+  "ex_post_basis": {
+   "realised": 18,
+   "scheduled": 0,
+   "bid": 0
+  },
+  "submitter_ir_violations": 0
+ },
+ "bidders": {
+  "alice": {
+   "awards": 0,
+   "tasks": 0,
+   "payment": 0,
+   "true_cost": 0,
+   "utility": 0,
+   "utility_realised": 0.0,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 0
+  },
+  "bob": {
+   "awards": 6,
+   "tasks": 10,
+   "payment": 598761.0,
+   "true_cost": 598758.7161400471,
+   "utility": 2.2838599529895873,
+   "utility_realised": 2.2838599529895873,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 2.2840000000069267
+  },
+  "carol": {
+   "awards": 6,
+   "tasks": 9,
+   "payment": 419610.0,
+   "true_cost": 419607.23657650495,
+   "utility": 2.763423495045572,
+   "utility_realised": 2.763423495045572,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 2.7639999999883003
+  },
+  "dave": {
+   "awards": 6,
+   "tasks": 9,
+   "payment": 358668.0,
+   "true_cost": 358664.06267385115,
+   "utility": 3.9373261488508433,
+   "utility_realised": 3.9373261488508433,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 3.938000000009197
+  }
+ },
+ "checks": {
+  "replay_mismatches": 0,
+  "house_bid_mismatches": 0,
+  "unmatched_awards": 0,
+  "unmatched_value": 0,
+  "costs_from_award_event": 0,
+  "costs_summed_from_singles": 0
+ },
+ "qos": {
+  "time_to_award_s": {
+   "n": 28,
+   "mean": 66.60794239285714,
+   "p50": 61.613622,
+   "p95": 131.571936,
+   "p99": 131.57593
+  },
+  "turnaround_s": {
+   "n": 28,
+   "mean": 257.0067275350115,
+   "p50": 236.45319099724293,
+   "p95": 443.28029699623585,
+   "p99": 500.16768899559975
+  },
+  "makespan_s": {
+   "n": 18,
+   "mean": 52.8846955,
+   "p50": 41.464296,
+   "p95": 172.072102,
+   "p99": 172.072102
+  },
+  "completion_rate": 1.0,
+  "expiry_rate": 0.06666666666666667,
+  "utilisation": {
+   "alice": 0.0,
+   "bob": 0.7782554785714286,
+   "carol": 0.48716325892857143,
+   "dave": 0.43444647499999994
+  },
+  "fairness_wins": 0.7480916030534351,
+  "energy_kwh_per_task": 7.5549565e-05,
+  "energy_kwh_per_task_logged": 7.435908880952379e-05,
+  "grid_kwh_per_task": 0.0,
+  "green_share": 1.0,
+  "throughput_tasks_per_min": 12.757664383302934,
+  "queueing": {
+   "awards": 17,
+   "of": 18,
+   "delay_s": {
+    "n": 17,
+    "mean": 171.6807251764706,
+    "p50": 171.232539,
+    "p95": 381.69917,
+    "p99": 381.69917
+   }
+  }
+ },
+ "trace_id": "ab2b2b8f069c"
+}

@@ -1,0 +1,174 @@
+{
+ "mechanism": "pay-as-bid/random",
+ "price_unit": 1e-09,
+ "tasks": 30,
+ "task_status": {
+  "executing": 28,
+  "unallocated": 1,
+  "expired": 1
+ },
+ "allocated": 28,
+ "allocation_rate": 0.9333333333333333,
+ "auctions": 14,
+ "avg_rounds": 1.4,
+ "welfare": {
+  "total_value": 1734363,
+  "value_allocated": 1671485,
+  "declared": 304271,
+  "optimum": 517632.8867125108,
+  "truthful_comb": 517632.8867125108,
+  "truthful_per_task": 168442.74461839307,
+  "truthful": 304279.429763773,
+  "achieved": 304279.429763773,
+  "realised": 304279.429763773,
+  "efficiency": 0.5878286283088644,
+  "efficiency_truthful": 0.5878286283088644,
+  "efficiency_realised": 0.5878286283088644,
+  "normalised": 0.17544160580211465,
+  "losses": {
+   "fragmentation": 0.0,
+   "mechanism": 213353.4569487378,
+   "strategic": 0.0,
+   "scheduling": 0.0,
+   "forecast": 0.0
+  },
+  "lost": {
+   "value": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 62878
+   },
+   "tasks": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 2
+   }
+  },
+  "late": {
+   "awards": 0,
+   "tasks": 0,
+   "value": 0
+  },
+  "true_cost": 1367205.570236227,
+  "bundling_gain": 349190.1420941177,
+  "realised_coverage": 1.0
+ },
+ "market": {
+  "payments": 1367214.0,
+  "submitter_surplus": 304271.0,
+  "bidder_utility": 8.429763772990555,
+  "overpayment_ratio": 1.0000061656885815,
+  "submitter_share": 0.9999722959787997,
+  "bidder_ir_violations": 0,
+  "bidder_ir_shortfall": 0,
+  "bidder_ir_violations_ex_post": 0,
+  "bidder_ir_shortfall_ex_post": 0,
+  "ex_post_basis": {
+   "realised": 15,
+   "scheduled": 0,
+   "bid": 0
+  },
+  "submitter_ir_violations": 0
+ },
+ "bidders": {
+  "alice": {
+   "awards": 0,
+   "tasks": 0,
+   "payment": 0,
+   "true_cost": 0,
+   "utility": 0,
+   "utility_realised": 0.0,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 0
+  },
+  "bob": {
+   "awards": 6,
+   "tasks": 15,
+   "payment": 676269.0,
+   "true_cost": 676265.7428217201,
+   "utility": 3.257178279949585,
+   "utility_realised": 3.257178279949585,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 3.25800000000163
+  },
+  "carol": {
+   "awards": 4,
+   "tasks": 7,
+   "payment": 457908.0,
+   "true_cost": 457906.38383117365,
+   "utility": 1.6161688263819087,
+   "utility_realised": 1.6161688263819087,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 1.6159999999799766
+  },
+  "dave": {
+   "awards": 5,
+   "tasks": 6,
+   "payment": 233037.0,
+   "true_cost": 233033.44358333334,
+   "utility": 3.5564166666545134,
+   "utility_realised": 3.5564166666545134,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 3.5559999999923093
+  }
+ },
+ "checks": {
+  "replay_mismatches": 0,
+  "house_bid_mismatches": 0,
+  "unmatched_awards": 0,
+  "unmatched_value": 0,
+  "costs_from_award_event": 0,
+  "costs_summed_from_singles": 0
+ },
+ "qos": {
+  "time_to_award_s": {
+   "n": 28,
+   "mean": 60.94587321428571,
+   "p50": 60.942416,
+   "p95": 61.000138,
+   "p99": 61.004736
+  },
+  "turnaround_s": {
+   "n": 28,
+   "mean": 274.50168263845677,
+   "p50": 230.60320699959993,
+   "p95": 553.5727499872446,
+   "p99": 583.0647609978914
+  },
+  "makespan_s": {
+   "n": 15,
+   "mean": 65.72603339999999,
+   "p50": 65.459772,
+   "p95": 126.495727,
+   "p99": 126.495727
+  },
+  "completion_rate": 1.0,
+  "expiry_rate": 0.06666666666666667,
+  "utilisation": {
+   "alice": 0.0,
+   "bob": 0.8964671903128408,
+   "carol": 0.6513980612244897,
+   "dave": 0.3003653408163265
+  },
+  "fairness_wins": 0.632258064516129,
+  "energy_kwh_per_task": 7.824527785714286e-05,
+  "energy_kwh_per_task_logged": 7.705480166666664e-05,
+  "grid_kwh_per_task": 0.0,
+  "green_share": 1.0,
+  "throughput_tasks_per_min": 27.538633793624662,
+  "queueing": {
+   "awards": 15,
+   "of": 15,
+   "delay_s": {
+    "n": 15,
+    "mean": 148.36958726666666,
+    "p50": 115.367602,
+    "p95": 434.967195,
+    "p99": 434.967195
+   }
+  }
+ },
+ "trace_id": "98f5f39d75e5"
+}

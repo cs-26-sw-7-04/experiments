@@ -1,0 +1,172 @@
+{
+ "mechanism": "pay-as-bid/random",
+ "price_unit": 1e-09,
+ "tasks": 30,
+ "task_status": {
+  "executing": 30
+ },
+ "allocated": 30,
+ "allocation_rate": 1.0,
+ "auctions": 7,
+ "avg_rounds": 1.0333333333333334,
+ "welfare": {
+  "total_value": 1602260,
+  "value_allocated": 1602260,
+  "declared": 270039,
+  "optimum": 458195.9186842519,
+  "truthful_comb": 458195.9186842519,
+  "truthful_per_task": 186841.58352928277,
+  "truthful": 200448.90070135356,
+  "achieved": 122022.48819628905,
+  "realised": 122022.48819628905,
+  "efficiency": 0.2663107269630137,
+  "efficiency_truthful": 0.43747421687421273,
+  "efficiency_realised": 0.2663107269630137,
+  "normalised": 0.07615648408890507,
+  "losses": {
+   "fragmentation": 0.0,
+   "mechanism": 257747.01798289834,
+   "strategic": 78426.41250506451,
+   "scheduling": 0.0,
+   "forecast": 0.0
+  },
+  "lost": {
+   "value": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 0
+   },
+   "tasks": {
+    "no_offer": 0,
+    "unprofitable": 0,
+    "capacity": 0,
+    "misallocated": 0
+   }
+  },
+  "late": {
+   "awards": 0,
+   "tasks": 0,
+   "value": 0
+  },
+  "true_cost": 1480237.511803711,
+  "bundling_gain": 271354.3351549691,
+  "realised_coverage": 1.0
+ },
+ "market": {
+  "payments": 1332221.0,
+  "submitter_surplus": 270039.0,
+  "bidder_utility": -148016.51180371107,
+  "overpayment_ratio": 0.9000048906858543,
+  "submitter_share": 2.2130265002104132,
+  "bidder_ir_violations": 17,
+  "bidder_ir_shortfall": 148016.51180371095,
+  "bidder_ir_violations_ex_post": 17,
+  "bidder_ir_shortfall_ex_post": 148016.51180371095,
+  "ex_post_basis": {
+   "realised": 17,
+   "scheduled": 0,
+   "bid": 0
+  },
+  "submitter_ir_violations": 0
+ },
+ "bidders": {
+  "alice": {
+   "awards": 0,
+   "tasks": 0,
+   "payment": 0,
+   "true_cost": 0,
+   "utility": 0,
+   "utility_realised": 0.0,
+   "ir_violations_ex_post": 0,
+   "misreport_gain": 0
+  },
+  "bob": {
+   "awards": 6,
+   "tasks": 11,
+   "payment": 497786.0,
+   "true_cost": 553093.2062333298,
+   "utility": -55307.206233329816,
+   "utility_realised": -55307.206233329816,
+   "ir_violations_ex_post": 6,
+   "misreport_gain": -55307.20606666313
+  },
+  "carol": {
+   "awards": 6,
+   "tasks": 9,
+   "payment": 375891.0,
+   "true_cost": 417653.8552406987,
+   "utility": -41762.85524069866,
+   "utility_realised": -41762.85524069866,
+   "ir_violations_ex_post": 6,
+   "misreport_gain": -41762.85474069865
+  },
+  "dave": {
+   "awards": 5,
+   "tasks": 10,
+   "payment": 458544.0,
+   "true_cost": 509490.4503296825,
+   "utility": -50946.450329682484,
+   "utility_realised": -50946.450329682484,
+   "ir_violations_ex_post": 5,
+   "misreport_gain": -50946.45004036902
+  }
+ },
+ "checks": {
+  "replay_mismatches": 0,
+  "house_bid_mismatches": 0,
+  "unmatched_awards": 0,
+  "unmatched_value": 0,
+  "costs_from_award_event": 0,
+  "costs_summed_from_singles": 0
+ },
+ "qos": {
+  "time_to_award_s": {
+   "n": 30,
+   "mean": 68.16778286666667,
+   "p50": 65.835147,
+   "p95": 65.899403,
+   "p99": 135.799647
+  },
+  "turnaround_s": {
+   "n": 30,
+   "mean": 239.94653390192738,
+   "p50": 237.57745699957013,
+   "p95": 405.06712000072,
+   "p99": 426.85336500406265
+  },
+  "makespan_s": {
+   "n": 17,
+   "mean": 57.59604535294118,
+   "p50": 51.930201,
+   "p95": 124.442548,
+   "p99": 124.442548
+  },
+  "completion_rate": 1.0,
+  "expiry_rate": 0.0,
+  "utilisation": {
+   "alice": 0.0,
+   "bob": 0.8561862271007007,
+   "carol": 0.8268559964410135,
+   "dave": 0.8482527042455625
+  },
+  "fairness_wins": 0.7450331125827815,
+  "energy_kwh_per_task": 7.25283534074074e-05,
+  "energy_kwh_per_task_logged": 7.141724229629629e-05,
+  "grid_kwh_per_task": 0.0,
+  "green_share": 1.0,
+  "throughput_tasks_per_min": 13.243025123063386,
+  "queueing": {
+   "awards": 16,
+   "of": 17,
+   "delay_s": {
+    "n": 16,
+    "mean": 129.531749125,
+    "p50": 124.841067,
+    "p95": 315.056106,
+    "p99": 315.056106
+   }
+  }
+ },
+ "trace_id": "09bc25178941"
+}

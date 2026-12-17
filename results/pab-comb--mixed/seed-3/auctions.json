@@ -1,0 +1,366 @@
+[
+ {
+  "auction_id": "d5c7b8e5-26f4-4bef-9c79-e2f5bca42a33",
+  "task_ids": [
+   "650e0a0f-cf0b-4575-900a-0f718d7b0fb4",
+   "261585f4-6069-4109-8a22-78e263fb40fd",
+   "fdc22c14-0eea-4a51-b3e1-5f87dce5c1ea",
+   "7a1bf610-43f9-473f-acb7-ca663519fd2d",
+   "ba1dd424-efbf-43b2-ba2d-7f1493dc7c39"
+  ],
+  "closes_at": "2026-11-28T11:32:20.925957Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [
+    {
+     "bidder_id": "carol",
+     "task_ids": [
+      "ba1dd424-efbf-43b2-ba2d-7f1493dc7c39",
+      "fdc22c14-0eea-4a51-b3e1-5f87dce5c1ea"
+     ],
+     "payment": 71998
+    },
+    {
+     "bidder_id": "dave",
+     "task_ids": [
+      "261585f4-6069-4109-8a22-78e263fb40fd",
+      "650e0a0f-cf0b-4575-900a-0f718d7b0fb4",
+      "7a1bf610-43f9-473f-acb7-ca663519fd2d"
+     ],
+     "payment": 109309
+    }
+   ],
+   "unallocated": [],
+   "welfare": 60924
+  },
+  "handles": {
+   "ba1dd424-efbf-43b2-ba2d-7f1493dc7c39": "log-ba1dd424-efbf-43b2-ba2d-7f1493dc7c39",
+   "fdc22c14-0eea-4a51-b3e1-5f87dce5c1ea": "log-fdc22c14-0eea-4a51-b3e1-5f87dce5c1ea",
+   "261585f4-6069-4109-8a22-78e263fb40fd": "log-261585f4-6069-4109-8a22-78e263fb40fd",
+   "650e0a0f-cf0b-4575-900a-0f718d7b0fb4": "log-650e0a0f-cf0b-4575-900a-0f718d7b0fb4",
+   "7a1bf610-43f9-473f-acb7-ca663519fd2d": "log-7a1bf610-43f9-473f-acb7-ca663519fd2d"
+  }
+ },
+ {
+  "auction_id": "b16c048d-ba98-4b98-97e6-ba3150f2ef27",
+  "task_ids": [
+   "3a8e8165-c8c1-49e0-8018-43d8f745769d",
+   "38ff4605-9f90-4a36-97da-5c5afb469d7a",
+   "ab769d7d-2d44-4567-92db-8749e1bebb46",
+   "81429c58-9399-4050-8704-30bbb31cc366",
+   "eef179a6-a5b2-47a8-ad97-bd7ef99f31d4"
+  ],
+  "closes_at": "2026-11-28T11:32:20.926183Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [
+    {
+     "bidder_id": "carol",
+     "task_ids": [
+      "38ff4605-9f90-4a36-97da-5c5afb469d7a",
+      "81429c58-9399-4050-8704-30bbb31cc366",
+      "eef179a6-a5b2-47a8-ad97-bd7ef99f31d4"
+     ],
+     "payment": 118059
+    },
+    {
+     "bidder_id": "dave",
+     "task_ids": [
+      "3a8e8165-c8c1-49e0-8018-43d8f745769d",
+      "ab769d7d-2d44-4567-92db-8749e1bebb46"
+     ],
+     "payment": 55607
+    }
+   ],
+   "unallocated": [],
+   "welfare": 69265
+  },
+  "handles": {
+   "38ff4605-9f90-4a36-97da-5c5afb469d7a": "log-38ff4605-9f90-4a36-97da-5c5afb469d7a",
+   "81429c58-9399-4050-8704-30bbb31cc366": "log-81429c58-9399-4050-8704-30bbb31cc366",
+   "eef179a6-a5b2-47a8-ad97-bd7ef99f31d4": "log-eef179a6-a5b2-47a8-ad97-bd7ef99f31d4",
+   "3a8e8165-c8c1-49e0-8018-43d8f745769d": "log-3a8e8165-c8c1-49e0-8018-43d8f745769d",
+   "ab769d7d-2d44-4567-92db-8749e1bebb46": "log-ab769d7d-2d44-4567-92db-8749e1bebb46"
+  }
+ },
+ {
+  "auction_id": "17d94f1e-9f0b-46cb-a854-d9f0063d4671",
+  "task_ids": [
+   "45c335b5-727b-416c-9652-0a772668a104",
+   "d5930e2b-c1e9-4659-99a2-420dbbdde22d",
+   "9c95ec76-96bf-42e4-94bc-dd8290c2ed3b",
+   "5894f0ce-f152-4c35-972a-d478fe8ae59f",
+   "8ad07ddc-6e80-4795-a5cc-bacbda3677e4"
+  ],
+  "closes_at": "2026-11-28T11:32:20.926281Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [
+    {
+     "bidder_id": "carol",
+     "task_ids": [
+      "45c335b5-727b-416c-9652-0a772668a104",
+      "9c95ec76-96bf-42e4-94bc-dd8290c2ed3b"
+     ],
+     "payment": 130096
+    },
+    {
+     "bidder_id": "dave",
+     "task_ids": [
+      "8ad07ddc-6e80-4795-a5cc-bacbda3677e4",
+      "d5930e2b-c1e9-4659-99a2-420dbbdde22d"
+     ],
+     "payment": 95467
+    }
+   ],
+   "unallocated": [
+    "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+   ],
+   "welfare": 100620
+  },
+  "handles": {
+   "45c335b5-727b-416c-9652-0a772668a104": "log-45c335b5-727b-416c-9652-0a772668a104",
+   "9c95ec76-96bf-42e4-94bc-dd8290c2ed3b": "log-9c95ec76-96bf-42e4-94bc-dd8290c2ed3b",
+   "8ad07ddc-6e80-4795-a5cc-bacbda3677e4": "log-8ad07ddc-6e80-4795-a5cc-bacbda3677e4",
+   "d5930e2b-c1e9-4659-99a2-420dbbdde22d": "log-d5930e2b-c1e9-4659-99a2-420dbbdde22d"
+  }
+ },
+ {
+  "auction_id": "f20d0834-e917-47fe-8326-ec1718e1673f",
+  "task_ids": [
+   "9c0df270-7749-4ead-aec5-c9b0fa0ae773",
+   "5fa60e1f-c9dd-408b-aaa5-80700aeb61a7",
+   "3407bad9-6e46-4d06-860e-69c59066265f",
+   "a77a0d79-cac5-4dd1-b7fb-6440bbfdbb27",
+   "cc03a6f7-9a39-4bec-b6a6-3f96ac0fe8aa"
+  ],
+  "closes_at": "2026-11-28T11:32:20.926371Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [
+    {
+     "bidder_id": "carol",
+     "task_ids": [
+      "3407bad9-6e46-4d06-860e-69c59066265f",
+      "5fa60e1f-c9dd-408b-aaa5-80700aeb61a7",
+      "cc03a6f7-9a39-4bec-b6a6-3f96ac0fe8aa"
+     ],
+     "payment": 159735
+    },
+    {
+     "bidder_id": "dave",
+     "task_ids": [
+      "9c0df270-7749-4ead-aec5-c9b0fa0ae773",
+      "a77a0d79-cac5-4dd1-b7fb-6440bbfdbb27"
+     ],
+     "payment": 70661
+    }
+   ],
+   "unallocated": [],
+   "welfare": 72947
+  },
+  "handles": {
+   "3407bad9-6e46-4d06-860e-69c59066265f": "log-3407bad9-6e46-4d06-860e-69c59066265f",
+   "5fa60e1f-c9dd-408b-aaa5-80700aeb61a7": "log-5fa60e1f-c9dd-408b-aaa5-80700aeb61a7",
+   "cc03a6f7-9a39-4bec-b6a6-3f96ac0fe8aa": "log-cc03a6f7-9a39-4bec-b6a6-3f96ac0fe8aa",
+   "9c0df270-7749-4ead-aec5-c9b0fa0ae773": "log-9c0df270-7749-4ead-aec5-c9b0fa0ae773",
+   "a77a0d79-cac5-4dd1-b7fb-6440bbfdbb27": "log-a77a0d79-cac5-4dd1-b7fb-6440bbfdbb27"
+  }
+ },
+ {
+  "auction_id": "98846bfd-1046-4912-814a-608dd9c173eb",
+  "task_ids": [
+   "ade283cb-e574-4fa0-a124-230e28ca6f9c",
+   "cb6f5613-3609-4517-a1ed-6d5ede7d5cfc",
+   "a37f6af1-ba29-4d34-9b66-951b29005a9d",
+   "8baf6f27-58a9-45cf-9833-f38b7cda0b2f",
+   "9c1edc50-0ec1-478a-8990-be51a6dccef5"
+  ],
+  "closes_at": "2026-11-28T11:32:20.926443Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [
+    {
+     "bidder_id": "carol",
+     "task_ids": [
+      "8baf6f27-58a9-45cf-9833-f38b7cda0b2f",
+      "9c1edc50-0ec1-478a-8990-be51a6dccef5"
+     ],
+     "payment": 118074
+    },
+    {
+     "bidder_id": "dave",
+     "task_ids": [
+      "a37f6af1-ba29-4d34-9b66-951b29005a9d",
+      "ade283cb-e574-4fa0-a124-230e28ca6f9c",
+      "cb6f5613-3609-4517-a1ed-6d5ede7d5cfc"
+     ],
+     "payment": 103788
+    }
+   ],
+   "unallocated": [],
+   "welfare": 130362
+  },
+  "handles": {
+   "8baf6f27-58a9-45cf-9833-f38b7cda0b2f": "log-8baf6f27-58a9-45cf-9833-f38b7cda0b2f",
+   "9c1edc50-0ec1-478a-8990-be51a6dccef5": "log-9c1edc50-0ec1-478a-8990-be51a6dccef5",
+   "a37f6af1-ba29-4d34-9b66-951b29005a9d": "log-a37f6af1-ba29-4d34-9b66-951b29005a9d",
+   "ade283cb-e574-4fa0-a124-230e28ca6f9c": "log-ade283cb-e574-4fa0-a124-230e28ca6f9c",
+   "cb6f5613-3609-4517-a1ed-6d5ede7d5cfc": "log-cb6f5613-3609-4517-a1ed-6d5ede7d5cfc"
+  }
+ },
+ {
+  "auction_id": "2f5081a0-6e74-450b-8e11-4190c378cced",
+  "task_ids": [
+   "08a460dc-76e2-4e60-b42b-248ec1b653e8",
+   "b8b8a700-2c0d-424c-a8bc-cd0413f2e270",
+   "1d4f58a5-deb4-4b57-8f70-90911b3b63b0",
+   "8ef3e89a-f2b1-4932-9c7f-44e1d32068d5",
+   "98248d5b-6c52-45cd-bb19-eefcb4f4087c"
+  ],
+  "closes_at": "2026-11-28T11:32:20.926535Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [
+    {
+     "bidder_id": "bob",
+     "task_ids": [
+      "08a460dc-76e2-4e60-b42b-248ec1b653e8",
+      "98248d5b-6c52-45cd-bb19-eefcb4f4087c",
+      "b8b8a700-2c0d-424c-a8bc-cd0413f2e270"
+     ],
+     "payment": 51743
+    },
+    {
+     "bidder_id": "carol",
+     "task_ids": [
+      "1d4f58a5-deb4-4b57-8f70-90911b3b63b0",
+      "8ef3e89a-f2b1-4932-9c7f-44e1d32068d5"
+     ],
+     "payment": 81653
+    }
+   ],
+   "unallocated": [],
+   "welfare": 51984
+  },
+  "handles": {
+   "08a460dc-76e2-4e60-b42b-248ec1b653e8": "log-08a460dc-76e2-4e60-b42b-248ec1b653e8",
+   "98248d5b-6c52-45cd-bb19-eefcb4f4087c": "log-98248d5b-6c52-45cd-bb19-eefcb4f4087c",
+   "b8b8a700-2c0d-424c-a8bc-cd0413f2e270": "log-b8b8a700-2c0d-424c-a8bc-cd0413f2e270",
+   "1d4f58a5-deb4-4b57-8f70-90911b3b63b0": "log-1d4f58a5-deb4-4b57-8f70-90911b3b63b0",
+   "8ef3e89a-f2b1-4932-9c7f-44e1d32068d5": "log-8ef3e89a-f2b1-4932-9c7f-44e1d32068d5"
+  }
+ },
+ {
+  "auction_id": "af3431c0-83e4-4270-8cfe-9568d1974ab3",
+  "task_ids": [
+   "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+  ],
+  "closes_at": "2026-11-28T11:33:30.949067Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [],
+   "unallocated": [
+    "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+   ],
+   "welfare": 0
+  },
+  "handles": {}
+ },
+ {
+  "auction_id": "6d74f605-fca7-4ddb-919f-0f69a8a61db3",
+  "task_ids": [
+   "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+  ],
+  "closes_at": "2026-11-28T11:34:40.959134Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [],
+   "unallocated": [
+    "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+   ],
+   "welfare": 0
+  },
+  "handles": {}
+ },
+ {
+  "auction_id": "121b939c-c7a2-49cb-9ace-8460da1e7e02",
+  "task_ids": [
+   "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+  ],
+  "closes_at": "2026-11-28T11:35:50.968806Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [],
+   "unallocated": [
+    "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+   ],
+   "welfare": 0
+  },
+  "handles": {}
+ },
+ {
+  "auction_id": "a2c02fd0-4e0d-40a7-a0eb-8b0ec9f7aae9",
+  "task_ids": [
+   "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+  ],
+  "closes_at": "2026-11-28T11:37:00.975956Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [],
+   "unallocated": [
+    "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+   ],
+   "welfare": 0
+  },
+  "handles": {}
+ },
+ {
+  "auction_id": "2677536a-cda2-4df9-bc81-a10b4d55021b",
+  "task_ids": [
+   "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+  ],
+  "closes_at": "2026-11-28T11:38:10.988089Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [],
+   "unallocated": [
+    "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+   ],
+   "welfare": 0
+  },
+  "handles": {}
+ },
+ {
+  "auction_id": "c51d8bb4-6b5c-4e5d-aaa3-394d25baf217",
+  "task_ids": [
+   "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+  ],
+  "closes_at": "2026-11-28T11:39:21.000382Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [],
+   "unallocated": [
+    "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+   ],
+   "welfare": 0
+  },
+  "handles": {}
+ },
+ {
+  "auction_id": "339b48e2-465e-4a44-ab5d-a043f2767873",
+  "task_ids": [
+   "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+  ],
+  "closes_at": "2026-11-28T11:40:31.008849Z",
+  "status": "cleared",
+  "outcome": {
+   "awards": [],
+   "unallocated": [
+    "5894f0ce-f152-4c35-972a-d478fe8ae59f"
+   ],
+   "welfare": 0
+  },
+  "handles": {}
+ }
+]

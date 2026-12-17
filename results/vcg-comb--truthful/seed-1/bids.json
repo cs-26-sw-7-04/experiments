@@ -1,0 +1,4490 @@
+[
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 39560
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06"
+    ],
+    "price": 27878
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 14758
+   },
+   {
+    "tasks": [
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 131169
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4"
+    ],
+    "price": 38325
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 61491
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 54318
+   },
+   {
+    "tasks": [
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 170729
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 64240
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 42636
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 159047
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06"
+    ],
+    "price": 62570
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 106820
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 53083
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 166897
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 63974
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 198606
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 105762
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 185487
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 81867
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 209053
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 130673
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 80960
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 175644
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 135677
+   }
+  ],
+  "auction_id": "53507ab6-8b1a-45b4-a603-2419b42268df",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T16:18:39.167670Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 27839
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06"
+    ],
+    "price": 19618
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 10386
+   },
+   {
+    "tasks": [
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 92304
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4"
+    ],
+    "price": 26969
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 37393
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 29831
+   },
+   {
+    "tasks": [
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 120143
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 53118
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 30003
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 111922
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06"
+    ],
+    "price": 46587
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 93299
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 36887
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 119273
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 40903
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 102779
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 55209
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 112666
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 65193
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 147111
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 122307
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 56972
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 127752
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 129659
+   }
+  ],
+  "auction_id": "53507ab6-8b1a-45b4-a603-2419b42268df",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T16:18:39.218796Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 27839
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06"
+    ],
+    "price": 19618
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 10386
+   },
+   {
+    "tasks": [
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 92304
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4"
+    ],
+    "price": 26969
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 47456
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 38224
+   },
+   {
+    "tasks": [
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 120143
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 54807
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 25361
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 111922
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06"
+    ],
+    "price": 40006
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 95249
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 37355
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 84634
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 53365
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 139760
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 74425
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 130528
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 58629
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 147111
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 98644
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 55855
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 118798
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 114611
+   }
+  ],
+  "auction_id": "53507ab6-8b1a-45b4-a603-2419b42268df",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T16:18:39.299706Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 27839
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06"
+    ],
+    "price": 19618
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 10386
+   },
+   {
+    "tasks": [
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 92304
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4"
+    ],
+    "price": 26969
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 47456
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 29818
+   },
+   {
+    "tasks": [
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 120143
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 38756
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 30003
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 111922
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06"
+    ],
+    "price": 46587
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 102690
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 33688
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 119273
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 40711
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 106869
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 74425
+   },
+   {
+    "tasks": [
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 130528
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 48992
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "cb035a1b-db09-42d3-97a5-9a92e6e0f0cf"
+    ],
+    "price": 147111
+   },
+   {
+    "tasks": [
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 109537
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c"
+    ],
+    "price": 56972
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "612e403b-819d-49d5-95f0-f5f47bedac06",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 98953
+   },
+   {
+    "tasks": [
+     "447dea20-14d7-4bc1-8a80-efb582845de4",
+     "e67a2f2f-877f-4cfd-9f45-9d40e2b8d14c",
+     "9d45c998-c2e5-463f-8343-c8ef1c8a6183"
+    ],
+    "price": 129659
+   }
+  ],
+  "auction_id": "53507ab6-8b1a-45b4-a603-2419b42268df",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T16:18:39.305511Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631"
+    ],
+    "price": 98294
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 100801
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370"
+    ],
+    "price": 74168
+   },
+   {
+    "tasks": [
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 109929
+   },
+   {
+    "tasks": [
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 83964
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 147311
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631"
+    ],
+    "price": 133857
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 173970
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 174894
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 174969
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 210730
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 149396
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 184097
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 142679
+   },
+   {
+    "tasks": [
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 193892
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 273262
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 309023
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 243164
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 282391
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 256425
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 286534
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 217919
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 229905
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 214803
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 268060
+   }
+  ],
+  "auction_id": "e4a27ac3-065a-45d2-ad5c-ffaf6b9b5fd9",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T16:18:39.175528Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631"
+    ],
+    "price": 69170
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 70934
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370"
+    ],
+    "price": 52193
+   },
+   {
+    "tasks": [
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 77358
+   },
+   {
+    "tasks": [
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 59086
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 140104
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631"
+    ],
+    "price": 121362
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 121736
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 108489
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 123126
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 147799
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 130019
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 129550
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 95800
+   },
+   {
+    "tasks": [
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 136443
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 192296
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 178324
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 178488
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 188386
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 180447
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 205612
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 200483
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 147737
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 193457
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 188635
+   }
+  ],
+  "auction_id": "e4a27ac3-065a-45d2-ad5c-ffaf6b9b5fd9",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T16:18:39.225747Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631"
+    ],
+    "price": 69170
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 70934
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370"
+    ],
+    "price": 52193
+   },
+   {
+    "tasks": [
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 77358
+   },
+   {
+    "tasks": [
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 59086
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 140104
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631"
+    ],
+    "price": 113686
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 110558
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 128255
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 116791
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 148291
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 130019
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 129550
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 111278
+   },
+   {
+    "tasks": [
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 136443
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 192296
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 183677
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 152648
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 169258
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 180447
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 159118
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 200483
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 166388
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 196944
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 188635
+   }
+  ],
+  "auction_id": "e4a27ac3-065a-45d2-ad5c-ffaf6b9b5fd9",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T16:18:39.308795Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631"
+    ],
+    "price": 69170
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 70934
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370"
+    ],
+    "price": 52193
+   },
+   {
+    "tasks": [
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 77358
+   },
+   {
+    "tasks": [
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 59086
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 140104
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631"
+    ],
+    "price": 88999
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 146527
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 126924
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 123126
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 134139
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 130019
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 129550
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 111278
+   },
+   {
+    "tasks": [
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 136443
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39"
+    ],
+    "price": 192296
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 190729
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 192621
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 139174
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 179065
+   },
+   {
+    "tasks": [
+     "f5b8e8cb-db55-4214-93eb-df3d0c78b631",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 173354
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9"
+    ],
+    "price": 200483
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 182211
+   },
+   {
+    "tasks": [
+     "751ec5b3-1cea-40a5-9b9a-056246990d39",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 194722
+   },
+   {
+    "tasks": [
+     "904434e7-7536-4845-870e-51822d48c370",
+     "db022834-dda7-45aa-95ae-1d405eb085a9",
+     "b21622ed-c609-4c4e-9e60-ff5d4f58cd83"
+    ],
+    "price": 188635
+   }
+  ],
+  "auction_id": "e4a27ac3-065a-45d2-ad5c-ffaf6b9b5fd9",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T16:18:39.314206Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1"
+    ],
+    "price": 11447
+   },
+   {
+    "tasks": [
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 18196
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 117711
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 92828
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6"
+    ],
+    "price": 110057
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 24279
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 129157
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 104274
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6"
+    ],
+    "price": 121503
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 112965
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 111024
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 128253
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 194046
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 219682
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 201015
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 109425
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 122470
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 97896
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 221985
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 197961
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 184578
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 228734
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 199015
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 221080
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 250967
+   }
+  ],
+  "auction_id": "7d50fdb5-5e05-4386-bdfd-29aebb5d7948",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T16:18:39.182546Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1"
+    ],
+    "price": 8055
+   },
+   {
+    "tasks": [
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 12805
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 82834
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 65324
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6"
+    ],
+    "price": 77448
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 20859
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 78220
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 73378
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6"
+    ],
+    "price": 82283
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 95638
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 78128
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 78488
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 148157
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 160281
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 142771
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 103693
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 76829
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 98307
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 156212
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 168336
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 148225
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 160961
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 147143
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 136222
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 225605
+   }
+  ],
+  "auction_id": "7d50fdb5-5e05-4386-bdfd-29aebb5d7948",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T16:18:39.232636Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1"
+    ],
+    "price": 8055
+   },
+   {
+    "tasks": [
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 12805
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 82834
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 65324
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6"
+    ],
+    "price": 77448
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 18952
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 83607
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 55033
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6"
+    ],
+    "price": 85503
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 95638
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 78128
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 74413
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 148157
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 152346
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 142771
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 103693
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 86183
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 98307
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 156212
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 168336
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 124946
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 160961
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 121871
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 118795
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 225605
+   }
+  ],
+  "auction_id": "7d50fdb5-5e05-4386-bdfd-29aebb5d7948",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T16:18:39.316915Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1"
+    ],
+    "price": 8055
+   },
+   {
+    "tasks": [
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 12805
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 82834
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 65324
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6"
+    ],
+    "price": 77448
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 20859
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 69827
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 66724
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6"
+    ],
+    "price": 79406
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 95638
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 78128
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 67709
+   },
+   {
+    "tasks": [
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 148157
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 112758
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 137132
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 93576
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 79009
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 98307
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 114650
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073"
+    ],
+    "price": 168336
+   },
+   {
+    "tasks": [
+     "a88d2d58-b063-4a99-9c8b-b748abc74ce1",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 146104
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 160961
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 148723
+   },
+   {
+    "tasks": [
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2",
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "ae38dbaf-90e8-4e14-886d-ff2f5a444488"
+    ],
+    "price": 134502
+   },
+   {
+    "tasks": [
+     "3c43ac78-9a62-46cc-9d3f-75ceebaedfa6",
+     "f346e9b4-97f7-4682-9721-1ee102ea4073",
+     "c24507dc-090a-421d-9023-1a16d9c1f4a2"
+    ],
+    "price": 225605
+   }
+  ],
+  "auction_id": "7d50fdb5-5e05-4386-bdfd-29aebb5d7948",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T16:18:39.322199Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9"
+    ],
+    "price": 64668
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962"
+    ],
+    "price": 42833
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 95175
+   },
+   {
+    "tasks": [
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 14175
+   },
+   {
+    "tasks": [
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 104754
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9"
+    ],
+    "price": 107501
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 159842
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 78843
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 169422
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 138008
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 44056
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 108737
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 109350
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 154786
+   },
+   {
+    "tasks": [
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 118929
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 185723
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 87621
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 212255
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 174017
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 261943
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 135609
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 108166
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 242762
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 131123
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 207731
+   }
+  ],
+  "auction_id": "8e4f8dcd-cc2c-42b7-9aca-89e7a9430a1e",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T16:18:39.189661Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9"
+    ],
+    "price": 45507
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962"
+    ],
+    "price": 30142
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 66975
+   },
+   {
+    "tasks": [
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 9975
+   },
+   {
+    "tasks": [
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 73716
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9"
+    ],
+    "price": 54366
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 112482
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 55482
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 89863
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 93642
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 40117
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 84259
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 67045
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 140691
+   },
+   {
+    "tasks": [
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 68871
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 124218
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 78111
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 105394
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 122456
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 163701
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 129198
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 107092
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 159572
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 85572
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 150666
+   }
+  ],
+  "auction_id": "8e4f8dcd-cc2c-42b7-9aca-89e7a9430a1e",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T16:18:39.239658Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9"
+    ],
+    "price": 45507
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962"
+    ],
+    "price": 30142
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 66975
+   },
+   {
+    "tasks": [
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 9975
+   },
+   {
+    "tasks": [
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 73716
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9"
+    ],
+    "price": 75649
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 112482
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 50079
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 114122
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 97117
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 40117
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 96355
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 76950
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 134001
+   },
+   {
+    "tasks": [
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 83691
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 142623
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 85624
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 149365
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 122456
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 142897
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 129198
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 107092
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 170832
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 86770
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 110602
+   }
+  ],
+  "auction_id": "8e4f8dcd-cc2c-42b7-9aca-89e7a9430a1e",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T16:18:39.324952Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9"
+    ],
+    "price": 45507
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962"
+    ],
+    "price": 30142
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 66975
+   },
+   {
+    "tasks": [
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 9975
+   },
+   {
+    "tasks": [
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 73716
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9"
+    ],
+    "price": 75649
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 112482
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 55482
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 118039
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 97117
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 40117
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 103858
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 76950
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 140691
+   },
+   {
+    "tasks": [
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 83691
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9"
+    ],
+    "price": 129793
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 85624
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 125688
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 85908
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 171109
+   },
+   {
+    "tasks": [
+     "bb7dedb8-83fb-4225-93be-1bce1be8d0b9",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 129198
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862"
+    ],
+    "price": 93120
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 170832
+   },
+   {
+    "tasks": [
+     "25e038b1-28d0-44d4-9320-b9c067ca3962",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 106870
+   },
+   {
+    "tasks": [
+     "3e4981d6-90c7-4d76-949b-81a3f0e256f9",
+     "59fea810-18f3-40c3-b108-b0278f919862",
+     "9a2b3671-26a9-41c4-9b07-292fb276975c"
+    ],
+    "price": 121815
+   }
+  ],
+  "auction_id": "8e4f8dcd-cc2c-42b7-9aca-89e7a9430a1e",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T16:18:39.329549Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef"
+    ],
+    "price": 80639
+   },
+   {
+    "tasks": [
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 118899
+   },
+   {
+    "tasks": [
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 15050
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c"
+    ],
+    "price": 127322
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 49166
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 176610
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 80096
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c"
+    ],
+    "price": 187265
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 129805
+   },
+   {
+    "tasks": [
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 97345
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 246221
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 166260
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 113664
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 45077
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 176488
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 214587
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 288767
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 248703
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 199415
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 144854
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 257126
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 189622
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 156434
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 289847
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 173471
+   }
+  ],
+  "auction_id": "c9c6c66e-510a-42fb-a6c1-ab2f71f16e93",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T16:18:39.196690Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef"
+    ],
+    "price": 56746
+   },
+   {
+    "tasks": [
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 83670
+   },
+   {
+    "tasks": [
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 10591
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c"
+    ],
+    "price": 89597
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 34598
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 140416
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 61621
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c"
+    ],
+    "price": 146343
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 91344
+   },
+   {
+    "tasks": [
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 94260
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 173267
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 118268
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 100187
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 33607
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 124195
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 151006
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 213298
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 146366
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 112584
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 101934
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 180941
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 183857
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 124445
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 207864
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 134785
+   }
+  ],
+  "auction_id": "c9c6c66e-510a-42fb-a6c1-ab2f71f16e93",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T16:18:39.246324Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef"
+    ],
+    "price": 56746
+   },
+   {
+    "tasks": [
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 83670
+   },
+   {
+    "tasks": [
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 10591
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c"
+    ],
+    "price": 89597
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 34598
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 140416
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 50546
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c"
+    ],
+    "price": 116716
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 84875
+   },
+   {
+    "tasks": [
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 94260
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 164101
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 118268
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 100187
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 45188
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 124195
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 130375
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 227011
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 166646
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 156933
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 101934
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 126717
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 183857
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 128858
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 201904
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 134785
+   }
+  ],
+  "auction_id": "c9c6c66e-510a-42fb-a6c1-ab2f71f16e93",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T16:18:39.332760Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef"
+    ],
+    "price": 56746
+   },
+   {
+    "tasks": [
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 83670
+   },
+   {
+    "tasks": [
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 10591
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c"
+    ],
+    "price": 89597
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 34598
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 111977
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 52568
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c"
+    ],
+    "price": 146343
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 91344
+   },
+   {
+    "tasks": [
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 94260
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 139844
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 88838
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 70455
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 34996
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 124195
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 151006
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 171618
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 175013
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 114030
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 101934
+   },
+   {
+    "tasks": [
+     "fd19ae99-d2c3-4bb6-966a-5e18ecd2f2ef",
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc"
+    ],
+    "price": 142452
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 131216
+   },
+   {
+    "tasks": [
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 128858
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "90df19cf-6e00-4ecb-af90-9b692d8a5546"
+    ],
+    "price": 207864
+   },
+   {
+    "tasks": [
+     "2c7758c9-e3b0-4ee4-87d4-c040e756123c",
+     "13b8a405-80dd-4bbc-bd90-8e448edb95dc",
+     "ece42ef8-0647-4817-8287-728b73f97ec7"
+    ],
+    "price": 134785
+   }
+  ],
+  "auction_id": "c9c6c66e-510a-42fb-a6c1-ab2f71f16e93",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T16:18:39.337244Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229"
+    ],
+    "price": 106569
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 23181
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041"
+    ],
+    "price": 36106
+   },
+   {
+    "tasks": [
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 16250
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 53361
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 129749
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041"
+    ],
+    "price": 106537
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 115321
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 126144
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 59286
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 34824
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 76541
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 52356
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 84157
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 63484
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 165855
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 145999
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 183110
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 158924
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 142440
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 172060
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 66432
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 112646
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 77731
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 95827
+   }
+  ],
+  "auction_id": "d2c639a7-0ff6-4b42-8f3a-25a09eb9d8c7",
+  "bidder_id": "alice",
+  "placed_at": "2026-11-28T16:18:39.205289Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229"
+    ],
+    "price": 74993
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 16312
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041"
+    ],
+    "price": 25408
+   },
+   {
+    "tasks": [
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 11435
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 37550
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 79525
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041"
+    ],
+    "price": 86211
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 68549
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 108347
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 41720
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 27747
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 47491
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 36843
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 62958
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 48985
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 116713
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 82447
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 101324
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 111836
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 137951
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 123978
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 53155
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 79270
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 65297
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 68144
+   }
+  ],
+  "auction_id": "d2c639a7-0ff6-4b42-8f3a-25a09eb9d8c7",
+  "bidder_id": "bob",
+  "placed_at": "2026-11-28T16:18:39.253659Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229"
+    ],
+    "price": 74993
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 16312
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041"
+    ],
+    "price": 25408
+   },
+   {
+    "tasks": [
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 11435
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 37550
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 70741
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041"
+    ],
+    "price": 100401
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 62706
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 112543
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 37245
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 27497
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 49337
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 36843
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 62289
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 48985
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 110180
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 102740
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 128855
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 111836
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 102394
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 123978
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 39448
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 73353
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 55376
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 74393
+   }
+  ],
+  "auction_id": "d2c639a7-0ff6-4b42-8f3a-25a09eb9d8c7",
+  "bidder_id": "carol",
+  "placed_at": "2026-11-28T16:18:39.339856Z"
+ },
+ {
+  "bundles": [
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229"
+    ],
+    "price": 74993
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 16312
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041"
+    ],
+    "price": 25408
+   },
+   {
+    "tasks": [
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 11435
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 37550
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 80576
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041"
+    ],
+    "price": 100401
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 86428
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 112543
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 41720
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 20873
+   },
+   {
+    "tasks": [
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 49496
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 36843
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 61282
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 39606
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90"
+    ],
+    "price": 116713
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 102740
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 112899
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 111836
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 130304
+   },
+   {
+    "tasks": [
+     "6e313ef3-7684-48f3-9d30-bfef8b896229",
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 98118
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 53155
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "44168a5b-51d6-4707-b555-9e976b118c68"
+    ],
+    "price": 78279
+   },
+   {
+    "tasks": [
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "de65bc3f-5fba-4676-a21d-d335b8d34a90",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 65297
+   },
+   {
+    "tasks": [
+     "76a1fc1f-480d-466d-873a-a7e3a9c69041",
+     "44168a5b-51d6-4707-b555-9e976b118c68",
+     "5c218535-126f-49ef-b3a3-f6bee9379bda"
+    ],
+    "price": 71701
+   }
+  ],
+  "auction_id": "d2c639a7-0ff6-4b42-8f3a-25a09eb9d8c7",
+  "bidder_id": "dave",
+  "placed_at": "2026-11-28T16:18:39.344329Z"
+ }
+]
