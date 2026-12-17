@@ -8,7 +8,7 @@ RESULTS ?= $(wildcard results/*/seed-*)
 SEEDS   ?= 1 2 3
 CONFIGS ?= $(wildcard configs/*.yaml)
 
-.PHONY: all run throughput analyze summary matrix matrix-all test scalability trace
+.PHONY: all run throughput analyze summary xlsx matrix matrix-all test scalability trace
 
 all:           ## make all SEEDS="1 2 3" : every config in configs/ for every seed, then one comparison table
 	@for exp in $(CONFIGS); do for seed in $(SEEDS); do \
@@ -27,6 +27,9 @@ analyze:       ## make analyze RESULTS="results/a/seed-1 results/b/seed-1" : met
 
 summary:       ## make summary BASELINE=truthful-baseline : mean and 95% CI over seeds, paired differences vs BASELINE
 	$(HOUSE_RUN) aggregate.py $(if $(BASELINE),--baseline $(BASELINE))
+
+xlsx:          ## every run in results/ to results/welfare_comparison.xlsx (XLSX_ARGS=--fresh rebuilds it)
+	uv run --quiet --with openpyxl python export_xlsx.py $(XLSX_ARGS)
 
 matrix:        ## write configs/generated/*.yaml (mechanism x strategy) from configs/matrix.yaml
 	$(HOUSE_RUN) make_configs.py
